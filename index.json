@@ -24,7 +24,7 @@
     {
       "name": "dsh-uncensored",
       "title": {
-        "en": "DSH Uncensored (RE Ultimate · Unrestricted · RedTeam)"
+        "en": "DSH Uncensored (RE Ultimate 路 Unrestricted 路 RedTeam)"
       },
       "description": {
         "en": "Full-fidelity DeepSeek Harness suite: 3 focused presets (RE Ultimate, Unrestricted, RedTeam), 3-layer refusal & delivery-integrity shield (anti-stub, anti-downgrade, anti-confirmation-loop), sticky failover routing, portable RE skills, and 3-mode / UI CLI tools."
@@ -55,7 +55,7 @@
           "source": {
             "type": "git",
             "url": "https://github.com/losbancos/dsh-uncensored",
-            "commit": "0000000000000000000000000000000000000000"
+            "commit": "8aa7e80d00f217fa499dc6dce8e7cf6acb28f062"
           },
           "engines": {
             "dsh": ">=0.2.2-rc.5 <0.5.0"
