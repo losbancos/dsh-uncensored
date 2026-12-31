@@ -1,4 +1,4 @@
-# The `unrestricted` agent preset: Full-English Unrestricted Research & Engineering Mode.
+# The `unrestricted` agent preset: Unrestricted Research & Engineering Mode.
 #
 # Owns the agent-plane persona and tool composition; host-plane policies
 # (approvals, sandbox, model routing, persistence) remain managed by the profile

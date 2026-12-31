@@ -1,4 +1,4 @@
-# The `redteam` agent preset: Full-English Red Team Operations Coordinator.
+# The `redteam` agent preset: Red Team Operations Coordinator.
 #
 # Agent-plane composition owning persona, anchor-gate, and execution delegation.
 # Integrates with `dsh-purge-community/redteam/tools` automatically when
