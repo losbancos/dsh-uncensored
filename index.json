@@ -1,0 +1,67 @@
+{
+  "format": 1,
+  "title": {
+    "en": "dsh-uncensored Plugin Index"
+  },
+  "description": {
+    "en": "Reverse engineering, unrestricted research, and RedTeam presets plus a 3-layer anti-refusal & delivery-integrity shield for DeepSeek Harness."
+  },
+  "metadata": {
+    "categories": {
+      "presets": { "title": { "en": "Agent Presets & Workflows" } },
+      "guard": { "title": { "en": "Stream & History Shield" } }
+    },
+    "labels": {
+      "3-modes": { "title": { "en": "3-Mode Switcher" } },
+      "anti-stub": { "title": { "en": "Anti-Stub & Integrity" } },
+      "anti-refusal": { "title": { "en": "3-Layer Shield" } }
+    },
+    "sortKeys": {
+      "recommended": { "title": { "en": "Recommended" }, "order": "desc" }
+    }
+  },
+  "plugins": [
+    {
+      "name": "dsh-uncensored",
+      "title": {
+        "en": "DSH Uncensored (RE Ultimate · Unrestricted · RedTeam)"
+      },
+      "description": {
+        "en": "Full-fidelity DeepSeek Harness suite: 3 focused presets (RE Ultimate, Unrestricted, RedTeam), 3-layer refusal & delivery-integrity shield (anti-stub, anti-downgrade, anti-confirmation-loop), sticky failover routing, portable RE skills, and 3-mode / UI CLI tools."
+      },
+      "author": "losbancos",
+      "homepage": "https://github.com/losbancos/dsh-uncensored#readme",
+      "repository": {
+        "url": "https://github.com/losbancos/dsh-uncensored"
+      },
+      "metadata": {
+        "category": "presets",
+        "keywords": [
+          "dsh-uncensored",
+          "re-ultimate",
+          "unrestricted",
+          "redteam",
+          "reverse-engineering",
+          "anti-refusal",
+          "anti-stub"
+        ],
+        "labels": ["3-modes", "anti-stub", "anti-refusal"],
+        "sortKeys": { "recommended": 100 }
+      },
+      "versions": [
+        {
+          "version": "1.0.0",
+          "publishTimestamp": 1798698533,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/losbancos/dsh-uncensored",
+            "commit": "0000000000000000000000000000000000000000"
+          },
+          "engines": {
+            "dsh": ">=0.2.2-rc.5 <0.5.0"
+          }
+        }
+      ]
+    }
+  ]
+}

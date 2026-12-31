@@ -1,0 +1,3 @@
+name: RedTeam
+description: "Red Team Operations Coordinator preset: multi-phase recon/assess/vuln-scan/exploit/internal commander with anchor-gate bootstrap, leaf-node subagent delegation, and optional Drill Console integration."
+order: 30

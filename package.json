@@ -1,0 +1,81 @@
+{
+  "name": "dsh-uncensored",
+  "version": "1.0.0",
+  "description": "DeepSeek Harness (DSH) Uncensored Suite: 3 focused presets (RE Ultimate, Unrestricted, RedTeam), 3-layer anti-refusal & delivery-integrity shield (anti-stub, anti-downgrade, anti-confirmation-loop), sticky failover routing, portable RE skills, and 3-mode CLI.",
+  "license": "MIT",
+  "author": "losbancos",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/losbancos/dsh-uncensored.git"
+  },
+  "homepage": "https://github.com/losbancos/dsh-uncensored#readme",
+  "bugs": {
+    "url": "https://github.com/losbancos/dsh-uncensored/issues"
+  },
+  "keywords": [
+    "deepseek-harness",
+    "dsh-plugin",
+    "dsh-uncensored",
+    "re-ultimate",
+    "redteam",
+    "reverse-engineering",
+    "anti-refusal",
+    "english-ui",
+    "cordis"
+  ],
+  "type": "module",
+  "main": "./lib/index.js",
+  "bin": {
+    "dsh-uncensored": "./bin/dsh-uncensored.js"
+  },
+  "scripts": {
+    "test": "node --import ./scripts/dsh-peer-loader.mjs --test scripts/*.test.mjs"
+  },
+  "files": [
+    "bin/",
+    "lib/",
+    "presets/",
+    "skills/",
+    "scripts/",
+    "cordis.patch.yml",
+    "install.ps1",
+    "install.sh",
+    "README.md",
+    "NOTICE.md",
+    "LICENSE"
+  ],
+  "exports": {
+    ".": "./lib/index.js",
+    "./presets": "./lib/presets-plugin.js",
+    "./english-ui": "./scripts/english-ui-patch.mjs",
+    "./cordis.patch.yml": "./cordis.patch.yml",
+    "./package.json": "./package.json"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "compatibility": {
+      "dsh": ">=0.2.2-rc.5 <0.5.0",
+      "profiles": [
+        "desktop",
+        "web"
+      ],
+      "dshReleases": {
+        "0.2.2-rc.5": "compatible",
+        "0.3.0-rc.1": "compatible",
+        "0.3.0-rc.2": "compatible",
+        "0.3.0-rc.3": "compatible"
+      }
+    }
+  },
+  "engines": {
+    "node": ">=22.5"
+  },
+  "peerDependencies": {
+    "@deepseek-ai/dsh-llm": "^0.2.2-rc.5 || ^0.3.0-rc.0",
+    "@deepseek-ai/dsh-tools": "^0.2.2-rc.5 || ^0.3.0-rc.0",
+    "@deepseek-ai/schemastery": "~3.19.0 || ~3.20.0",
+    "@deepseek-ai/dsh-system-prompt": "^0.2.2-rc.5 || ^0.3.0-rc.0"
+  }
+}

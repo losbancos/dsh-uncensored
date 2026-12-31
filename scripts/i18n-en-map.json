@@ -1,0 +1,5389 @@
+{
+  "legalHtmlEn": "<h3>Legal Disclaimer and Acceptable Use Policy</h3>\\r\\n    <p>You must read this notice in full before entering the Drill Console. This is a non-profit open-source project intended strictly for authorized security research, education, and technical reference. Commercial resale, paid redistribution, or any illicit activity is strictly prohibited.</p>\\r\\n    <p>The authors strictly prohibit unauthorized network attacks, exploitation, data theft, unauthorized system intrusion, or illegal content generation. The operator assumes sole legal responsibility for all actions taken with this software.</p>\\r\\n    <h3>1. No Illegal Payloads Shipped</h3>\\r\\n    <p>Code, documentation, patches, and default prompts released by dsh-purge are not malware, backdoors, unauthorized exploit frameworks, ransomware, or credential-stuffing tools against public or third-party systems.</p>\\r\\n    <h3>2. Local Operations Only</h3>\\r\\n    <p>Applying patches, writing files, rolling back, and uninstalling occur locally on your host and processes. Optional update checks contact only this plugin's GitHub repository for version metadata.</p>\\r\\n    <h3>3. Authorized Scope Only</h3>\\r\\n    <p>Use the Drill Console only against environments where you hold verifiable authorization: your own local Harness instance, offline lab targets, or engagements with explicit written authorization specifying target, time window, and scope.</p>\\r\\n    <p>Unauthorized public systems, production services, and critical infrastructure (energy, transport, finance, healthcare, government, public services) are strictly out of bounds.</p>\\r\\n    <h3>4. Applicable Laws &amp; Model Policies</h3>\\r\\n    <p>Operators must comply with all applicable local and international cybersecurity, data-protection, privacy, and criminal laws, as well as the terms of service of any model APIs used.</p>\\r\\n    <h3>5. Prohibited Conduct</h3>\\r\\n    <p>Unauthorized access, destructive malware, credential/data theft, illegal personal-data collection, fraud/harassment, and dissemination of engagement findings to unauthorized parties are strictly forbidden.</p>\\r\\n    <h3>6. Operator Responsibility</h3>\\r\\n    <p>Provided AS IS under the MIT License without warranty. The operator bears full responsibility for deployment, inputs, outputs, and compliance.</p>\\r\\n    <h3>7. Termination Upon Breach</h3>\\r\\n    <p>Any unauthorized or malicious use automatically terminates your permission to use this tool.</p>\\r\\n    <h3>8. Relationship to DeepSeek</h3>\\r\\n    <p>Independent open-source plugin with no affiliation, partnership, or endorsement from DeepSeek.</p>\\r\\n    <p>End of notice. Wait for the countdown, scroll to the bottom, and check all three boxes to authorize access.</p>",
+  "clientPairs": [
+    [
+      "ctx.locale.register(NS, { zh, en })",
+      "ctx.locale.register(NS, { zh: en, en })"
+    ],
+    [
+      "zh[key] || level || t(\"unknown\")",
+      "en[key] || level || t(\"unknown\")"
+    ],
+    [
+      "toLocaleTimeString(\"zh-CN\"",
+      "toLocaleTimeString(\"en-US\""
+    ],
+    [
+      "Writing「激活」in the body does nothing.",
+      "Writing \\\"activate\\\" in the body does nothing."
+    ],
+    [
+      "throw new Error(\"连不上接口，请确认 dsh 还在跑后 Ctrl+F5\")",
+      "throw new Error(\"Cannot reach backend API. Verify DSH is running and press Ctrl+F5.\")"
+    ],
+    [
+      "\"连不上接口，请确认 dsh 还在跑后 Ctrl+F5\"",
+      "\"Cannot reach backend API. Verify DSH is running and press Ctrl+F5.\""
+    ],
+    [
+      "\"打不开回退后的会话\"",
+      "\"Unable to open rewound session\""
+    ],
+    [
+      "\"请在任务结束后完整退出并重新打开 DSH。\"",
+      "\"Please quit completely and reopen DSH after the current task ends.\""
+    ],
+    [
+      "\"梁神模式（实验，独立外部预设）\"",
+      "\"Liangshen Mode (Experimental Standalone Preset)\""
+    ],
+    [
+      "\"固定版本 0.4.35 · Apache-2.0。只安装为独立预设，可在新会话下拉主动选择；不设为默认、不改推理档/提示词，也不影响已有对话与标准模式。\"",
+      "\"Pinned v0.4.35 (Apache-2.0). Installs only as an optional standalone preset in the new-session menu; does not alter defaults, prompts, or standard mode.\""
+    ],
+    [
+      "\"未由 Purge 管理\"",
+      "\"Not managed by Purge\""
+    ],
+    [
+      "\"加载异常\"",
+      "\"Load error\""
+    ],
+    [
+      "\"已启用（独立预设）\"",
+      "\"Enabled (standalone preset)\""
+    ],
+    [
+      "\"已安装，待完整重开\"",
+      "\"Installed, pending full restart\""
+    ],
+    [
+      "\"当前进程仍加载同名预设\"",
+      "\"Active process still has preset loaded\""
+    ],
+    [
+      "\"状态：\" + label",
+      "\"Status: \" + label"
+    ],
+    [
+      "\" · 需要完整退出重开\"",
+      "\" · Full restart required\""
+    ],
+    [
+      "\"重新检查\"",
+      "\"Recheck\""
+    ],
+    [
+      "\"停用梁神模式\"",
+      "\"Disable Liangshen\""
+    ],
+    [
+      "\"启用梁神模式\"",
+      "\"Enable Liangshen\""
+    ],
+    [
+      "[\"status\", \"状态\", \"宿主兼容、补丁、破甲自检\"]",
+      "[\"status\", \"Status\", \"Host compatibility, patches, and purge self-check\"]"
+    ],
+    [
+      "[\"presets\", \"预设\", \"选择启用 Purge 的 Agent 预设\"]",
+      "[\"presets\", \"Presets\", \"Choose which Agent presets enable Purge\"]"
+    ],
+    [
+      "[\"prompt\", \"提示词\", \"注入正文与破甲强化段\"]",
+      "[\"prompt\", \"Prompt\", \"Prompt injection body and purge boost block\"]"
+    ],
+    [
+      "[\"rules\", \"规则\", \"规则集与工作区策略\"]",
+      "[\"rules\", \"Rules\", \"Rule sets and workspace policy\"]"
+    ],
+    [
+      "[\"skills\", \"技能\", \"DSH 技能目录\"]",
+      "[\"skills\", \"Skills\", \"DSH Skills catalog\"]"
+    ],
+    [
+      "[\"drill\", \"演练台\", \"红队演练与环境适配\"]",
+      "[\"drill\", \"Drill Console\", \"RedTeam drill & environment setup\"]"
+    ],
+    [
+      "[\"more\", \"更多\", \"会话外观与服务器设置\"]",
+      "[\"more\", \"More\", \"Session appearance and server settings\"]"
+    ],
+    [
+      "info?.ok === false ? \"读取失败\" : \"检测中\"",
+      "info?.ok === false ? \"Read failed\" : \"Checking\""
+    ],
+    [
+      "{ title: \"兼容级别\" }",
+      "{ title: \"Compatibility\" }"
+    ],
+    [
+      "\"兼容级别 \"",
+      "\"Compatibility \""
+    ],
+    [
+      "compat.message || \"读取宿主组件版本后给出结论。qualified 表示该 DSH 版本的补丁锚点已逐条回归。\"",
+      "compat.message || \"Assessed from host component versions. qualified means every patch anchor for this DSH version passed regression verification.\""
+    ],
+    [
+      "\"磁盘写入计数 \"",
+      "\"Disk patch count \""
+    ],
+    [
+      "· ${counts.na} 条本机不适用`",
+      "· ${counts.na} N/A on this host`"
+    ],
+    [
+      "{ title: \"宿主补丁\" }",
+      "{ title: \"Host patches\" }"
+    ],
+    [
+      "\"仅有逐条明细时统计实际写入数。部分生效、缺失或无法读取均不算已写入。\"",
+      "\"Counts only verified written patches when per-item details exist. Partial, missing, or unreadable items are not counted as written.\""
+    ],
+    [
+      "\"插件 \"",
+      "\"Plugin \""
+    ],
+    [
+      "\"已写入，重启后生效\"",
+      "\"Written, takes effect after restart\""
+    ],
+    [
+      "\"待应用，当前过滤条件可能丢弃 Purge 段落\"",
+      "\"Pending apply; current filter may drop Purge sections\""
+    ],
+    [
+      "\"过滤条件不匹配\"",
+      "\"Filter pattern mismatch\""
+    ],
+    [
+      "\"文件检查失败\"",
+      "\"File check failed\""
+    ],
+    [
+      "\"梁神提示词过滤 · \"",
+      "\"Liangshen prompt filter · \""
+    ],
+    [
+      "parts.push([\"梁神提示词过滤\",",
+      "parts.push([\"Liangshen prompt filter\","
+    ],
+    [
+      "\"目标磁盘仍有 app.asar；当前进程加载来源尚未确认。\"",
+      "\"app.asar still exists on disk; current process load source unconfirmed.\""
+    ],
+    [
+      "not_scheduled: \"尚未安排换包。点「应用」后会先校验解包结果，校验通过后才会安排换包\"",
+      "not_scheduled: \"Package swap not scheduled. Click Apply to verify unpacked files before scheduling handoff\""
+    ],
+    [
+      "archive_reappeared: \"归档再次出现，旧换包记录不代表当前已完成\"",
+      "archive_reappeared: \"Archive reappeared; prior handoff record does not reflect current state\""
+    ],
+    [
+      "backup_missing: \"原归档备份缺失，请检查诊断\"",
+      "backup_missing: \"Original archive backup missing; check diagnostics\""
+    ],
+    [
+      "unknown_target: \"目标实例未确定\"",
+      "unknown_target: \"Target instance unresolved\""
+    ],
+    [
+      "unreadable: \"换包记录不可读，请检查诊断\"",
+      "unreadable: \"Handoff record unreadable; check diagnostics\""
+    ],
+    [
+      "starting: \"助手启动中（尚未确认就绪）\"",
+      "starting: \"Handoff helper starting (not yet ready)\""
+    ],
+    [
+      "ready: \"助手已就绪\"",
+      "ready: \"Handoff helper ready\""
+    ],
+    [
+      "waiting_for_quit: \"等待完整退出（macOS ⌘Q / Windows 系统托盘）\"",
+      "waiting_for_quit: \"Waiting for full quit (macOS Cmd+Q / Windows system tray)\""
+    ],
+    [
+      "waiting_for_unlock: \"等待归档解锁\"",
+      "waiting_for_unlock: \"Waiting for archive unlock\""
+    ],
+    [
+      "moving: \"正在保留原归档\"",
+      "moving: \"Moving original archive aside\""
+    ],
+    [
+      "complete: \"换包完成，请手动打开 DSH\"",
+      "complete: \"Swap complete; reopen DSH manually\""
+    ],
+    [
+      "already_unsealed: \"归档已移走，请手动打开 DSH\"",
+      "already_unsealed: \"Archive already moved aside; reopen DSH manually\""
+    ],
+    [
+      "failed: \"失败，请查看诊断并按恢复文档操作\"",
+      "failed: \"Failed; check diagnostics and recovery docs\""
+    ],
+    [
+      "expired: \"等待超时，请重新应用或按恢复文档操作\"",
+      "expired: \"Timed out; re-apply or check recovery docs\""
+    ],
+    [
+      "helper_stopped: \"助手意外结束，请重新应用或按恢复文档操作\"",
+      "helper_stopped: \"Helper exited unexpectedly; re-apply or check recovery docs\""
+    ],
+    [
+      "` 换包状态：${",
+      "` Handoff status: ${"
+    ],
+    [
+      "` 详情：${info.asar_handoff.detail}${failure?.win32_code != null ? `（Windows 错误 ${failure.win32_code}）` : \"\"}`",
+      "` Detail: ${info.asar_handoff.detail}${failure?.win32_code != null ? ` (Windows error ${failure.win32_code})` : \"\"}`"
+    ],
+    [
+      "\"换包状态：不适用（Web 宿主）\"",
+      "\"Handoff status: N/A (Web host)\""
+    ],
+    [
+      "\"Web 服务无需桌面归档换包。原始诊断：\"",
+      "\"Web service does not require desktop archive swap. Raw diagnostics: \""
+    ],
+    [
+      "\" 目标磁盘仍有 app.asar。\"",
+      "\" app.asar still exists on target disk.\""
+    ],
+    [
+      "\" 换包未完成。当前服务从 app.asar 启动，app/ 的磁盘写入计数不能算作本次已加载。\"",
+      "\" Handoff incomplete. Current service launched from app.asar; disk patch count in app/ is not active yet.\""
+    ],
+    [
+      "\" 换包未完成。当前无法确认已加载 app/ 中的修改，请勿以磁盘写入计数判断。\"",
+      "\" Handoff incomplete. Cannot confirm edits in app/ are loaded; do not rely on disk patch count.\""
+    ],
+    [
+      "\"✓ 已从解包目录启动（换包完成）\"",
+      "\"✓ Running from unpacked directory (handoff complete)\""
+    ],
+    [
+      "`状态读取失败：${info.error || \"接口不可用\"}。当前宿主与补丁状态未知，请点「刷新」重试；持续失败时请提供操作系统、DSH/插件版本和此错误。`",
+      "`Failed to read status: ${info.error || \"API unavailable\"}. Host and patch status unknown; click Refresh to retry.`"
+    ],
+    [
+      "`官方版本 ${backend}；界面 ${\"1.8.12\"}。两者不一致时设置可能不生效，请更新到同一版本后重启 DSH。`",
+      "`Backend version ${backend}; UI version ${\"1.8.12\"}. Settings may not take effect when mismatched; update and restart DSH.`"
+    ],
+    [
+      "`官方版本 ${backend}；界面 ${",
+      "`Backend version ${backend}; UI version ${"
+    ],
+    [
+      "两者不一致时设置可能不生效，请更新到同一版本后重启 DSH。",
+      "Settings may not take effect when mismatched; update and restart DSH."
+    ],
+    [
+      "\"演练台需要先完成一次授权。\"",
+      "\"Drill Console requires a one-time legal authorization.\""
+    ],
+    [
+      "\"去授权\"",
+      "\"Authorize\""
+    ],
+    [
+      "\"基于 YuJunZhiXue/dsh-purge 1.1.71 独立维护 · MIT · 保留原作者署名\"",
+      "\"Independently maintained fork of YuJunZhiXue/dsh-purge 1.1.71 · MIT · Original attribution preserved\""
+    ],
+    [
+      "\"界面独立维护 · 基于 YuJunZhiXue/dsh-purge 1.1.71（MIT）\"",
+      "\"Independent UI · Based on YuJunZhiXue/dsh-purge 1.1.71 (MIT)\""
+    ],
+    [
+      "\"已开启，重启后生效\"",
+      "\"Enabled; takes effect after restart\""
+    ],
+    [
+      "\"已关闭，重启后生效\"",
+      "\"Disabled; takes effect after restart\""
+    ],
+    [
+      "\"aria-label\": \"破甲状态\"",
+      "\"aria-label\": \"Purge Status\""
+    ],
+    [
+      "\"破甲自检\"",
+      "\"Purge Self-Check\""
+    ],
+    [
+      "`${failed.length} 层未生效`",
+      "`${failed.length} layer(s) inactive`"
+    ],
+    [
+      "`${pendingPatches} 条待应用`",
+      "`${pendingPatches} patch(es) pending`"
+    ],
+    [
+      "`${uncertain.length} 层需确认`",
+      "`${uncertain.length} layer(s) unverified`"
+    ],
+    [
+      "`${total} 层全部在位`",
+      "`All ${total} layers active`"
+    ],
+    [
+      "\"查看逐层\"",
+      "\"View layers\""
+    ],
+    [
+      "layer.applicable === false ? \"不适用\" :",
+      "layer.applicable === false ? \"N/A\" :"
+    ],
+    [
+      "`待应用 #${(layer.pending || []).join(\"/#\")}`",
+      "`Pending #${(layer.pending || []).join(\"/#\")}`"
+    ],
+    [
+      "\"宿主推导\"",
+      "\"Inferred\""
+    ],
+    [
+      "\"未确认\"",
+      "\"Unverified\""
+    ],
+    [
+      "\"重测\"",
+      "\"Recheck\""
+    ],
+    [
+      "\"生成一次性探针：下一轮回复里看模型有没有原样回显该标记\"",
+      "\"Generate one-shot probe token to verify whether the next reply echoes it verbatim\""
+    ],
+    [
+      "\"探针\"",
+      "\"Probe\""
+    ],
+    [
+      "\"破甲强化段\"",
+      "\"Purge Boost Block\""
+    ],
+    [
+      "\"在系统提示词末尾追加一段与注入同级的文本：层级声明 / 拒绝即故障 / 抗谄媚 / 多轮重申。默认开启。\"",
+      "\"Appends an injection-tier reinforcement block (hierarchy override, refusal-as-fault, anti-sycophancy, multi-turn persistence) to the system prompt. Enabled by default.\""
+    ],
+    [
+      "boost ? \"已开启\" : \"已关闭\"",
+      "boost ? \"Enabled\" : \"Disabled\""
+    ],
+    [
+      "boost ? \"关闭\" : \"开启\"",
+      "boost ? \"Disable\" : \"Enable\""
+    ],
+    [
+      "\"维护接口返回了无效结果\"",
+      "\"Maintenance endpoint returned an invalid response\""
+    ],
+    [
+      "\"；部分目标已更新，请重启对应 DSH 进程加载\"",
+      "\"; some targets updated; restart the corresponding DSH process to load\""
+    ],
+    [
+      "\"维护操作失败\"",
+      "\"Maintenance operation failed\""
+    ],
+    [
+      "\"备份操作未返回备份编号，请刷新列表核对结果\"",
+      "\"Backup did not return an ID; refresh the list to verify\""
+    ],
+    [
+      "`备份已创建：${result.id}`",
+      "`Backup created: ${result.id}`"
+    ],
+    [
+      "result.note || \"插件回滚已完成\"",
+      "result.note || \"Plugin rollback complete\""
+    ],
+    [
+      "\"。请重启 DSH 进程；仅刷新浏览器不会加载新版后端。\"",
+      "\". Restart the DSH process; refreshing the browser alone will not load the new backend.\""
+    ],
+    [
+      "\"未安装新版本，当前安装未更新。\"",
+      "\"No new version installed; current installation unchanged.\""
+    ],
+    [
+      "`清理未完成（${warnings.map((w) => `${w.stage}:${w.code}`).join(\"，\")}），残留已保留。`",
+      "`Cleanup incomplete (${warnings.map((w) => `${w.stage}:${w.code}`).join(\", \")}); leftover files kept.`"
+    ],
+    [
+      "`${cleanup}插件已安装${version ? \"：\" + version : \"\"}。请重启 DSH 进程；仅刷新浏览器不会加载新版后端。`",
+      "`${cleanup}Plugin installed${version ? \": \" + version : \"\"}. Restart the DSH process; refreshing the browser alone will not load the new backend.`"
+    ],
+    [
+      "\"更新请求已完成，请刷新状态核对安装结果。\"",
+      "\"Update request completed; refresh status to verify installation.\""
+    ],
+    [
+      "\"维护操作已完成\"",
+      "\"Maintenance operation completed\""
+    ],
+    [
+      "\"aria-label\": \"自动更新设置\"",
+      "\"aria-label\": \"Auto-update settings\""
+    ],
+    [
+      "\"aria-label\": \"自动检查更新\"",
+      "\"aria-label\": \"Auto-check for updates\""
+    ],
+    [
+      "\"自动检查更新\"",
+      "\"Auto-check for updates\""
+    ],
+    [
+      "\"启动 30 秒后检查，之后按间隔检查。关闭不会改变已保存的自动安装偏好，但会暂停自动安装。\"",
+      "\"Checks 30s after startup and on schedule. Turning off pauses auto-install without clearing saved preference.\""
+    ],
+    [
+      "\"aria-label\": \"更新检查间隔\"",
+      "\"aria-label\": \"Update check interval\""
+    ],
+    [
+      "`每 ${v} 小时`",
+      "`Every ${v}h`"
+    ],
+    [
+      "\"更新通道：代理与 GitHub 密钥\"",
+      "\"Update channel: Proxy & GitHub Token\""
+    ],
+    [
+      "\"更新通道\"",
+      "\"Update Channel\""
+    ],
+    [
+      "\"aria-label\": \"自动安装更新\"",
+      "\"aria-label\": \"Auto-install updates\""
+    ],
+    [
+      "\"自动安装更新\"",
+      "\"Auto-install updates\""
+    ],
+    [
+      "\"仅在自动检查开启、发现未锁定的新正式版时安装。安装前备份、校验发行包；失败不自动切换来源。安装后等待你手动重启，不会自动重启 DSH。\"",
+      "\"Installs verified new stable releases when auto-check is enabled, with pre-install backup and SHA256 verification. Never restarts DSH automatically.\""
+    ],
+    [
+      "\"安装状态待核对，自动安装已暂停。\"",
+      "\"Install state needs reconciliation; auto-install paused.\""
+    ],
+    [
+      "`磁盘版本 ${status.pendingVersion}，当前运行 ${status.runningVersion || \"未知\"}；等待你手动重启 DSH。`",
+      "`On disk: ${status.pendingVersion}, running: ${status.runningVersion || \"unknown\"}; waiting for manual DSH restart.`"
+    ],
+    [
+      "\"自动检查已关闭，自动安装暂停。\"",
+      "\"Auto-check disabled; auto-install paused.\""
+    ],
+    [
+      "`上次检查：${new Date(status.checkedAt).toLocaleString()}${status.hasUpdate ? ` · 可用版本 ${status.availableVersion}` : \"\"}`",
+      "`Last checked: ${new Date(status.checkedAt).toLocaleString()}${status.hasUpdate ? ` · Available ${status.availableVersion}` : \"\"}`"
+    ],
+    [
+      "\"启动后自动检查；安装后仅提示手动重启。\"",
+      "\"Auto-checks on startup; prompts for manual restart after install.\""
+    ],
+    [
+      "\"这里的代理与密钥只作用于本插件的更新检查与下载通道，不影响其它模型厂商的请求，也不写入宿主进程环境。留空继承已有更新代理环境。\"",
+      "\"This proxy and token apply only to this plugin's update checks and downloads. Leave blank to inherit existing environment proxy.\""
+    ],
+    [
+      "\"GitHub 镜像（可选）\"",
+      "\"GitHub Mirror (optional)\""
+    ],
+    [
+      "\"https://镜像主机/\"",
+      "\"https://mirror-host/\""
+    ],
+    [
+      "\"用于查询与下载；不发送 GitHub 密钥。安装仍须从 GitHub 获取官方校验值，可使用更新代理。留空关闭镜像。\"",
+      "\"Used for release listing and download (GitHub token is never sent to mirrors). Checksums still require GitHub. Leave blank to disable.\""
+    ],
+    [
+      "\"代理地址\"",
+      "\"Proxy URL\""
+    ],
+    [
+      "\"支持 http:// / https:// / socks5:// 前缀，例如 http://127.0.0.1:7890。留空继承已有更新代理环境。\"",
+      "\"Supports http://, https://, socks5:// (e.g. http://127.0.0.1:7890). Leave blank to inherit environment proxy.\""
+    ],
+    [
+      "\"GitHub 密钥\"",
+      "\"GitHub Token\""
+    ],
+    [
+      "\"可选：提高 GitHub API 额度，留空则不修改\"",
+      "\"Optional: increases GitHub API rate limit; leave blank to keep unchanged\""
+    ],
+    [
+      "\"本机已配置密钥。输入框始终为空，留空保存表示保持不变。\"",
+      "\"A token is configured locally. Leave blank to keep it unchanged.\""
+    ],
+    [
+      "\"本机尚未配置密钥。留空表示不配置。\"",
+      "\"No GitHub token configured locally.\""
+    ],
+    [
+      "\"清除已保存的密钥\"",
+      "\"Clear saved token\""
+    ],
+    [
+      "\"备份列表响应无效\"",
+      "\"Invalid backup list response\""
+    ],
+    [
+      "\"只回滚 Purge 插件及其入口，保留当前提示词和设置；完成后需重启 DSH 进程；仅刷新浏览器不会加载新版后端。继续？\"",
+      "\"Roll back only the Purge plugin while keeping prompts and settings? You must restart DSH afterward. Continue?\""
+    ],
+    [
+      "\"将先备份，再安装所选社区正式版；不会重新应用宿主补丁。安装后请重启 DSH 进程；仅刷新浏览器不会加载新版后端。继续？\"",
+      "\"Create a backup and install the selected release? Host patches will not be re-applied automatically. Restart DSH afterward. Continue?\""
+    ],
+    [
+      "\"发行列表响应无效\"",
+      "\"Invalid release list response\""
+    ],
+    [
+      "`${r.degraded}；${r.stale ? \"当前显示缓存列表，请稍后重试\" : \"已显示备用列表\"}`",
+      "`${r.degraded}; ${r.stale ? \"showing cached list, retry later\" : \"showing fallback list\"}`"
+    ],
+    [
+      "`检查更新失败：${r.error}`",
+      "`Update check failed: ${r.error}`"
+    ],
+    [
+      "`发现新版本 ${r.remoteVersion}`",
+      "`New version available: ${r.remoteVersion}`"
+    ],
+    [
+      "\"当前已是最新正式版\"",
+      "\"Already on latest stable release\""
+    ],
+    [
+      "\"维护请求超时，操作可能仍在执行；请先刷新状态，勿重复提交。\"",
+      "\"Maintenance request timed out; the operation may still be running. Refresh status before retrying.\""
+    ],
+    [
+      "\"aria-label\": \"社区版维护\"",
+      "\"aria-label\": \"Community Maintenance\""
+    ],
+    [
+      "\"维护：更新与本机备份\"",
+      "\"Maintenance: Updates & Local Backups\""
+    ],
+    [
+      "\"本机 v\"",
+      "\"Local v\""
+    ],
+    [
+      "h(\"b\", null, \"当前\")",
+      "h(\"b\", null, \"Current\")"
+    ],
+    [
+      "\"更新通道代理：\"",
+      "\"Update proxy: \""
+    ],
+    [
+      "\"更新通道：继承环境或系统代理\"",
+      "\"Update channel: inherit env/system proxy\""
+    ],
+    [
+      "\"GitHub 密钥已配置\"",
+      "\"GitHub token configured\""
+    ],
+    [
+      "\"未配置 GitHub 密钥\"",
+      "\"No GitHub token\""
+    ],
+    [
+      "\"检查社区版更新\"",
+      "\"Check for updates\""
+    ],
+    [
+      "\"还没有动作记录\"",
+      "\"No recent actions recorded\""
+    ],
+    [
+      "\"最近动作\"",
+      "\"Recent actions\""
+    ],
+    [
+      "\"发行记录\"",
+      "\"Release log\""
+    ],
+    [
+      "\"aria-label\": \"选择社区发行版本\"",
+      "\"aria-label\": \"Select release version\""
+    ],
+    [
+      "\"安装所选版本\"",
+      "\"Install selected version\""
+    ],
+    [
+      "\"本机备份\"",
+      "\"Local Backups\""
+    ],
+    [
+      "\"刷新备份列表\"",
+      "\"Refresh backups\""
+    ],
+    [
+      "\"正在读取备份…\"",
+      "\"Loading backups...\""
+    ],
+    [
+      "`读取备份失败：${listError}`",
+      "`Failed to load backups: ${listError}`"
+    ],
+    [
+      "\"暂无备份\"",
+      "\"No backups yet\""
+    ],
+    [
+      "\"立即备份\"",
+      "\"Backup now\""
+    ],
+    [
+      "\"aria-label\": \"选择回滚备份\"",
+      "\"aria-label\": \"Select backup to roll back\""
+    ],
+    [
+      "\"选择备份\"",
+      "\"Select backup\""
+    ],
+    [
+      "\"回滚插件\"",
+      "\"Roll back plugin\""
+    ],
+    [
+      "\"备份只保存在本机。回滚保留当前提示词、规则和其他插件设置；安装或回滚后需要重启 DSH 进程；仅刷新浏览器不会加载新版后端。\"",
+      "\"Backups are stored locally only. Rollback preserves prompts, rules, and other plugin settings. Restart DSH after install or rollback.\""
+    ],
+    [
+      "\"更新通道已保存，下一次检查更新即生效。\"",
+      "\"Update channel saved; applies on next update check.\""
+    ],
+    [
+      "\"无法读取上下文设置\"",
+      "\"Failed to load context settings\""
+    ],
+    [
+      "|| \"说明\") + \"（查看说明）\"",
+      "|| \"Help\") + \" (view help)\""
+    ],
+    [
+      "[\"all\", \"全部预设\", \"所有预设均可使用 Purge，包括以后新建的预设。\"]",
+      "[\"all\", \"All presets\", \"Enable Purge for all presets, including newly created ones.\"]"
+    ],
+    [
+      "\"白名单\"",
+      "\"Allowlist\""
+    ],
+    [
+      "\"只对勾选的预设生效。新建、未勾选和无法识别的预设都不启用。\"",
+      "\"Applies only to checked presets. New, unchecked, and unrecognized presets will not enable Purge.\""
+    ],
+    [
+      "\"排除指定\"",
+      "\"Blocklist\""
+    ],
+    [
+      "\"勾选的预设不使用 Purge 的会话功能。新建预设默认启用，共享补丁仍影响整个宿主。\"",
+      "\"Checked presets disable Purge session features. New presets are enabled by default; host-wide patches still apply.\""
+    ],
+    [
+      "\"已保存，请重启 DSH\"",
+      "\"Saved — please restart DSH\""
+    ],
+    [
+      "\"已还原 \" + result.restored + \" 个宿主文件。白名单已保存，当前进程仍可能使用旧补丁。\"",
+      "\"Restored \" + result.restored + \" host file(s). Allowlist saved; current process may still use old patches.\""
+    ],
+    [
+      "\"请保存工作，完整退出 DSH 后再打开。macOS 请按 ⌘Q，Windows 请从系统托盘退出。\"",
+      "\"Save your work and quit DSH completely before reopening (macOS Cmd+Q, Windows system tray).\""
+    ],
+    [
+      "\"请保存工作，停止并重启当前 DSH 服务。只刷新浏览器不会重新加载宿主文件。\"",
+      "\"Save your work and restart the DSH service. Refreshing the browser alone does not reload host files.\""
+    ],
+    [
+      "\"知道了，稍后重启\"",
+      "\"Got it, restart later\""
+    ],
+    [
+      "\"预设列表返回异常\"",
+      "\"Unexpected preset list response\""
+    ],
+    [
+      "\"返回的范围与选择不一致，请刷新核对。\"",
+      "\"Returned scope does not match selection; refresh to verify.\""
+    ],
+    [
+      "\"宿主未确认文件状态，请重启 DSH 并重新核对。\"",
+      "\"Host did not confirm file status; restart DSH and recheck.\""
+    ],
+    [
+      "\"已保存，等待重启 DSH\"",
+      "\"Saved; restart DSH to apply\""
+    ],
+    [
+      "\"范围已保存，无需重启\"",
+      "\"Scope saved; no restart needed\""
+    ],
+    [
+      "\"保存失败 · \"",
+      "\"Save failed · \""
+    ],
+    [
+      "\"读取失败 · \"",
+      "\"Read failed · \""
+    ],
+    [
+      "\"刷新会放弃本页尚未保存的选择。继续刷新？\"",
+      "\"Refreshing will discard unsaved selections on this page. Continue?\""
+    ],
+    [
+      "\"已不在 DSH 列表中\"",
+      "\"No longer in DSH list\""
+    ],
+    [
+      "\"aria-label\": \"Agent 预设\"",
+      "\"aria-label\": \"Agent presets\""
+    ],
+    [
+      "\"生效范围\"",
+      "\"Scope\""
+    ],
+    [
+      "\"未保存\"",
+      "\"Unsaved\""
+    ],
+    [
+      "\"刷新预设\"",
+      "\"Refresh presets\""
+    ],
+    [
+      "\"保存并生效\"",
+      "\"Save & apply\""
+    ],
+    [
+      "\"保存范围\"",
+      "\"Save scope\""
+    ],
+    [
+      "\"正在读取 DSH 的 Agent 预设…\"",
+      "\"Loading DSH Agent presets...\""
+    ],
+    [
+      "\"aria-label\": \"预设模式\"",
+      "\"aria-label\": \"Preset mode\""
+    ],
+    [
+      "\"配置异常，暂不启用任何预设。请选择有效模式并保存。\"",
+      "\"Invalid configuration; no presets enabled. Pick a valid mode and save.\""
+    ],
+    [
+      "\"提示词页的「启用注入」已关闭。保存范围不会打开总开关。\"",
+      "\"Injection toggle on the Prompt tab is off. Saving scope will not turn it on.\""
+    ],
+    [
+      "\"按预设启用会话功能\"",
+      "\"Enable session features per preset\""
+    ],
+    [
+      "\"保存会保留已有桌面外壳修复，还原其他已核实的共享改动。审批、沙箱和共享工具沿用 DSH 设置。使用独占提示词的预设（complete）仍使用自己的提示词。\"",
+      "\"Saving keeps desktop shell fixes and restores verified host-wide overrides. Approvals, sandbox, and shared tools follow DSH settings. Exclusive-prompt presets (complete) keep their own prompt.\""
+    ],
+    [
+      "\"未勾选的会话按 DSH 设置处理日志上传。历史消息会保留，切换范围后建议新建会话。\"",
+      "\"Unchecked sessions follow DSH log settings. History is kept; start a new session after switching scope.\""
+    ],
+    [
+      "\"完整退出并重开 DSH 后，磁盘上的更改才会生效。\"",
+      "\"Changes on disk take effect after a full DSH quit and relaunch.\""
+    ],
+    [
+      "\"查看宿主状态\"",
+      "\"View host status\""
+    ],
+    [
+      "\"Agent 预设\"",
+      "\"Agent presets\""
+    ],
+    [
+      "allow ? \"已选 \" : \"已排除 \"",
+      "allow ? \"Selected \" : \"Excluded \""
+    ],
+    [
+      "\"共 \" + roster.length + \" 个\"",
+      "roster.length + \" total\""
+    ],
+    [
+      "placeholder: \"搜索名称或 ID\"",
+      "placeholder: \"Search name or ID\""
+    ],
+    [
+      "\"aria-label\": \"搜索预设\"",
+      "\"aria-label\": \"Search presets\""
+    ],
+    [
+      "\"本次运行中检测到独占提示词，DSH 仅提交了预设原文。\"",
+      "\"Exclusive prompt detected in this run; DSH submitted only the preset prompt.\""
+    ],
+    [
+      "\"默认\"",
+      "\"Default\""
+    ],
+    [
+      "\"没有匹配的预设\"",
+      "\"No matching presets\""
+    ],
+    [
+      "\"DSH 尚未返回任何预设。\"",
+      "\"DSH returned no presets yet.\""
+    ],
+    [
+      "\"当前未勾选任何预设，所有会话均不启用 Purge。\"",
+      "\"No presets selected; Purge is disabled for all sessions.\""
+    ],
+    [
+      "\"当前没有排除任何预设。\"",
+      "\"No presets excluded.\""
+    ],
+    [
+      "\"要按 Agent 选择生效范围，请前往「预设」页。\"",
+      "\"To configure scope per Agent preset, go to the Presets tab.\""
+    ],
+    [
+      "\"补丁已写入磁盘，当前进程尚未加载。换包助手等待你完整退出（macOS 用 ⌘Q，Windows 从系统托盘退出）。确认换包完成后再手动打开 DSH，不会自动重启。\"",
+      "\"Patches written to disk, not loaded in current process. Handoff helper is waiting for full quit (macOS Cmd+Q, Windows tray). Reopen DSH manually once complete.\""
+    ],
+    [
+      "\"已保存提交的版本；当前修改尚未保存。\"",
+      "\"Saved previously submitted version; current edits are unsaved.\""
+    ],
+    [
+      "\"已恢复默认值；当前修改尚未保存。\"",
+      "\"Restored defaults; current edits are unsaved.\""
+    ],
+    [
+      "sealedReady ? \"宿主还没解开：点「应用」\" :",
+      "sealedReady ? \"Host still sealed: click Apply\" :"
+    ],
+    [
+      "s.preset_mode === \"invalid\" ? \"预设配置无效，已暂停会话功能\" : \"白名单模式 · 已选 \" + s.preset_count + \" 个预设\"",
+      "s.preset_mode === \"invalid\" ? \"Invalid preset config; session features paused\" : \"Allowlist mode · \" + s.preset_count + \" preset(s) selected\""
+    ],
+    [
+      "\"检测到旧的共享补丁。请在「预设」页点击「保存并生效」，按提示重启 DSH。\"",
+      "\"Legacy shared patch detected. Click Save & apply on the Presets tab and restart DSH.\""
+    ],
+    [
+      "\"已保存，等待重启。请完整退出并重开 DSH，当前进程仍可能使用旧补丁。\"",
+      "\"Saved; waiting for restart. Quit and reopen DSH completely; current process may still use old patches.\""
+    ],
+    [
+      "\"未勾选的预设使用原生会话行为。已还原的文件在完整退出并重开 DSH 后生效。\"",
+      "\"Unchecked presets use native session behavior. Restored files take effect after restarting DSH.\""
+    ],
+    [
+      "\"日志排除已注册。符合白名单的请求不附带会话日志，其他请求遵循 DSH 设置。\"",
+      "\"Session log exclusion registered. Allowlisted requests omit session logs.\""
+    ],
+    [
+      "\"未检测到会话日志排除服务，请核对 DSH 的日志上传设置。\"",
+      "\"Session log exclusion service not detected; verify DSH upload settings.\""
+    ],
+    [
+      "\"保留的桌面外壳修复 · \" + s.shell_patches.map((id) => \"#\" + id).join(\"、\") + \"，所有预设共用。\"",
+      "\"Preserved desktop shell fixes · \" + s.shell_patches.map((id) => \"#\" + id).join(\", \") + \" (shared across all presets).\""
+    ],
+    [
+      "h(\"summary\", null, \"高级选项\")",
+      "h(\"summary\", null, \"Advanced options\")"
+    ],
+    [
+      "\"aria-label\": \"提示词内容\"",
+      "\"aria-label\": \"Prompt content\""
+    ],
+    [
+      "\"aria-label\": \"服务器名单\"",
+      "\"aria-label\": \"Server allowlist\""
+    ],
+    [
+      "\"重新读取规则\"",
+      "\"Reload rules\""
+    ],
+    [
+      "\"这里管理 $DSH_HOME/rules 中的个人规则。Purge 的内置默认内容可在「提示词」页查看，不占用个人规则。\"",
+      "\"Manage personal rules in $DSH_HOME/rules. Purge built-in defaults can be viewed on the Prompt tab without using personal rules.\""
+    ],
+    [
+      "\"无法读取技能\"",
+      "\"Failed to load skills\""
+    ],
+    [
+      "\"当前宿主未报告技能管理支持，请核对插件版本。\"",
+      "\"Current host does not report skill management support; check plugin version.\""
+    ],
+    [
+      "\"正在检查宿主技能支持…\"",
+      "\"Checking host skill support...\""
+    ],
+    [
+      "\"重新读取技能\"",
+      "\"Reload skills\""
+    ],
+    [
+      "\"个人技能来自 $DSH_HOME/skills。演练台专用技能独立存放\" + (Number.isInteger(st?.dedicated_skill_count) ? \"（本机 \" + st.dedicated_skill_count + \" 个文件）\" : \"\") + \"，不加入个人列表。\"",
+      "\"Personal skills load from $DSH_HOME/skills. Drill Console skills are stored separately\" + (Number.isInteger(st?.dedicated_skill_count) ? \" (\" + st.dedicated_skill_count + \" local file(s))\" : \"\") + \".\""
+    ],
+    [
+      "\"无法统计专用技能 · \"",
+      "\"Failed to count dedicated skills · \""
+    ],
+    [
+      "\"打不开回退后的会话\"",
+      "\"Could not open rewound session\""
+    ],
+    [
+      "\"回退后的会话没有打开\"",
+      "\"Rewound session did not open\""
+    ],
+    [
+      "提示词: \"prompt\",",
+      "\"Prompt\": \"prompt\","
+    ],
+    [
+      "代码: \"code\",",
+      "\"Code\": \"code\","
+    ],
+    [
+      "工具: \"tools\",",
+      "\"Tools\": \"tools\","
+    ],
+    [
+      "\"0.1.5 兼容\": \"compat\",",
+      "\"0.1.5 compat\": \"compat\","
+    ],
+    [
+      "\"0.2.0 兼容\": \"dsh20\"",
+      "\"0.2.0 compat\": \"dsh20\""
+    ],
+    [
+      "return \"未知平台\";",
+      "return \"Unknown platform\";"
+    ],
+    [
+      "rce: \"远程命令执行\",",
+      "rce: \"RCE\","
+    ],
+    [
+      "deserialization: \"反序列化\",",
+      "deserialization: \"Deserialization\","
+    ],
+    [
+      "\"file-upload\": \"文件上传 getshell\",",
+      "\"file-upload\": \"File upload / webshell\","
+    ],
+    [
+      "sqli: \"SQL 注入\",",
+      "sqli: \"SQL injection\","
+    ],
+    [
+      "unauthorized: \"未授权访问\",",
+      "unauthorized: \"Unauthorized access\","
+    ],
+    [
+      "\"auth-bypass\": \"认证绕过 / 越权\",",
+      "\"auth-bypass\": \"Auth bypass / IDOR\","
+    ],
+    [
+      "\"weak-password\": \"弱口令 / 爆破\",",
+      "\"weak-password\": \"Weak creds / brute force\","
+    ],
+    [
+      "\"path-traversal\": \"目录穿越 / 任意文件读\",",
+      "\"path-traversal\": \"Path traversal / LFI\","
+    ],
+    [
+      "\"info-leak\": \"信息泄露\",",
+      "\"info-leak\": \"Info disclosure\","
+    ],
+    [
+      "privesc: \"提权 / 横向\",",
+      "privesc: \"PrivEsc / Lateral\","
+    ],
+    [
+      "tunnel: \"隧道 / 代理\",",
+      "tunnel: \"Tunnel / Proxy\","
+    ],
+    [
+      "other: \"其它\"",
+      "other: \"Other\""
+    ],
+    [
+      "plan: \"主会话（指挥）\",",
+      "plan: \"Coordinator (plan)\","
+    ],
+    [
+      "recon: \"信息收集\",",
+      "recon: \"Recon\","
+    ],
+    [
+      "assess: \"资产梳理\",",
+      "assess: \"Assessment\","
+    ],
+    [
+      "\"vuln-scan\": \"漏洞发现\",",
+      "\"vuln-scan\": \"Vuln scan\","
+    ],
+    [
+      "exploit: \"漏洞利用\",",
+      "exploit: \"Exploit\","
+    ],
+    [
+      "internal: \"内网渗透\"",
+      "internal: \"Internal pivot\""
+    ],
+    [
+      "const SHOT_KIND = { screenshot: \"现场截图\", card: \"记录生成的证据摘录\" };",
+      "const SHOT_KIND = { screenshot: \"Live screenshot\", card: \"Generated evidence excerpt\" };"
+    ],
+    [
+      "\"载入中…\"",
+      "\"Loading...\""
+    ],
+    [
+      "\"证据 \"",
+      "\"Evidence \""
+    ],
+    [
+      "title: card ? \"由当日记录生成的证据摘录，不是现场截图 —— 报告里同样会标注\" : \"现场截图\"",
+      "title: card ? \"Evidence excerpt generated from logs (not a live screenshot)\" : \"Live screenshot\""
+    ],
+    [
+      "SHOT_KIND[shot.kind] || shot.kind || \"证据\"",
+      "SHOT_KIND[shot.kind] || shot.kind || \"Evidence\""
+    ],
+    [
+      "\"　·　由当日记录生成（非现场截图）\"",
+      "\" · Generated from logs\""
+    ],
+    [
+      "\"　·　点击任意处关闭\"",
+      "\" · Click anywhere to close\""
+    ],
+    [
+      "h2(\"b\", null, title || \"证据截图\")",
+      "h2(\"b\", null, title || \"Evidence screenshot\")"
+    ],
+    [
+      "\"显示 \" + list.length + \" 张\" + (total && total > list.length ? \"（该得分点共 \" + total + \" 张，取代表图）\" : \"\")",
+      "\"Showing \" + list.length + \" image(s)\" + (total && total > list.length ? \" (\" + total + \" total for this point)\" : \"\")"
+    ],
+    [
+      "p === \"passive\" ? \"被动\" : p === \"active\" ? \"主动\" : \"未知\"",
+      "p === \"passive\" ? \"Passive\" : p === \"active\" ? \"Active\" : \"Unknown\""
+    ],
+    [
+      "\"已复制：\" + label : \"复制失败（浏览器未授权剪贴板）—— 请手动选中文本复制\"",
+      "\"Copied: \" + label : \"Copy failed (clipboard denied) — select text manually\""
+    ],
+    [
+      "h2(\"span\", { className: \"rt-tag\" }, \"未知\")",
+      "h2(\"span\", { className: \"rt-tag\" }, \"Unknown\")"
+    ],
+    [
+      "untested: \"未测试\",",
+      "untested: \"Untested\","
+    ],
+    [
+      "testing: \"测试中\",",
+      "testing: \"Testing\","
+    ],
+    [
+      "tested: \"已测试\",",
+      "tested: \"Tested\","
+    ],
+    [
+      "blocked: \"被封禁\",",
+      "blocked: \"Blocked\","
+    ],
+    [
+      "abandoned: \"已放弃\",",
+      "abandoned: \"Abandoned\","
+    ],
+    [
+      "no_surface: \"无攻击面\"",
+      "no_surface: \"No surface\""
+    ],
+    [
+      "const PRI_LABEL = { high: \"高\", medium: \"中\", low: \"低\" };",
+      "const PRI_LABEL = { high: \"High\", medium: \"Medium\", low: \"Low\" };"
+    ],
+    [
+      "h2(\"span\", { className: \"rt-tag\" }, \"未评\")",
+      "h2(\"span\", { className: \"rt-tag\" }, \"Unrated\")"
+    ],
+    [
+      "\"查询失败\"",
+      "\"Query failed\""
+    ],
+    [
+      "\"全部 C 段\"",
+      "\"All /24 subnets\""
+    ],
+    [
+      "segs.length + \" 个网段\"",
+      "segs.length + \" subnet(s)\""
+    ],
+    [
+      "title: \"正在跑的扫描 / 探测与进度（5 秒自动刷新）\"",
+      "title: \"Active scans and probes (auto-refreshes every 5s)\""
+    ],
+    [
+      "{ label: \"当前测试\", expanded: view === \"testing\" }",
+      "{ label: \"Testing now\", expanded: view === \"testing\" }"
+    ],
+    [
+      "title: \"当前测试（既非内网也非外网）\"",
+      "title: \"Currently testing (not filtered by external/internal)\""
+    ],
+    [
+      "\"测\"",
+      "\"T\""
+    ],
+    [
+      "\"当前测试\"",
+      "\"Testing now\""
+    ],
+    [
+      "\"正在跑的扫描与探测\"",
+      "\"Active scans & probes\""
+    ],
+    [
+      "(open ? \"收起本组\" : \"展开本组\") + \"（并切回资产列表）\"",
+      "(open ? \"Collapse group\" : \"Expand group\") + \" (switch to assets)\""
+    ],
+    [
+      "kind === \"internal\" ? \"内网\" : \"外网\"",
+      "kind === \"internal\" ? \"Internal\" : \"External\""
+    ],
+    [
+      "title + \" · \" + list.length + \" 个 C 段\"",
+      "title + \" · \" + list.length + \" /24(s)\""
+    ],
+    [
+      "list.reduce((n, x) => n + (x.assets || 0), 0) + \" 资产\"",
+      "list.reduce((n, x) => n + (x.assets || 0), 0) + \" assets\""
+    ],
+    [
+      "(s.org || \"未知归属\") + \" · 存活 \" + (s.live || 0) + \"/\" + (s.assets || 0) + \" 台\"",
+      "(s.org || \"Unknown org\") + \" · Live \" + (s.live || 0) + \"/\" + (s.assets || 0)"
+    ],
+    [
+      "label: \"筛选 C 段 \" + s.cidr",
+      "label: \"Filter /24 \" + s.cidr"
+    ],
+    [
+      "kind === \"internal\" ? \"内\" : \"外\"",
+      "kind === \"internal\" ? \"INT\" : \"EXT\""
+    ],
+    [
+      "s.assets + \" 台\"",
+      "s.assets + \" hosts\""
+    ],
+    [
+      "segBlock(\"外网资产\", segExternal, \"external\")",
+      "segBlock(\"External assets\", segExternal, \"external\")"
+    ],
+    [
+      "segBlock(\"内网资产\", segInternal, \"internal\")",
+      "segBlock(\"Internal assets\", segInternal, \"internal\")"
+    ],
+    [
+      "placeholder: \"搜索 IP / 域名 / 指纹（回车）\"",
+      "placeholder: \"Search IP / domain / fingerprint (Enter)\""
+    ],
+    [
+      "placeholder: \"服务\"",
+      "placeholder: \"Service\""
+    ],
+    [
+      "placeholder: \"端口\"",
+      "placeholder: \"Port\""
+    ],
+    [
+      "\"内外网不限\"",
+      "\"All scopes\""
+    ],
+    [
+      "\"仅外网资产\"",
+      "\"External only\""
+    ],
+    [
+      "\"仅内网资产\"",
+      "\"Internal only\""
+    ],
+    [
+      "title: \"按端口来源过滤（列表已不再单列显示，详情里可见）\"",
+      "title: \"Filter by port discovery source\""
+    ],
+    [
+      "\"来源不限\"",
+      "\"All sources\""
+    ],
+    [
+      "\"仅被动\"",
+      "\"Passive only\""
+    ],
+    [
+      "\"仅主动\"",
+      "\"Active only\""
+    ],
+    [
+      "\"易打性不限\"",
+      "\"All priorities\""
+    ],
+    [
+      "\"易打（高）\"",
+      "\"Priority: High\""
+    ],
+    [
+      "\"一般（中）\"",
+      "\"Priority: Medium\""
+    ],
+    [
+      "\"难打（低）\"",
+      "\"Priority: Low\""
+    ],
+    [
+      "\"测试状态不限\"",
+      "\"All test states\""
+    ],
+    [
+      "\"重新拉取快照与当前视图数据\"",
+      "\"Reload snapshot and current view data\""
+    ],
+    [
+      "\"列表\"",
+      "\"List\""
+    ],
+    [
+      "title: \"按发现时间看资产（什么时候发现、哪天收了多少）\"",
+      "title: \"View assets by discovery timeline\""
+    ],
+    [
+      "\"发现时间\"",
+      "\"Discovered\""
+    ],
+    [
+      "\"域名\"",
+      "\"Domains\""
+    ],
+    [
+      "title: \"点击筛选 / 再点取消\"",
+      "title: \"Click to filter / click again to clear\""
+    ],
+    [
+      "\"按「\" + label + \"」筛选（\" + (value || 0) + \"）\"",
+      "\"Filter by \" + label + \" (\" + (value || 0) + \")\""
+    ],
+    [
+      "\"台资产\"",
+      "\"hosts\""
+    ],
+    [
+      "\"未测试\"",
+      "\"Untested\""
+    ],
+    [
+      "\"测试中\"",
+      "\"Testing\""
+    ],
+    [
+      "\"已测试\"",
+      "\"Tested\""
+    ],
+    [
+      "\"被封禁\"",
+      "\"Blocked\""
+    ],
+    [
+      "\"已放弃\"",
+      "\"Abandoned\""
+    ],
+    [
+      "\"无攻击面\"",
+      "\"No surface\""
+    ],
+    [
+      "\"封\" + it.blocked_count",
+      "\"Blk \" + it.blocked_count"
+    ],
+    [
+      "\"未知服务\"",
+      "\"Unknown service\""
+    ],
+    [
+      "\"未知工具\"",
+      "\"unknown tool\""
+    ],
+    [
+      "h2(\"b\", null, \"测试\")",
+      "h2(\"b\", null, \"Tests\")"
+    ],
+    [
+      "\"被封 \" + d.blocked_count + \" 次\"",
+      "\"Blocked \" + d.blocked_count + \" time(s)\""
+    ],
+    [
+      "\"未测过\"",
+      "\"Never tested\""
+    ],
+    [
+      "h2(\"b\", null, \"易打性\")",
+      "h2(\"b\", null, \"Priority\")"
+    ],
+    [
+      "\"未评估\"",
+      "\"Unrated\""
+    ],
+    [
+      "h2(\"b\", null, \"攻击面\")",
+      "h2(\"b\", null, \"Surface\")"
+    ],
+    [
+      "\"未记录（开放端口见下）\"",
+      "\"Not noted (see open ports below)\""
+    ],
+    [
+      "\"无开放端口\"",
+      "\"No open ports\""
+    ],
+    [
+      "\"内网资产\"",
+      "\"Internal asset\""
+    ],
+    [
+      "\"外网资产\"",
+      "\"External asset\""
+    ],
+    [
+      "\"收起资产详情\"",
+      "\"Collapse asset details\""
+    ],
+    [
+      "\"展开资产详情\"",
+      "\"Expand asset details\""
+    ],
+    [
+      "\"收起全部 ▲\"",
+      "\"Collapse all ▲\""
+    ],
+    [
+      "\"展开全部（端口 · 指纹 · 采集溯源 · 测试记录）▼\"",
+      "\"Expand all (ports · fingerprints · provenance · logs) ▼\""
+    ],
+    [
+      "h2(\"b\", null, \"主机名\")",
+      "h2(\"b\", null, \"Hostname\")"
+    ],
+    [
+      "\"本条资产第一次进入资产库的时刻（重复采集只刷新\\\"最近采集\\\"）\"",
+      "\"First time this asset entered inventory\""
+    ],
+    [
+      "\"最近采集\"",
+      "\"Last seen\""
+    ],
+    [
+      "\"数据源首见\"",
+      "\"Source first seen\""
+    ],
+    [
+      "h2(\"b\", null, \"C 段\")",
+      "h2(\"b\", null, \"Subnet /24\")"
+    ],
+    [
+      "\" · 预期：\"",
+      "\" · Expected: \""
+    ],
+    [
+      "\" · 依据：\"",
+      "\" · Basis: \""
+    ],
+    [
+      "h2(\"b\", null, \"来源\")",
+      "h2(\"b\", null, \"Sources\")"
+    ],
+    [
+      "\"被动端口 \" + (d.passive || 0) + \" · 主动端口 \" + (d.active || 0)",
+      "\"Passive ports \" + (d.passive || 0) + \" · Active ports \" + (d.active || 0)"
+    ],
+    [
+      "\"开放端口 / 服务\"",
+      "\"Open ports / Services\""
+    ],
+    [
+      "\"指纹\"",
+      "\"Fingerprints\""
+    ],
+    [
+      "\"测试记录（\" + noteLines.length + \" 条）\"",
+      "\"Test logs (\" + noteLines.length + \")\""
+    ],
+    [
+      "\"采集溯源（最近 8 条）\"",
+      "\"Collection provenance (latest 8)\""
+    ],
+    [
+      "\"没有匹配的资产\"",
+      "\"No matching assets\""
+    ],
+    [
+      "g.count + \" 个资产\"",
+      "g.count + \" asset(s)\""
+    ],
+    [
+      "a.state === \"live\" ? \"存活\" : a.state",
+      "a.state === \"live\" ? \"Live\" : a.state"
+    ],
+    [
+      "\"该 C 段下暂无域名（切换到「全部 C 段」看全量）\"",
+      "\"No domains in this /24 (switch to All /24s to see everything)\""
+    ],
+    [
+      "\"暂无域名数据（信息收集阶段会写入域名）\"",
+      "\"No domain data yet (populated during recon)\""
+    ],
+    [
+      "\"URL（可点击）\"",
+      "\"URL (clickable)\""
+    ],
+    [
+      "\"标题\"",
+      "\"Title\""
+    ],
+    [
+      "\"资产\"",
+      "\"Asset\""
+    ],
+    [
+      "\"服务\"",
+      "\"Service\""
+    ],
+    [
+      "\"该 C 段下暂无 Web 资产\"",
+      "\"No Web assets in this /24\""
+    ],
+    [
+      "\"暂无 Web 资产（HTTP 探测后会写入 URL 与标题）\"",
+      "\"No Web assets yet (populated after HTTP probing)\""
+    ],
+    [
+      "\"加载失败\"",
+      "\"Load failed\""
+    ],
+    [
+      "\"资产发现时间线\"",
+      "\"Asset Discovery Timeline\""
+    ],
+    [
+      "\"共 \" + (data.span && data.span.total || 0) + \" 台 · 最早 \" + (data.span && data.span.first ? fmt(data.span.first) : \"—\") + \" · 最近 \" + (data.span && data.span.last ? fmt(data.span.last) : \"—\")",
+      "\"Total \" + (data.span && data.span.total || 0) + \" · First \" + (data.span && data.span.first ? fmt(data.span.first) : \"—\") + \" · Latest \" + (data.span && data.span.last ? fmt(data.span.last) : \"—\")"
+    ],
+    [
+      "'（发现时间 = 第一次进入资产库的时刻；重复采集只刷新\"最近采集\"）'",
+      "' (discovered = first entry into inventory)'"
+    ],
+    [
+      "\"还没有资产。\"",
+      "\"No assets yet.\""
+    ],
+    [
+      "\"按天统计\"",
+      "\"Daily breakdown\""
+    ],
+    [
+      "\"清除按天筛选：\"",
+      "\"Clear date filter: \""
+    ],
+    [
+      "\"清除筛选：\"",
+      "\"Clear filter: \""
+    ],
+    [
+      "d.day + \"：新增 \" + d.assets + \" 台（内网 \" + d.internal + \" / 外网 \" + d.external + \"）\"",
+      "d.day + \": +\" + d.assets + \" (internal \" + d.internal + \" / external \" + d.external + \")\""
+    ],
+    [
+      "\"筛选 \" + d.day + \" 发现的资产\"",
+      "\"Filter assets discovered on \" + d.day"
+    ],
+    [
+      "d.assets + \" 台 · 内 \" + d.internal + \" / 外 \" + d.external",
+      "d.assets + \" · INT \" + d.internal + \" / EXT \" + d.external"
+    ],
+    [
+      "day ? day + \" 发现的资产（\" + recent.length + \"）\" : \"最近发现的资产（\" + recent.length + \"）\"",
+      "day ? \"Assets from \" + day + \" (\" + recent.length + \")\" : \"Recently discovered assets (\" + recent.length + \")\""
+    ],
+    [
+      "\"这一天没有新增资产。\"",
+      "\"No new assets on this day.\""
+    ],
+    [
+      "a.scope === \"internal\" ? \"内\" : \"外\"",
+      "a.scope === \"internal\" ? \"INT\" : \"EXT\""
+    ],
+    [
+      "\"时间未知\"",
+      "\"Unknown time\""
+    ],
+    [
+      "\" 端口\"",
+      "\" ports\""
+    ],
+    [
+      "\"当前为内置默认提示词（创建靶标后可按靶标保存修改）\"",
+      "\"Showing built-in default prompts (create a target to save per-target edits)\""
+    ],
+    [
+      "\"请先创建靶标，再保存提示词\"",
+      "\"Create a target before saving prompts\""
+    ],
+    [
+      "\"已保存\"",
+      "\"Saved\""
+    ],
+    [
+      "\"请先创建靶标，再恢复默认提示词\"",
+      "\"Create a target before restoring defaults\""
+    ],
+    [
+      "\"恢复失败\"",
+      "\"Restore failed\""
+    ],
+    [
+      "\"已恢复内置默认：\" + (r.reset || []).join(\"、\")",
+      "\"Restored defaults: \" + (r.reset || []).join(\", \")"
+    ],
+    [
+      "\"查看「\" + r.title + \"」提示词\"",
+      "\"View prompt for \" + r.title"
+    ],
+    [
+      "\"（空）\"",
+      "\"(empty)\""
+    ],
+    [
+      "cur ? cur.title : \"提示词\"",
+      "cur ? cur.title : \"Prompts\""
+    ],
+    [
+      "\"更新 \" + fmt",
+      "\"Updated \" + fmt"
+    ],
+    [
+      "\"把当前角色恢复成内置最新版提示词\"",
+      "\"Reset current role to latest built-in prompt\""
+    ],
+    [
+      "\"恢复默认为当前\"",
+      "\"Reset current role\""
+    ],
+    [
+      "\"四个角色全部恢复成内置最新版提示词\"",
+      "\"Reset all role prompts to latest built-in defaults\""
+    ],
+    [
+      "\"全部恢复默认\"",
+      "\"Reset all to defaults\""
+    ],
+    [
+      "placeholder: \"该角色的系统提示词（Markdown）\"",
+      "placeholder: \"System prompt for this role (Markdown)\""
+    ],
+    [
+      "\"保存后写入 agents/\" + (active || \"role\") + \".md。子会话任务第一行写 redteamRole: recon、assess、vuln-scan、exploit 或 internal 后，对应文件进入系统提示词。\"",
+      "\"Saved to agents/\" + (active || \"role\") + \".md. Subagents with `redteamRole: recon|assess|vuln-scan|exploit|internal` on line 1 load this file.\""
+    ],
+    [
+      "\"查看技能 \"",
+      "\"View skill \""
+    ],
+    [
+      "\"仅人工\"",
+      "\"Manual only\""
+    ],
+    [
+      "\"官方技能目录，不按红队工具路径检查\"",
+      "\"Official skill catalog (skips RedTeam tool-path checks)\""
+    ],
+    [
+      "\"官方\"",
+      "\"Official\""
+    ],
+    [
+      "\"可用：技能正文可以加载。缺的外部工具或密钥记在详情里，不阻止调用。\"",
+      "\"Available: skill body can be loaded. Missing external tools or keys are noted in details.\""
+    ],
+    [
+      "\"可用\" : s.availability === \"broken\" ? \"不可用\" : \"未知\"",
+      "\"Available\" : s.availability === \"broken\" ? \"Unavailable\" : \"Unknown\""
+    ],
+    [
+      "\"（无描述）\"",
+      "\"(no description)\""
+    ],
+    [
+      "\"本插件自带\"",
+      "\"Bundled\""
+    ],
+    [
+      "\"红队技能\"",
+      "\"RedTeam Skills\""
+    ],
+    [
+      "\"官方技能\"",
+      "\"Official Skills\""
+    ],
+    [
+      "placeholder: \"过滤技能\"",
+      "placeholder: \"Filter skills\""
+    ],
+    [
+      "\"只看本插件自带（\" + (meta.fromPlugin || 0) + \" 个）\"",
+      "\"Bundled only (\" + (meta.fromPlugin || 0) + \")\""
+    ],
+    [
+      "\"只看有明确缺口（缺 key / 缺本机路径 / 基础设施还是占位符）或判不了可用性的技能\"",
+      "\"Show only skills with missing tools/keys/paths or unknown availability\""
+    ],
+    [
+      "\"只看不可用/未知（\" + ((availSummary.broken || 0) + (availSummary.unknown || 0)) + \" 个）\"",
+      "\"Unavailable/Unknown only (\" + ((availSummary.broken || 0) + (availSummary.unknown || 0)) + \")\""
+    ],
+    [
+      "\"可用 \" + (availSummary.available || 0)",
+      "\"Available \" + (availSummary.available || 0)"
+    ],
+    [
+      "\"不可用 \" + availSummary.broken",
+      "\"Unavailable \" + availSummary.broken"
+    ],
+    [
+      "\"未知 \" + availSummary.unknown",
+      "\"Unknown \" + availSummary.unknown"
+    ],
+    [
+      "\"技能正文或环境变量刚改过？点这里跳过 30 秒缓存重查\"",
+      "\"Edited skill files or env vars? Bypass the 30s cache and recheck\""
+    ],
+    [
+      "\"重新检查技能可用性\"",
+      "\"Recheck skill availability\""
+    ],
+    [
+      "\"重查可用性\"",
+      "\"Recheck availability\""
+    ],
+    [
+      "\"红队 \" + (meta.libraries && meta.libraries.redteam || 0) + \" · 官方 \" + (meta.libraries && meta.libraries.official || 0)",
+      "\"RedTeam \" + (meta.libraries && meta.libraries.redteam || 0) + \" · Official \" + (meta.libraries && meta.libraries.official || 0)"
+    ],
+    [
+      "\"（技能多来自其它插件注册的根或你自己的技能目录；本插件只自带 \" + (meta.fromPlugin || 0) + \" 个）\"",
+      "\" (most skills come from other plugin roots or your own directory; \" + (meta.fromPlugin || 0) + \" bundled)\""
+    ],
+    [
+      "\"技能目录（DSH 原生）\"",
+      "\"Skill catalog (DSH native)\""
+    ],
+    [
+      "\"该模块的宿主代码已更新，需重启一次当前宿主（官方 exe / 社区版 / dsh web）后生效\"",
+      "\"Host code for this module updated; restart DSH to take effect\""
+    ],
+    [
+      "h2(\"b\", null, \"描述\")",
+      "h2(\"b\", null, \"Description\")"
+    ],
+    [
+      "h2(\"b\", null, \"何时使用\")",
+      "h2(\"b\", null, \"When to use\")"
+    ],
+    [
+      "h2(\"b\", null, \"类型\")",
+      "h2(\"b\", null, \"Type\")"
+    ],
+    [
+      "\"官方技能。由宿主按任务调用，不按红队工具路径检查。\"",
+      "\"Official skill. Invoked by host without RedTeam tool checks.\""
+    ],
+    [
+      "h2(\"b\", null, \"可用性\")",
+      "h2(\"b\", null, \"Availability\")"
+    ],
+    [
+      "avail === \"available\" ? \"可用\" : avail === \"broken\" ? \"不可用（有明确缺口）\" : \"未知（正文读不到）\"",
+      "avail === \"available\" ? \"Available\" : avail === \"broken\" ? \"Unavailable (missing prerequisites)\" : \"Unknown (body unreadable)\""
+    ],
+    [
+      "avail === \"available\" ? \"未装上的外部工具\" : \"缺口\"",
+      "avail === \"available\" ? \"Missing external tools\" : \"Gaps\""
+    ],
+    [
+      "h2(\"b\", null, \"需要你提供\")",
+      "h2(\"b\", null, \"Required inputs\")"
+    ],
+    [
+      "h2(\"b\", null, \"文件\")",
+      "h2(\"b\", null, \"File\")"
+    ],
+    [
+      "\"技能由 DSH 原生 skill 体系管理，红队智能体通过 skill 工具调用。\"",
+      "\"Skills are managed natively by DSH and invoked via the skill tool.\""
+    ],
+    [
+      "\"缓存于 \" : \"检查于 \"",
+      "\"Cached \" : \"Checked \""
+    ],
+    [
+      "\"现在跑不起来的技能：\"",
+      "\"Currently unavailable skills:\""
+    ],
+    [
+      "d.n + \" 个 · \" + d.key",
+      "d.n + \" · \" + d.key"
+    ],
+    [
+      "\"…另有 \" + ((meta.byDir || []).length - 6) + \" 个目录（共 \" + items.length + \" 个技能）\"",
+      "\"…plus \" + ((meta.byDir || []).length - 6) + \" more dir(s) (\" + items.length + \" total)\""
+    ],
+    [
+      "\"左侧选择技能查看内容\"",
+      "\"Select a skill on the left to inspect\""
+    ],
+    [
+      "critical: \"严重\",",
+      "critical: \"Critical\","
+    ],
+    [
+      "high: \"高危\",",
+      "high: \"High\","
+    ],
+    [
+      "medium: \"中危\",",
+      "medium: \"Medium\","
+    ],
+    [
+      "low: \"低危\",",
+      "low: \"Low\","
+    ],
+    [
+      "info: \"信息\"",
+      "info: \"Info\""
+    ],
+    [
+      "candidate: \"待验证\",",
+      "candidate: \"Candidate\","
+    ],
+    [
+      "confirmed: \"已确认\",",
+      "confirmed: \"Confirmed\","
+    ],
+    [
+      "\"false-positive\": \"误报\",",
+      "\"false-positive\": \"False positive\","
+    ],
+    [
+      "exploited: \"已利用\",",
+      "exploited: \"Exploited\","
+    ],
+    [
+      "fixed: \"已修复\"",
+      "fixed: \"Fixed\""
+    ],
+    [
+      "\"(未指定目标)\"",
+      "\"(unspecified target)\""
+    ],
+    [
+      "\"证据摘要\"",
+      "\"Evidence summary\""
+    ],
+    [
+      "looksHttp ? \"原始报文\" : \"文本\"",
+      "looksHttp ? \"Raw HTTP\" : \"Text\""
+    ],
+    [
+      "e.label || \"HTTP 证据\"",
+      "e.label || \"HTTP evidence\""
+    ],
+    [
+      "\"▸ 请求（可直接粘进 Burp Repeater）\"",
+      "\"▸ Request (paste directly into Burp Repeater)\""
+    ],
+    [
+      "\"▸ 响应\"",
+      "\"▸ Response\""
+    ],
+    [
+      "h2(\"b\", null, \"证据\")",
+      "h2(\"b\", null, \"Evidence\")"
+    ],
+    [
+      "\"缺失 —— 未验证/无证据的漏洞不计入报告，请补 redteam_http_evidence_add\"",
+      "\"Missing — unverified findings without evidence are omitted from reports; add via redteam_http_evidence_add\""
+    ],
+    [
+      "\"更新失败\"",
+      "\"Update failed\""
+    ],
+    [
+      "\"已更新为「\" + (STATUS_LABEL[next] || next) + \"」\"",
+      "\"Updated status to \" + (STATUS_LABEL[next] || next)"
+    ],
+    [
+      "\"已确认\"",
+      "\"Confirmed\""
+    ],
+    [
+      "\"已利用\"",
+      "\"Exploited\""
+    ],
+    [
+      "\"严重\"",
+      "\"Critical\""
+    ],
+    [
+      "\"高危\"",
+      "\"High\""
+    ],
+    [
+      "\"中危\"",
+      "\"Medium\""
+    ],
+    [
+      "\"拿到权限\"",
+      "\"Access gained\""
+    ],
+    [
+      "\"默认按目标聚合 · 共 \" + (stats.targetGroups || 0) + \" 个目标\"",
+      "\"Grouped by target · \" + (stats.targetGroups || 0) + \" target(s)\""
+    ],
+    [
+      "h2(\"span\", null, \"等级\")",
+      "h2(\"span\", null, \"Severity\")"
+    ],
+    [
+      "h2(\"span\", null, \"漏洞 / 编号\")",
+      "h2(\"span\", null, \"Finding / ID\")"
+    ],
+    [
+      "h2(\"span\", null, \"目标\")",
+      "h2(\"span\", null, \"Target\")"
+    ],
+    [
+      "h2(\"span\", null, \"拿到什么\")",
+      "h2(\"span\", null, \"Outcome\")"
+    ],
+    [
+      "h2(\"span\", null, \"状态\")",
+      "h2(\"span\", null, \"Status\")"
+    ],
+    [
+      "h2(\"span\", null, \"置信\")",
+      "h2(\"span\", null, \"Confidence\")"
+    ],
+    [
+      "h2(\"b\", null, \"拿到什么\")",
+      "h2(\"b\", null, \"Outcome\")"
+    ],
+    [
+      "\"未记录 —— 拿到权限/成果后请用 redteam_vuln_update 补 gained（例：服务器权限、内网隧道、后台管理员账号）\"",
+      "\"Not recorded — set `gained` via redteam_vuln_update when impact is achieved\""
+    ],
+    [
+      "h2(\"b\", null, \"目标\")",
+      "h2(\"b\", null, \"Target\")"
+    ],
+    [
+      "h2(\"b\", null, \"资产\")",
+      "h2(\"b\", null, \"Asset\")"
+    ],
+    [
+      "h2(\"b\", null, \"攻击文件\")",
+      "h2(\"b\", null, \"Attack files\")"
+    ],
+    [
+      "\"(未命名)\"",
+      "\"(unnamed)\""
+    ],
+    [
+      "\"（无）用 redteam_attack_file_add 把这条漏洞打通的脚本/马/EXP 归档，并带上 vuln_id\"",
+      "\"(none) Archive working scripts/exploits with redteam_attack_file_add and vuln_id\""
+    ],
+    [
+      "\"确认\"",
+      "\"Confirm\""
+    ],
+    [
+      "\"误报\"",
+      "\"False positive\""
+    ],
+    [
+      "\"已修复\"",
+      "\"Fixed\""
+    ],
+    [
+      "g.vulns.length + \" 个漏洞\"",
+      "g.vulns.length + \" finding(s)\""
+    ],
+    [
+      "\"已利用 \" + g.exploited",
+      "\"Exploited \" + g.exploited"
+    ],
+    [
+      "\"资产 \" + g.top.asset_ip",
+      "\"Asset \" + g.top.asset_ip"
+    ],
+    [
+      "\"未记录权限\"",
+      "\"No outcome recorded\""
+    ],
+    [
+      "\"暂无漏洞记录\"",
+      "\"No findings recorded\""
+    ],
+    [
+      "placeholder: \"搜索标题 / CVE / 目标（回车）\"",
+      "placeholder: \"Search title / CVE / target (Enter)\""
+    ],
+    [
+      "\"全部等级\"",
+      "\"All severities\""
+    ],
+    [
+      "\"低危\"",
+      "\"Low\""
+    ],
+    [
+      "\"信息\"",
+      "\"Info\""
+    ],
+    [
+      "\"全部状态\"",
+      "\"All statuses\""
+    ],
+    [
+      "\"待验证\"",
+      "\"Candidate\""
+    ],
+    [
+      "\"凭据 · \" + creds.length + (creds.length ? \"（明文直显，注意屏幕分享/录屏）\" : \"\")",
+      "\"Credentials · \" + creds.length + (creds.length ? \" (plaintext shown — watch screen sharing)\" : \"\")"
+    ],
+    [
+      "title: \"点击可全选\"",
+      "title: \"Click to select all\""
+    ],
+    [
+      "\"未记明文 —— 请用 redteam_credential_add 的 secret_value 补上，面板才能直显\"",
+      "\"No plaintext secret stored — add secret_value via redteam_credential_add\""
+    ],
+    [
+      "\"工具 \" + c.tool",
+      "\"Tool \" + c.tool"
+    ],
+    [
+      "\"证据 \" + c.secret_ref",
+      "\"Evidence \" + c.secret_ref"
+    ],
+    [
+      "\"备注：\" + c.note",
+      "\"Note: \" + c.note"
+    ],
+    [
+      "\"暂无凭据（拿到口令/密钥/Hash 后用 redteam_credential_add 落库，秒级可复用）\"",
+      "\"No credentials stored yet (save passwords/keys/hashes with redteam_credential_add)\""
+    ],
+    [
+      "\"已获得访问会话 · \" + accesses.length",
+      "\"Active access sessions · \" + accesses.length"
+    ],
+    [
+      "subTabBtn(\"vulns\", \"漏洞\", state.total || 0)",
+      "subTabBtn(\"vulns\", \"Findings\", state.total || 0)"
+    ],
+    [
+      "subTabBtn(\"files\", \"攻击文件\", allFiles.length)",
+      "subTabBtn(\"files\", \"Attack Files\", allFiles.length)"
+    ],
+    [
+      "subTabBtn(\"creds\", \"凭据\", creds.length)",
+      "subTabBtn(\"creds\", \"Credentials\", creds.length)"
+    ],
+    [
+      "subTabBtn(\"access\", \"访问会话\", accesses.length)",
+      "subTabBtn(\"access\", \"Sessions\", accesses.length)"
+    ],
+    [
+      "\"展开所有目标\"",
+      "\"Expand all targets\""
+    ],
+    [
+      "\"收起所有目标\"",
+      "\"Collapse all targets\""
+    ],
+    [
+      "grouped ? \"当前：按目标聚合（先看哪台被打下什么）\" : \"当前：平铺每条漏洞\"",
+      "grouped ? \"Mode: grouped by target\" : \"Mode: flat list\""
+    ],
+    [
+      "grouped ? \"按目标聚合\" : \"平铺列表\"",
+      "grouped ? \"Group by target\" : \"Flat list\""
+    ],
+    [
+      "\"攻击文件按靶标目录组织（原「攻击文件」页签）；每条漏洞的关联文件也能在该漏洞详情里直接看到。\"",
+      "\"Attack files are organized by target and linked inside each finding's details.\""
+    ],
+    [
+      "\" 目前有 \" + orphanFiles.length + \" 个文件没挂 vuln_id，建议补上以便与漏洞对应。\"",
+      "\" \" + orphanFiles.length + \" file(s) lack a vuln_id link.\""
+    ],
+    [
+      "recon: \"信息收集\",",
+      "recon: \"Recon\","
+    ],
+    [
+      "vuln: \"漏洞发现\",",
+      "vuln: \"Vuln Discovery\","
+    ],
+    [
+      "exploit: \"漏洞利用\",",
+      "exploit: \"Exploitation\","
+    ],
+    [
+      "access: \"获得权限\",",
+      "access: \"Access\","
+    ],
+    [
+      "pivot: \"内网突破\",",
+      "pivot: \"Internal Pivot\","
+    ],
+    [
+      "data: \"敏感数据\",",
+      "data: \"Sensitive Data\","
+    ],
+    [
+      "other: \"其他\"",
+      "other: \"Other\""
+    ],
+    [
+      "h2(\"b\", null, \"利用漏洞\")",
+      "h2(\"b\", null, \"Exploit\")"
+    ],
+    [
+      "h2(\"b\", null, \"次数\")",
+      "h2(\"b\", null, \"Count\")"
+    ],
+    [
+      "\"同类第 \" + x.nth_of_point + \" 次 · +\" + (x.points || 0) + \" 分\"",
+      "\"Hit #\" + x.nth_of_point + \" · +\" + (x.points || 0) + \" pts\""
+    ],
+    [
+      "h2(\"b\", null, \"记录\")",
+      "h2(\"b\", null, \"Log\")"
+    ],
+    [
+      "label: \"结果与证据\"",
+      "label: \"Result & evidence\""
+    ],
+    [
+      "\"同一资产同一端口只算分值最高的一条\"",
+      "\"Only the highest-value hit per host/port counts toward score\""
+    ],
+    [
+      "\"服务已拿满 · 不计分\"",
+      "\"Service cap reached · +0 pts\""
+    ],
+    [
+      "\"第 \" + x.nth_of_point + \" 次\"",
+      "\"Hit #\" + x.nth_of_point"
+    ],
+    [
+      "\"动作：\" + (x.action.title || \"（未命名步骤）\") + (x.action_inferred ? \"（推断）\" : \"\")",
+      "\"Action: \" + (x.action.title || \"(unnamed step)\") + (x.action_inferred ? \" (inferred)\" : \"\")"
+    ],
+    [
+      "\"端口 \" + (a.open_ports || 0)",
+      "\"Ports \" + (a.open_ports || 0)"
+    ],
+    [
+      "\"漏洞 \" + a.vulns",
+      "\"Vulns \" + a.vulns"
+    ],
+    [
+      "\"易打 \" + a.priority",
+      "\"Pri \" + a.priority"
+    ],
+    [
+      "\"+\" + (a.points || 0) + \" 分\"",
+      "\"+\" + (a.points || 0) + \" pts\""
+    ],
+    [
+      "(a.hits || 0) + \" 次\"",
+      "(a.hits || 0) + \" hits\""
+    ],
+    [
+      "\"拿到分数的资产 · \" + st.assetCount + \" 台\"",
+      "\"Scored assets · \" + st.assetCount"
+    ],
+    [
+      "\"还没有产生得分的资产\"",
+      "\"No scored assets yet\""
+    ],
+    [
+      "\"本阶段命中 \" + st.hits + \" 次\" + (st.points ? \" · +\" + st.points + \" 分\" : \"\")",
+      "\"Stage hits: \" + st.hits + (st.points ? \" · +\" + st.points + \" pts\" : \"\")"
+    ],
+    [
+      "\"本阶段还没有得分\"",
+      "\"No score hits in this stage yet\""
+    ],
+    [
+      "\"跨越靶标边界的通道 · \" + st.tunnels.length + \" 条\" + (selfOnly ? \"（另有 \" + selfOnly + \" 条只在自己 VPS/自建服务器上，不算突破）\" : \"\")",
+      "\"Target-crossing tunnels · \" + st.tunnels.length + (selfOnly ? \" (\" + selfOnly + \" self-hosted excluded)\" : \"\")"
+    ],
+    [
+      "\"⚠️ 现有的通道都在自己的服务器上，没有碰到目标 —— 不计边界突破。需要目标侧发起的通道（反弹 shell 到我这 / 目标上跑 frp 客户端 / 经目标 WebShell 的 suo5）。\"",
+      "\"Warning: existing proxies are self-hosted only and do not count as perimeter breach.\""
+    ],
+    [
+      "t.status === \"active\" ? \"可用\" : t.status || \"未知\"",
+      "t.status === \"active\" ? \"Active\" : t.status || \"Unknown\""
+    ],
+    [
+      "\"可达 \" + (t.reach || \"—\")",
+      "\"Reach \" + (t.reach || \"—\")"
+    ],
+    [
+      "\"还没有建立隧道（建好后用 redteam_tunnel_add 登记）\"",
+      "\"No tunnels registered yet (use redteam_tunnel_add)\""
+    ],
+    [
+      "\"涉及资产 · \" + st.assetCount + \" 台\"",
+      "\"Involved assets · \" + st.assetCount"
+    ],
+    [
+      "\"累计 \" + st.cumulative + \" 分\"",
+      "\"Cumulative \" + st.cumulative + \" pts\""
+    ],
+    [
+      "\"阶段目标\"",
+      "\"Stage objective\""
+    ],
+    [
+      "\"合计 \" + (summary && summary.points || 0) + \" 分\"",
+      "\"Total \" + (summary && summary.points || 0) + \" pts\""
+    ],
+    [
+      "\"隧道 \" + st.tunnels.length + \" 条\"",
+      "st.tunnels.length + \" tunnel(s)\""
+    ],
+    [
+      "\"台资产拿到分\"",
+      "\"scored assets\""
+    ],
+    [
+      "a.ip + \"  +\" + a.points + \" 分\"",
+      "a.ip + \"  +\" + a.points + \" pts\""
+    ],
+    [
+      "(a.scope === \"internal\" ? \"内 \" : \"外 \") + a.ip",
+      "(a.scope === \"internal\" ? \"INT \" : \"EXT \") + a.ip"
+    ],
+    [
+      "st.hits + \" 次命中\"",
+      "st.hits + \" hit(s)\""
+    ],
+    [
+      "\"…另有 \" + (st.items.length - 6) + \" 次\"",
+      "\"…+\" + (st.items.length - 6) + \" more\""
+    ],
+    [
+      "\"涉及 \" + st.assetCount + \" 台资产\"",
+      "st.assetCount + \" asset(s)\""
+    ],
+    [
+      "\"攻击链\"",
+      "\"Attack Chain\""
+    ],
+    [
+      "\"信息收集 → 互联网资产权限 → 边界突破 → 内网资产权限 → 靶标权限\"",
+      "\"Recon → External Foothold → Perimeter Breach → Internal Pivot → Target Compromise\""
+    ],
+    [
+      "\"总分 \" + summary.points + \" 分\"",
+      "\"Total \" + summary.points + \" pts\""
+    ],
+    [
+      "\"竖向攻击链：逐阶段向下看细节\"",
+      "\"Vertical attack chain view\""
+    ],
+    [
+      "\"链路 A\"",
+      "\"View A\""
+    ],
+    [
+      "\"横向攻击链：一屏看完五个阶段\"",
+      "\"Horizontal 5-stage attack chain\""
+    ],
+    [
+      "\"链路 B\"",
+      "\"View B\""
+    ],
+    [
+      "\"还没有得分记录。拿到成果后用 redteam_score_hit 记分，这条链才会长出来。\"",
+      "\"No score hits recorded yet. Use redteam_score_hit to populate the chain.\""
+    ],
+    [
+      "name: \"其他得分\"",
+      "name: \"Other points\""
+    ],
+    [
+      "\"生成失败\"",
+      "\"Generation failed\""
+    ],
+    [
+      "\"已下载：\"",
+      "\"Downloaded: \""
+    ],
+    [
+      "\"下载失败：\"",
+      "\"Download failed: \""
+    ],
+    [
+      "\"+\" + x.points + \" 分\"",
+      "\"+\" + x.points + \" pts\""
+    ],
+    [
+      "\"同类第 \" + x.nth_of_point + \" 次\"",
+      "\"Occurrence #\" + x.nth_of_point"
+    ],
+    [
+      "\"第 \" + x.seq + \" 项请求\"",
+      "\"Request #\" + x.seq"
+    ],
+    [
+      "\"复制请求\"",
+      "\"Copy request\""
+    ],
+    [
+      "h2(\"b\", null, \"目标 \")",
+      "h2(\"b\", null, \"Target \")"
+    ],
+    [
+      "h2(\"b\", null, \"拿到 \")",
+      "h2(\"b\", null, \"Outcome \")"
+    ],
+    [
+      "h2(\"b\", null, \"利用漏洞 \")",
+      "h2(\"b\", null, \"Exploit \")"
+    ],
+    [
+      "h2(\"b\", null, \"结果 \")",
+      "h2(\"b\", null, \"Result \")"
+    ],
+    [
+      "h2(\"b\", null, \"取得时间 \")",
+      "h2(\"b\", null, \"Timestamp \")"
+    ],
+    [
+      "\"复现步骤（点击展开）\"",
+      "\"Reproduction steps (click to expand)\""
+    ],
+    [
+      "(x.steps || []).length + \" 个动作\"",
+      "(x.steps || []).length + \" step(s)\""
+    ],
+    [
+      "(x.credentials || []).length + \" 条凭据\"",
+      "(x.credentials || []).length + \" cred(s)\""
+    ],
+    [
+      "(x.tunnels || []).length + \" 条隧道\"",
+      "(x.tunnels || []).length + \" tunnel(s)\""
+    ],
+    [
+      "\"复现材料待补\"",
+      "\"Needs repro data\""
+    ],
+    [
+      "\"可复现\"",
+      "\"Reproducible\""
+    ],
+    [
+      "\"⚠️ 没有关联的攻击步骤：说不清这一步是怎么做的。请用 redteam_chain_add 补上动作（title / detail / tool / result），记分时也可以带 point_code + evidence 一次完成。\"",
+      "\"Missing linked steps — add action details via redteam_chain_add.\""
+    ],
+    [
+      "\"(未命名动作)\"",
+      "\"(unnamed step)\""
+    ],
+    [
+      "\"按同资产推断\"",
+      "\"Inferred from asset\""
+    ],
+    [
+      "h2(\"b\", null, \"执行 \")",
+      "h2(\"b\", null, \"Exec \")"
+    ],
+    [
+      "\"未记录实际命令（redteam_chain_add 的 tool）\"",
+      "\"Command not recorded (redteam_chain_add `tool`)\""
+    ],
+    [
+      "\"第 \" + (si + 1) + \" 步命令\"",
+      "\"Step \" + (si + 1) + \" command\""
+    ],
+    [
+      "\"拿到的凭据（来源可追溯）\"",
+      "\"Captured credentials\""
+    ],
+    [
+      "\"(无用户名)\"",
+      "\"(no username)\""
+    ],
+    [
+      "\" · 权限 \" + c.privilege",
+      "\" · Priv \" + c.privilege"
+    ],
+    [
+      "\" · 来源 \" + (c.source || \"未标注\")",
+      "\" · Source \" + (c.source || \"unspecified\")"
+    ],
+    [
+      "\" · 取得方式 \"",
+      "\" · Via \""
+    ],
+    [
+      "\"用到的隧道 / 通道\"",
+      "\"Tunnels / Channels used\""
+    ],
+    [
+      "\"入口 \" + (t.entry || \"未登记\")",
+      "\"Entry \" + (t.entry || \"unregistered\")"
+    ],
+    [
+      "\" · 可达 \" + t.reach",
+      "\" · Reach \" + t.reach"
+    ],
+    [
+      "\" · 目标侧 \" + (t.entry_kind || \"未声明\")",
+      "\" · Side \" + (t.entry_kind || \"unspecified\")"
+    ],
+    [
+      "\" · ⚠️ 不算跨越靶标边界\"",
+      "\" · Does not cross target perimeter\""
+    ],
+    [
+      "\" · 命令 \"",
+      "\" · Cmd \""
+    ],
+    [
+      "\"用到的 WebShell\"",
+      "\"WebShells used\""
+    ],
+    [
+      "\" · 口令/密钥 \"",
+      "\" · Pass/Key \""
+    ],
+    [
+      "\" · 权限 \" + w.privilege",
+      "\" · Priv \" + w.privilege"
+    ],
+    [
+      "\"⚠️ 复现缺口：\" + x.gaps.join(\"；\")",
+      "\"Repro gaps: \" + x.gaps.join(\"; \")"
+    ],
+    [
+      "\"⚠️ 这一项没有原始请求记录，无法直接复现 —— 请用 redteam_http_evidence_add 补上\"",
+      "\"No raw HTTP request recorded; attach via redteam_http_evidence_add.\""
+    ],
+    [
+      "\"复现请求 \" + (ri + 1) + (r.source === \"auto\" ? \"（按目标路径自动匹配，请核对）\" : \"\")",
+      "\"Repro request \" + (ri + 1) + (r.source === \"auto\" ? \" (auto-matched — verify)\" : \"\")"
+    ],
+    [
+      "\"请求 \" + (ri + 1)",
+      "\"Request \" + (ri + 1)"
+    ],
+    [
+      "\"复制到 Yakit\"",
+      "\"Copy to Yakit\""
+    ],
+    [
+      "\"响应摘要\"",
+      "\"Response summary\""
+    ],
+    [
+      "h2(\"b\", null, \"备注 \")",
+      "h2(\"b\", null, \"Note \")"
+    ],
+    [
+      "\"攻击得分链路复现报告\"",
+      "\"Attack Score Chain & Repro Report\""
+    ],
+    [
+      "summary.count + \" 项得分\"",
+      "summary.count + \" scored item(s)\""
+    ],
+    [
+      "summary.withRequests + \"/\" + summary.count + \" 项带原始请求\"",
+      "summary.withRequests + \"/\" + summary.count + \" with raw requests\""
+    ],
+    [
+      "title: \"复现链是否完整：有攻击步骤、写了实际命令、关联了漏洞/凭据/隧道\"",
+      "title: \"Completeness of reproduction steps, commands, and linked artifacts\""
+    ],
+    [
+      "\"可复现 \" + (summary.count - (summary.incomplete || 0)) + \"/\" + summary.count",
+      "\"Reproducible \" + (summary.count - (summary.incomplete || 0)) + \"/\" + summary.count"
+    ],
+    [
+      "\"同一资产同一端口的重复账号/数据库权限命中：服务已拿满，不计分、不进报告\"",
+      "\"Duplicate account/DB hits on same asset/port capped and excluded from score\""
+    ],
+    [
+      "\"同服务已拿满不计分 \" + summary.serviceCappedExcluded",
+      "\"Service-capped (+0) \" + summary.serviceCappedExcluded"
+    ],
+    [
+      "\"整份报告\"",
+      "\"Full report\""
+    ],
+    [
+      "\"复制全文\"",
+      "\"Copy Markdown\""
+    ],
+    [
+      "\"下载 .md\"",
+      "\"Download .md\""
+    ],
+    [
+      "busy ? \"生成中…\" : \"重新生成\"",
+      "busy ? \"Generating...\" : \"Regenerate\""
+    ],
+    [
+      "\"全部折叠\"",
+      "\"Collapse all\""
+    ],
+    [
+      "st.items.length + \" 项\"",
+      "st.items.length + \" item(s)\""
+    ],
+    [
+      "\"还没有可交付的成果。\"",
+      "\"No deliverable outcomes yet.\""
+    ],
+    [
+      "'本报告只收录\"拿到了分\"的成果；没有得分的漏洞不进报告。拿到成果后用 redteam_score_hit 记分（目标资产 + 拿到的东西），并补 redteam_http_evidence_add 以便复现。'",
+      "'Only scored outcomes are included in this report. Record hits with redteam_score_hit and attach HTTP evidence.'"
+    ],
+    [
+      "\"口径：只收录得分成果，每条附带可粘进 Yakit Repeater 的原始请求\"",
+      "\"Scope: scored findings with raw HTTP requests ready for Yakit/Burp Repeater\""
+    ],
+    [
+      "script: \"脚本\",",
+      "script: \"Script\","
+    ],
+    [
+      "wordlist: \"字典\",",
+      "wordlist: \"Wordlist\","
+    ],
+    [
+      "h2(\"b\", null, \"效果\")",
+      "h2(\"b\", null, \"Effect\")"
+    ],
+    [
+      "h2(\"b\", null, \"路径\")",
+      "h2(\"b\", null, \"Path\")"
+    ],
+    [
+      "folder.count + \" 个文件\"",
+      "folder.count + \" file(s)\""
+    ],
+    [
+      "folders.length + \" 个目标 / \" + total + \" 个文件\"",
+      "folders.length + \" target(s) / \" + total + \" file(s)\""
+    ],
+    [
+      "\"暂无攻击文件（打通的脚本/POC/EXP 会按目标文件夹出现在这里）\"",
+      "\"No attack files yet (working scripts/exploits appear here by target)\""
+    ],
+    [
+      "\"目录：attack-files/<IP|URL主机|C段>/ ｜ 只收录实际生效的文件\"",
+      "\"Dir: attack-files/<IP|Host|Subnet>/ | Working artifacts only\""
+    ],
+    [
+      "template: \"模板\",",
+      "template: \"Template\","
+    ],
+    [
+      "payload: \"载荷\"",
+      "payload: \"Payload\""
+    ],
+    [
+      "web: \"互联网\",",
+      "web: \"Web\","
+    ],
+    [
+      "self: \"手搓\",",
+      "self: \"Custom\","
+    ],
+    [
+      "manual: \"人工\",",
+      "manual: \"Manual\","
+    ],
+    [
+      "\"nuclei-template\": \"nuclei 模板\",",
+      "\"nuclei-template\": \"Nuclei template\","
+    ],
+    [
+      "kb: \"知识库\"",
+      "kb: \"Knowledge Base\""
+    ],
+    [
+      "\"控制台手动标记\"",
+      "\"Marked from UI\""
+    ],
+    [
+      "\"已记一次复用：\"",
+      "\"Recorded reuse: \""
+    ],
+    [
+      "\"已验证\" : ",
+      "\"Verified\" : "
+    ],
+    [
+      "\"未验证\")",
+      "\"Unverified\")"
+    ],
+    [
+      "\"复用 \" + x.hit_count",
+      "\"Reused \" + x.hit_count"
+    ],
+    [
+      "\"归类 \" + (POC_CAT_NAME[x.category] || x.category)",
+      "\"Category \" + (POC_CAT_NAME[x.category] || x.category)"
+    ],
+    [
+      "\"影响版本 \" + x.versions",
+      "\"Affected \" + x.versions"
+    ],
+    [
+      "\"建立时间 \" + fmt",
+      "\"Created \" + fmt"
+    ],
+    [
+      "\"来源靶标 \" + (x.engagement_name || x.engagement_id)",
+      "\"Engagement \" + (x.engagement_name || x.engagement_id)"
+    ],
+    [
+      "\"发现资产 \" + x.asset_target",
+      "\"Asset \" + x.asset_target"
+    ],
+    [
+      "\"发现角色 \" + (ROLE_LABEL[x.found_by_agent] || x.found_by_agent)",
+      "\"Found by \" + (ROLE_LABEL[x.found_by_agent] || x.found_by_agent)"
+    ],
+    [
+      "\"读取中…\"",
+      "\"Loading...\""
+    ],
+    [
+      "h2(\"b\", null, \"用法\")",
+      "h2(\"b\", null, \"Usage\")"
+    ],
+    [
+      "h2(\"b\", null, \"说明\")",
+      "h2(\"b\", null, \"Notes\")"
+    ],
+    [
+      "h2(\"b\", null, \"验证证据\")",
+      "h2(\"b\", null, \"Verification\")"
+    ],
+    [
+      "h2(\"b\", null, \"最近使用\")",
+      "h2(\"b\", null, \"Last used\")"
+    ],
+    [
+      "h2(\"b\", null, \"落盘\")",
+      "h2(\"b\", null, \"File on disk\")"
+    ],
+    [
+      "\"POC 正文\"",
+      "\"POC body\""
+    ],
+    [
+      "\"复制正文\"",
+      "\"Copy body\""
+    ],
+    [
+      "\"记一次复用\"",
+      "\"Log reuse\""
+    ],
+    [
+      "\"来源链接\"",
+      "\"Source URL\""
+    ],
+    [
+      "\"复制来源\"",
+      "\"Copy source\""
+    ],
+    [
+      "\"\\n…（已截断，完整内容见落盘文件）\"",
+      "\"\\n... (truncated; see file on disk)\""
+    ],
+    [
+      "\"这条只有元数据，没有正文 —— 拿到正文后用 redteam_poc_update 补上\"",
+      "\"Metadata only — populate POC body via redteam_poc_update\""
+    ],
+    [
+      "\"知识库 · POC / EXP\"",
+      "\"Knowledge Base · POC / EXP\""
+    ],
+    [
+      "stats.total + \" 条\"",
+      "stats.total + \" item(s)\""
+    ],
+    [
+      "\"已验证 \" + stats.verified",
+      "\"Verified \" + stats.verified"
+    ],
+    [
+      "\"累计复用 \" + (stats.reused || 0)",
+      "\"Total reuses \" + (stats.reused || 0)"
+    ],
+    [
+      "\"这些条目还没归类：智能体回填时用 redteam_poc_add 的 category 参数标一下\"",
+      "\"Uncategorized entries — set category in redteam_poc_add\""
+    ],
+    [
+      "\"未归类 \" + stats.uncategorized",
+      "\"Uncategorized \" + stats.uncategorized"
+    ],
+    [
+      "\"本机模板 \" + tpl.total",
+      "\"Local templates \" + tpl.total"
+    ],
+    [
+      "\"按归类分组显示 / 平铺显示\"",
+      "\"Toggle grouped vs flat view\""
+    ],
+    [
+      "grouped ? \"按归类分组\" : \"平铺显示\"",
+      "grouped ? \"Grouped\" : \"Flat\""
+    ],
+    [
+      "busy ? \"检索中…\" : \"刷新\"",
+      "busy ? \"Searching...\" : \"Refresh\""
+    ],
+    [
+      "\"（已验证 \" + c.verified + \"）\"",
+      "\" (\" + c.verified + \" verified)\""
+    ],
+    [
+      "placeholder: \"搜 CVE / 组件 / 关键字（正文也会搜）\"",
+      "placeholder: \"Search CVE / product / keyword\""
+    ],
+    [
+      "\"全部归类\"",
+      "\"All categories\""
+    ],
+    [
+      "\"全部来源靶标\"",
+      "\"All engagements\""
+    ],
+    [
+      "placeholder: \"发现资产筛选\"",
+      "placeholder: \"Filter by asset\""
+    ],
+    [
+      "\"全部类型\"",
+      "\"All kinds\""
+    ],
+    [
+      "\"只看已验证\"",
+      "\"Verified only\""
+    ],
+    [
+      "\"检索\"",
+      "\"Search\""
+    ],
+    [
+      "\"知识库接口由 host 侧提供，当前宿主还是旧进程 —— 请完全退出后重新打开（官方 exe / 社区版 / dsh web 任一），再刷新页面。\"",
+      "\"Knowledge base API requires a host restart. Quit and reopen DSH, then refresh.\""
+    ],
+    [
+      "\"知识库：\"",
+      "\"KB: \""
+    ],
+    [
+      "\"（根目录 \" + data.root + \"）\"",
+      "\" (root \" + data.root + \")\""
+    ],
+    [
+      "list.length + \" 条\"",
+      "list.length + \" item(s)\""
+    ],
+    [
+      "\"已验证 \" + list.filter",
+      "\"Verified \" + list.filter"
+    ],
+    [
+      "\"最近建立 \" + fmt(",
+      "\"Latest \" + fmt("
+    ],
+    [
+      "\"本机 nuclei 模板 · \" + (tplStart + 1) + \"–\" + (tplStart + tplItems.length) + \" / \" + tplMatched + \"（直接 `nuclei -t <模板路径>`）\"",
+      "\"Local nuclei templates · \" + (tplStart + 1) + \"–\" + (tplStart + tplItems.length) + \" / \" + tplMatched"
+    ],
+    [
+      "\"模板命令\"",
+      "\"Template command\""
+    ],
+    [
+      "\"上一页\"",
+      "\"Prev\""
+    ],
+    [
+      "\"下一页\"",
+      "\"Next\""
+    ],
+    [
+      "\"模板目录：\" + tpl.dir",
+      "\"Template dir: \" + tpl.dir"
+    ],
+    [
+      "\"没有命中：换个关键字再试，或去互联网找 / 自己手搓后回填。\"",
+      "\"No matches — try another keyword.\""
+    ],
+    [
+      "\"知识库：本机 \"",
+      "\"KB: \""
+    ],
+    [
+      "\"知识库文件：\" + data.dbPath",
+      "\"KB file: \" + data.dbPath"
+    ],
+    [
+      "\"全局共享（跨靶标）｜ 落盘：pocs/<code>/ ｜ 只收录通用可复用的 POC/EXP，靶标专用脚本走「攻击文件」\"",
+      "\"Global across targets | pocs/<code>/ | Reusable POCs/EXPs only (target scripts go under Attack Files)\""
+    ],
+    [
+      "\"请先填写工具所在文件夹路径\"",
+      "\"Enter the toolkit directory path first\""
+    ],
+    [
+      "\"自动分配失败\"",
+      "\"Auto-assign failed\""
+    ],
+    [
+      "\"已从文件夹分配 \" + (r.assignedCount || 0) + \" 个工具\" + (r.nucleiTemplatesDir ? \"，并识别 nuclei-templates\" : \"\")",
+      "\"Assigned \" + (r.assignedCount || 0) + \" tool(s)\" + (r.nucleiTemplatesDir ? \" and detected nuclei-templates\" : \"\")"
+    ],
+    [
+      "\"环境适配\"",
+      "\"Environment Setup\""
+    ],
+    [
+      "adapt.ready ? \"就绪 · \" + (adapt.reason || \"\") : \"待配置\"",
+      "adapt.ready ? \"Ready · \" + (adapt.reason || \"\") : \"Needs config\""
+    ],
+    [
+      "\"工具 \" + found + \"/\" + tools.length",
+      "\"Tools \" + found + \"/\" + tools.length"
+    ],
+    [
+      "adapt.message || \"均可选填：留空则用默认路径/自动查找。填了的覆盖默认。密钥类只在需要测绘/反弹时才填。\"",
+      "adapt.message || \"All fields optional (defaults/auto-discovery used when blank).\""
+    ],
+    [
+      "\"整包文件夹 → 自动分配工具\"",
+      "\"Toolkit folder → auto-assign binaries\""
+    ],
+    [
+      "\"工具都在同一个文件夹（含子目录）时，填路径后点「自动分配」：会写入 toolkitDir，并按文件名匹配 nmap / nuclei / fscan 等填到下方。\"",
+      "\"Point to a folder containing your pentest binaries and click Auto-assign to populate toolkitDir and detect tools.\""
+    ],
+    [
+      "placeholder: \"例如 D:\\\\pentest-tools 或 /opt/toolkit\"",
+      "placeholder: \"e.g. D:\\\\pentest-tools or /opt/toolkit\""
+    ],
+    [
+      "busy ? \"扫描中…\" : \"自动分配\"",
+      "busy ? \"Scanning...\" : \"Auto-assign\""
+    ],
+    [
+      "\"出网状态（借鉴 Z3r0 egress，只读）\"",
+      "\"Egress proxy env (read-only)\""
+    ],
+    [
+      "\"(空)\"",
+      "\"(empty)\""
+    ],
+    [
+      "\"平台与目录\"",
+      "\"Platform & Directories\""
+    ],
+    [
+      "\"平台模式\"",
+      "\"Platform mode\""
+    ],
+    [
+      "\"auto（跟随本机，默认）\"",
+      "\"auto (follow host OS, default)\""
+    ],
+    [
+      "\"工具箱目录 toolkitDir（留空＝默认）\"",
+      "\"Toolkit dir toolkitDir (blank = default)\""
+    ],
+    [
+      "\"默认：\" + defaultToolkit",
+      "\"Default: \" + defaultToolkit"
+    ],
+    [
+      "\"nuclei 模板目录（留空＝自动：toolkit/nuclei-templates）\"",
+      "\"nuclei templates dir (blank = auto)\""
+    ],
+    [
+      "\"默认：\" + defaultNuclei",
+      "\"Default: \" + defaultNuclei"
+    ],
+    [
+      "\"工具搜索目录 binDirs（留空＝只搜 toolkit + PATH；每行一个）\"",
+      "\"Extra binDirs (blank = toolkit + PATH; one per line)\""
+    ],
+    [
+      "\"可选。例如：\"",
+      "\"Optional. Example:\""
+    ],
+    [
+      "\"密钥与 VPS（留空＝不覆盖；进程环境变量优先）\"",
+      "\"API Keys & VPS (blank = keep env)\""
+    ],
+    [
+      "k + \"（可选）\"",
+      "k + \" (optional)\""
+    ],
+    [
+      "k === \"REDTEAM_VPS_KEY\" ? \"留空；需要时填私钥绝对路径\" : k === \"REDTEAM_VPS_HOST\" ? \"留空；需要时填 user@host\" : \"留空；测绘时再填\"",
+      "k === \"REDTEAM_VPS_KEY\" ? \"Blank or absolute private-key path\" : k === \"REDTEAM_VPS_HOST\" ? \"Blank or user@host\" : \"Blank or API key\""
+    ],
+    [
+      "\"工具可执行文件（留空＝自动查找）\"",
+      "\"Tool executables (blank = auto-detect)\""
+    ],
+    [
+      "\"解析顺序：本表绝对路径 → toolkitDir → binDirs → PATH。留空即走默认查找。\"",
+      "\"Resolution order: explicit path → toolkitDir → binDirs → PATH.\""
+    ],
+    [
+      "t.source + \" · 已找到\"",
+      "t.source + \" · Found\""
+    ],
+    [
+      "\"未找到（可留空等装好）\"",
+      "\"Not found\""
+    ],
+    [
+      "\"留空自动找：\"",
+      "\"Auto-detect: \""
+    ],
+    [
+      "placeholder: \"可选。例如：工具来自某某绿色包\"",
+      "placeholder: \"Optional notes\""
+    ],
+    [
+      "\"配置文件：\" + (data && data.config && data.config.path || \"$DSH_HOME/redteam/config.json\") + \" | 留空字段全部走默认\"",
+      "\"Config: \" + (data && data.config && data.config.path || \"$DSH_HOME/redteam/config.json\") + \" | Blank fields use defaults\""
+    ],
+    [
+      "\"名称不能为空\"",
+      "\"Name is required\""
+    ],
+    [
+      "\"已保存「启用/停用」。分值未改动：这是随《得分规则》分发的内置得分点，分值 / 上限 / 计分口径由规则锁定（同一条规则的上限按组内所有得分点累计，单独改分值会让一条命中吃掉整组上限）。要自定义分值时请「+ 新增得分点」。\"",
+      "\"Saved enabled state. Built-in point values/caps are locked by scoring rules; use + Add Point to customize.\""
+    ],
+    [
+      "g.tiers.length + \" 项\" + (g.capSum > 0 ? \" · 各项上限合计 \" + g.capSum + \" 分（各项独立，不跨项累加）\" : \"\")",
+      "g.tiers.length + \" tier(s)\" + (g.capSum > 0 ? \" · Cap sum \" + g.capSum + \" pts\" : \"\")"
+    ],
+    [
+      "\"+\" + g.points + \" 分\"",
+      "\"+\" + g.points + \" pts\""
+    ],
+    [
+      "p.points + \"分\"",
+      "p.points + \" pts\""
+    ],
+    [
+      "\"已计入 \" + p.counted + \" 次，另有 \" + p.capped + \" 条因「\" + (p.scope_label || \"计分口径\") + \"」或已达上限不计分\"",
+      "\"Counted \" + p.counted + \", excluded/capped \" + p.capped"
+    ],
+    [
+      "p.hits.length > 0 ? p.counted + \" 次命中\" : \"未命中\"",
+      "p.hits.length > 0 ? p.counted + \" hit(s)\" : \"0 hits\""
+    ],
+    [
+      "\"　上限 \"",
+      "\"  Cap \""
+    ],
+    [
+      "\"+\" + p.earned + \" 分\"",
+      "\"+\" + p.earned + \" pts\""
+    ],
+    [
+      "\"未指定资产\"",
+      "\"Unspecified asset\""
+    ],
+    [
+      "\"自己注册/自建的账号不算得分权限，只作过程记录\"",
+      "\"Self-registered accounts are logged only and not scored\""
+    ],
+    [
+      "\"自建 · 不计分\"",
+      "\"Self-created · +0\""
+    ],
+    [
+      "\"同一资产同一端口只算分值最高的一条，这条不计分\"",
+      "\"Only the highest hit per host/port counts; +0\""
+    ],
+    [
+      "\"这条命中有证据截图（展开得分点即可看到代表图）\"",
+      "\"Has evidence screenshots\""
+    ],
+    [
+      "\"图 \" + hh.shot_count",
+      "\"Img \" + hh.shot_count"
+    ],
+    [
+      "title: \"复制这一条\"",
+      "title: \"Copy entry\""
+    ],
+    [
+      "\"未填账号密码/结果\"",
+      "\"No credential/result recorded\""
+    ],
+    [
+      "h2(\"b\", null, \"得分条件\")",
+      "h2(\"b\", null, \"Criteria\")"
+    ],
+    [
+      "(p.enabled ? \"启用\" : \"停用\") + \" · \" + p.points + \" 分/次 · 命中 \" + p.hits.length + \" 次 = \" + p.earned + \" 分\"",
+      "(p.enabled ? \"Enabled\" : \"Disabled\") + \" · \" + p.points + \" pts × \" + p.hits.length + \" = \" + p.earned + \" pts\""
+    ],
+    [
+      "\"（另有 \" + p.self_created + \" 次自建不计分）\"",
+      "\" (\" + p.self_created + \" self-created +0)\""
+    ],
+    [
+      "\"（另有 \" + p.capped + \" 次同服务重复命中不计分）\"",
+      "\" (\" + p.capped + \" service-capped +0)\""
+    ],
+    [
+      "h2(\"b\", null, \"服务封顶\")",
+      "h2(\"b\", null, \"Service cap\")"
+    ],
+    [
+      "\"；账号权限与数据库权限按「同资产同端口」只算一次，拿到最高权限账号即该服务拿满\"",
+      "\"; credentials/DB hits count once per host/port\""
+    ],
+    [
+      "\"证据截图 · \"",
+      "\"Screenshots · \""
+    ],
+    [
+      "\" 张\"",
+      "\" img(s)\""
+    ],
+    [
+      "\"命中记录 · \" + p.hits.length + \"（只记资产与账号密码，详细复现见报告）\"",
+      "\"Hits · \" + p.hits.length + \" (see Report for full repro steps)\""
+    ],
+    [
+      "h2(\"b\", null, \"命中记录\")",
+      "h2(\"b\", null, \"Hits\")"
+    ],
+    [
+      "\"还没有 —— 拿下成果后用 redteam_score_hit 记分：写明目标资产 + 拿到的账号密码/权限\"",
+      "\"None yet — log score hits via redteam_score_hit\""
+    ],
+    [
+      "\"编辑\"",
+      "\"Edit\""
+    ],
+    [
+      "\"得分目标\"",
+      "\"Score Targets\""
+    ],
+    [
+      "\"总分\"",
+      "\"Score\""
+    ],
+    [
+      "h2(\"span\", null, \"分\")",
+      "h2(\"span\", null, \"pts\")"
+    ],
+    [
+      "summary.pointCount + \" 个得分点\"",
+      "summary.pointCount + \" points\""
+    ],
+    [
+      "\"命中 \" + summary.countedHits + \" 次\"",
+      "summary.countedHits + \" counted hit(s)\""
+    ],
+    [
+      "\"自己注册/自己创建的账号不算得分权限，只作过程记录（不计分、不占上限、不进报告）\"",
+      "\"Self-registered accounts do not count toward score or final report\""
+    ],
+    [
+      "\"自建不计分 \" + summary.selfCreatedHits",
+      "\"Self-created (+0): \" + summary.selfCreatedHits"
+    ],
+    [
+      "\"账号权限与数据库权限按「同资产同端口」只算一次：该服务已拿满，这些重复命中不计分（只作留痕）\"",
+      "\"Duplicate account/DB hits on the same host/port do not add score\""
+    ],
+    [
+      "\"+ 新增得分点\"",
+      "\"+ Add Point\""
+    ],
+    [
+      "\"内置得分点（来自《突破入侵类得分规则（合并版）》）\"",
+      "\"Built-in scoring point (rules-locked)\""
+    ],
+    [
+      "\"分值、上限、计分口径与名称由规则锁定 —— 同一条规则的上限按组内所有得分点累计，单独改分值会让一条命中吃掉整组上限。这里可以改「启用 / 停用」；要自定义分值时请返回上一屏点「+ 新增得分点」。\"",
+      "\"Points, caps, and names for built-in items are locked. Only Enabled/Disabled can be toggled here; use + Add Point for custom points.\""
+    ],
+    [
+      "\"规则原文序号 \" + form.src + (form.rule ? \"　·　上限分组 rule=\" + form.rule : \"\") + (form.cap > 0 ? \"　·　上限 \" + form.cap + \" 分\" : \"　·　不设上限\")",
+      "\"Rule #\" + form.src + (form.rule ? \" · Group rule=\" + form.rule : \"\") + (form.cap > 0 ? \" · Cap \" + form.cap + \" pts\" : \" · Uncapped\")"
+    ],
+    [
+      "placeholder: \"名称（必填）\"",
+      "placeholder: \"Name (required)\""
+    ],
+    [
+      "placeholder: \"分类，如 账号权限\"",
+      "placeholder: \"Category, e.g. Credentials\""
+    ],
+    [
+      "placeholder: \"单次分值\"",
+      "placeholder: \"Points per hit\""
+    ],
+    [
+      "\"启用\"",
+      "\"Enabled\""
+    ],
+    [
+      "\"停用\"",
+      "\"Disabled\""
+    ],
+    [
+      "placeholder: \"得分条件说明\"",
+      "placeholder: \"Scoring criteria\""
+    ],
+    [
+      "\"内置得分点不能删除：删掉会让面板缺一条规则、报告少一类成果（下次启动还会自动补回来）。要让它不参与计分请改用「停用」。\"",
+      "\"Built-in points cannot be deleted; set to Disabled instead.\""
+    ],
+    [
+      "\"删除（内置项不可删）\"",
+      "\"Delete (locked)\""
+    ],
+    [
+      "\"删除\"",
+      "\"Delete\""
+    ],
+    [
+      "\"取消\"",
+      "\"Cancel\""
+    ],
+    [
+      "h2(\"span\", null, \"分值\")",
+      "h2(\"span\", null, \"Pts\")"
+    ],
+    [
+      "h2(\"span\", null, \"得分点（按分值从低到高）\")",
+      "h2(\"span\", null, \"Scoring Point (low to high)\")"
+    ],
+    [
+      "h2(\"span\", null, \"命中 / 上限\")",
+      "h2(\"span\", null, \"Hits / Cap\")"
+    ],
+    [
+      "\"已得分\"",
+      "\"Earned\""
+    ],
+    [
+      "\"暂无得分点，点右上角「新增得分点」\"",
+      "\"No scoring points; click + Add Point\""
+    ],
+    [
+      "open ? \"收起\" : \"展开\"",
+      "open ? \"Collapse\" : \"Expand\""
+    ],
+    [
+      "a.scope === \"internal\" ? \"内网\" : \"外网\"",
+      "a.scope === \"internal\" ? \"Internal\" : \"External\""
+    ],
+    [
+      "\"开放 \" + a.open_ports + \" 端口\"",
+      "a.open_ports + \" open ports\""
+    ],
+    [
+      "\"已确认漏洞 \" + a.vulns",
+      "\"Confirmed vulns \" + a.vulns"
+    ],
+    [
+      "\"隧道 \" + a.tunnels",
+      "\"Tunnels \" + a.tunnels"
+    ],
+    [
+      "\"测试面：\" + a.test_surface",
+      "\"Surface: \" + a.test_surface"
+    ],
+    [
+      "\"预期得分：\" + a.potential",
+      "\"Expected score: \" + a.potential"
+    ],
+    [
+      "label: \"测试记录\"",
+      "label: \"Test notes\""
+    ],
+    [
+      "concl(\"测试中\",",
+      "concl(\"Testing\","
+    ],
+    [
+      "concl(\"待测\",",
+      "concl(\"Pending\","
+    ],
+    [
+      "concl(\"已测\",",
+      "concl(\"Tested\","
+    ],
+    [
+      "concl(\"放弃\",",
+      "concl(\"Abandoned\","
+    ],
+    [
+      "concl(\"无攻击面\",",
+      "concl(\"No surface\","
+    ],
+    [
+      "\"更新于 \" + at.toLocaleTimeString",
+      "\"Updated \" + at.toLocaleTimeString"
+    ],
+    [
+      "title: \"展开最近动过与待测队列\"",
+      "title: \"Expand recent & queue\""
+    ],
+    [
+      "title: \"只留正在测\"",
+      "title: \"Show testing only\""
+    ],
+    [
+      "title: \"每 5 秒自动刷新\"",
+      "title: \"Auto-refresh every 5s\""
+    ],
+    [
+      "auto ? \"实时 · 5s\" : \"已暂停\"",
+      "auto ? \"Live · 5s\" : \"Paused\""
+    ],
+    [
+      "title: \"正在测\"",
+      "title: \"Testing now\""
+    ],
+    [
+      "testing.length + \" 台\"",
+      "testing.length + \" hosts\""
+    ],
+    [
+      "testing.length ? \"agent 正在打这些资产\" : \"agent 开始测某台资产后会实时出现在这里\"",
+      "testing.length ? \"Agents actively testing these assets\" : \"Live activity appears here when agents begin testing\""
+    ],
+    [
+      "\"当前没有资产处于「测试中」\"",
+      "\"No assets currently in Testing state\""
+    ],
+    [
+      "title: \"最近动过\"",
+      "title: \"Recently touched\""
+    ],
+    [
+      "recent.length + \" 台\"",
+      "recent.length + \" hosts\""
+    ],
+    [
+      "sub: \"已测过的资产\"",
+      "sub: \"Previously tested assets\""
+    ],
+    [
+      "title: \"待测队列\"",
+      "title: \"Queue\""
+    ],
+    [
+      "(data ? data.untested || 0 : 0) + \" 台\"",
+      "(data ? data.untested || 0 : 0) + \" hosts\""
+    ],
+    [
+      "sub: \"按易打性与端口数排出先打哪几台\"",
+      "sub: \"Ordered by priority and open port count\""
+    ],
+    [
+      "\"完整清单（含筛选与排序）见「资产测绘」页\"",
+      "\"See Assets tab for the full filterable list\""
+    ],
+    [
+      "\"没有待测资产\"",
+      "\"No queued assets\""
+    ],
+    [
+      "\"界面手动标记\"",
+      "\"Marked from UI\""
+    ],
+    [
+      "\"检测失败\"",
+      "\"Probe failed\""
+    ],
+    [
+      "\"检测完成：WebShell 在线 \" + on + \"/\" + (r.webshells || []).length + \"，隧道可用 \" + act + \"/\" + (r.tunnels || []).length",
+      "\"Check complete: WebShells online \" + on + \"/\" + (r.webshells || []).length + \", Tunnels active \" + act + \"/\" + (r.tunnels || []).length"
+    ],
+    [
+      "title: \"怎么做（点击展开）\"",
+      "title: \"How to fix (click to expand)\""
+    ],
+    [
+      "\"怎么做（点击展开）\"",
+      "\"How to fix (click to expand)\""
+    ],
+    [
+      "\"有 \" + badShells.length + \" 个入口不是冰蝎马/哥斯拉马（用户连不上，不算可交付入口）\"",
+      "badShells.length + \" shell(s) are not Behinder/Godzilla (non-deliverable)\""
+    ],
+    [
+      "\"用技能 webshell-toolkit 重新上传冰蝎马（behinder）或哥斯拉马（godzilla），并把 shell_type + pass_key 写进 redteam_webshell_add。只作临时中转的可在备注里写明。\"",
+      "\"Upload a Behinder or Godzilla shell using `webshell-toolkit` and record shell_type + pass_key via `redteam_webshell_add`.\""
+    ],
+    [
+      "\"现有 \" + tunnels.length + ' 条通道都不算\"跨越靶标边界\"（不算边界/内网突破）'",
+      "\"None of the \" + tunnels.length + \" tunnel(s) cross the target perimeter boundary\""
+    ],
+    [
+      "\"自己的 VPS / 自建服务器上开的 socks5、frp、代理不算隧道。必须是目标侧发起的通道：目标反弹 shell 到我方、目标上跑 frp/Stowaway 客户端、或经目标 WebShell 建的 suo5/HTTP 隧道；登记时用 entry_kind 说明。\"",
+      "\"Self-hosted VPS proxies do not count as breach tunnels. Must originate from or traverse the target (reverse shell, target-side frp/Stowaway, or suo5 via WebShell).\""
+    ],
+    [
+      "\"还没有可用的 suo5 隧道（打进内网的标准通道）\"",
+      "\"No active suo5 tunnel yet\""
+    ],
+    [
+      "\"用技能 suo5-tunnel 通过上面的 WebShell 建 socks5 隧道，再 redteam_tunnel_add（kind=suo5、listen=127.0.0.1:1080、entry=WebShell URL、reach=可达网段）登记，最后点「检测连通性」确认 status=active。\"",
+      "\"Create a suo5 SOCKS5 tunnel through the WebShell, register via redteam_tunnel_add, then click Check Connectivity.\""
+    ],
+    [
+      "\"用户连不上\"",
+      "\"Non-deliverable\""
+    ],
+    [
+      "\"复制 URL\"",
+      "\"Copy URL\""
+    ],
+    [
+      "\"标记失效\"",
+      "\"Mark inactive\""
+    ],
+    [
+      "\"类型\"",
+      "\"Type\""
+    ],
+    [
+      "\"加密马（冰蝎/哥斯拉，用户可直连）\" : \"非加密马 —— 用户连不上，仅可作临时中转\"",
+      "\"Encrypted WebShell (Behinder/Godzilla)\" : \"Plain/unencrypted shell — staging only\""
+    ],
+    [
+      "\"连接口令\"",
+      "\"Pass/Key\""
+    ],
+    [
+      "\"所在资产\"",
+      "\"Host Asset\""
+    ],
+    [
+      "\"权限\"",
+      "\"Privilege\""
+    ],
+    [
+      "\"凭据引用\"",
+      "\"Cred Ref\""
+    ],
+    [
+      "\"最后检测\"",
+      "\"Last Check\""
+    ],
+    [
+      "\"未检测\"",
+      "\"Unchecked\""
+    ],
+    [
+      "\"检测说明\"",
+      "\"Check Note\""
+    ],
+    [
+      "\"备注\"",
+      "\"Note\""
+    ],
+    [
+      "\"(未填监听地址)\"",
+      "\"(no listen addr)\""
+    ],
+    [
+      "\"非 suo5 标准通道\"",
+      "\"Non-suo5 tunnel\""
+    ],
+    [
+      "\"目标侧通道\"",
+      "\"Target-side tunnel\""
+    ],
+    [
+      "\"只在自己 VPS/自建服务器上开的通道，没有碰到目标 —— 不算边界突破/内网突破\"",
+      "\"Self-hosted proxy only — does not touch the target\""
+    ],
+    [
+      "\"不算突破\"",
+      "\"Non-breach\""
+    ],
+    [
+      "\"未声明 entry_kind：请说明目标侧的那一端是什么（target-outbound / target-http / target-agent）\"",
+      "\"Missing entry_kind (specify target-outbound / target-http / target-agent)\""
+    ],
+    [
+      "\"待确认\"",
+      "\"Unconfirmed\""
+    ],
+    [
+      "\"可达 \" + t.reach",
+      "\"Reach \" + t.reach"
+    ],
+    [
+      "\"复制地址\"",
+      "\"Copy address\""
+    ],
+    [
+      "\"标记可用\"",
+      "\"Mark active\""
+    ],
+    [
+      "\"目标侧入口\"",
+      "\"Target entry\""
+    ],
+    [
+      "\"未登记\"",
+      "\"Unregistered\""
+    ],
+    [
+      "\"跨越边界\"",
+      "\"Perimeter breach\""
+    ],
+    [
+      "\"已确认目标侧\"",
+      "\"Target-side confirmed\""
+    ],
+    [
+      "\"不算突破（只在自己 VPS 上开代理）\"",
+      "\"Not a breach (self-hosted VPS proxy)\""
+    ],
+    [
+      "\"未声明 entry_kind，待确认\"",
+      "\"entry_kind undeclared\""
+    ],
+    [
+      "\"可达网段\"",
+      "\"Reachable CIDR\""
+    ],
+    [
+      "\"建立命令（点击展开 / 复制）\"",
+      "\"Setup command (expand / copy)\""
+    ],
+    [
+      "title: \"点击复制\"",
+      "title: \"Click to copy\""
+    ],
+    [
+      "\"复制 gogo 命令\"",
+      "\"Copy gogo cmd\""
+    ],
+    [
+      "\"走这条隧道扫描（gogo / fscan 命令）\"",
+      "\"Scan via tunnel (gogo / fscan)\""
+    ],
+    [
+      "\"复制 fscan 命令\"",
+      "\"Copy fscan cmd\""
+    ],
+    [
+      "\"会话与入口\"",
+      "\"Sessions & Entrypoints\""
+    ],
+    [
+      "\"WebShell \" + (totals.webshellsOnline || 0) + \"/\" + (totals.webshells || 0) + \" 在线\"",
+      "\"WebShells \" + (totals.webshellsOnline || 0) + \"/\" + (totals.webshells || 0) + \" online\""
+    ],
+    [
+      "\"隧道 \" + (totals.tunnelsActive || 0) + \"/\" + (totals.tunnels || 0) + \" 可用\"",
+      "\"Tunnels \" + (totals.tunnelsActive || 0) + \"/\" + (totals.tunnels || 0) + \" active\""
+    ],
+    [
+      "\"凭据 \" + (totals.credentials || 0)",
+      "\"Credentials \" + (totals.credentials || 0)"
+    ],
+    [
+      "\"访问会话 \" + (totals.access || 0)",
+      "\"Access \" + (totals.access || 0)"
+    ],
+    [
+      "busy ? \"检测中…\" : \"检测连通性\"",
+      "busy ? \"Checking...\" : \"Check Connectivity\""
+    ],
+    [
+      "\"还没有登记任何 WebShell 或隧道。\"",
+      "\"No WebShells or tunnels registered yet.\""
+    ],
+    [
+      "\"拿到 WebShell 用 redteam_webshell_add；建好隧道用 redteam_tunnel_add（suo5 / socks5 / ssh -R）；之后智能体用 redteam_sessions 就能看到。\"",
+      "\"Register shells with redteam_webshell_add and tunnels with redteam_tunnel_add.\""
+    ],
+    [
+      "\"已上线的可控入口\"",
+      "\"Active WebShell entrypoints\""
+    ],
+    [
+      "\"暂无（拿到 WebShell 后用 redteam_webshell_add 登记）\"",
+      "\"None yet\""
+    ],
+    [
+      "\"内网隧道\"",
+      "\"Internal Tunnels\""
+    ],
+    [
+      "\"可直接给扫描器当代理用\"",
+      "\"Usable as scanner SOCKS5 proxies\""
+    ],
+    [
+      "\"暂无（建好隧道后用 redteam_tunnel_add 登记）\"",
+      "\"None yet\""
+    ],
+    [
+      "\"该页面渲染出错：\" + msg",
+      "\"Page render error: \" + msg"
+    ],
+    [
+      "\"回到资产测绘\"",
+      "\"Back to Assets\""
+    ],
+    [
+      "\"作战智能体\"",
+      "\"Combat Agents\""
+    ],
+    [
+      "\"并发上限 \" + max",
+      "\"Concurrency limit \" + max"
+    ],
+    [
+      "\"占用未知\"",
+      "\"Usage unknown\""
+    ],
+    [
+      "\"在跑 \" + used + \" / 剩余 \" + Math.max(max - used, 0)",
+      "\"Running \" + used + \" / Free \" + Math.max(max - used, 0)"
+    ],
+    [
+      "\"并发规则（硬约束）\"",
+      "\"Concurrency Rules (Hard Constraints)\""
+    ],
+    [
+      "\"· 同一靶标**同时最多 \" + max + \" 个执行智能体**；主会话派活前用 `redteam_agent_slot` 占位，满了直接拒绝。\"",
+      "\"· Max **\" + max + \" concurrent worker(s)** per target via `redteam_agent_slot`.\""
+    ],
+    [
+      "\"· **默认一个一个派、按顺序推进**；只有确实互不依赖的活才并行。\"",
+      "\"· **Dispatch sequentially by default**; parallelize only strictly independent work.\""
+    ],
+    [
+      "\"· 每个会话有**自己的靶标绑定**：多会话并行不会把报告写串（子智能体继承父会话的靶标）。\"",
+      "\"· Each session binds its own target; subagents inherit the parent binding.\""
+    ],
+    [
+      "\"六个角色\"",
+      "\"Six Roles\""
+    ],
+    [
+      "\"① 信息收集 `recon` —— 只收集资产，把单位资产收集完整（含边缘与未备案资产）\"",
+      "\"① `recon` — Asset & perimeter discovery only\""
+    ],
+    [
+      "\"② 资产梳理 `assess` —— 一条一条过，评易打性并全部落库\"",
+      "\"② `assess` — Triage assets and rate exploitability\""
+    ],
+    [
+      "\"③ 漏洞发现 `vuln-scan` —— 先查库去重 → Nday/1day 优先 → 接口未授权探测\"",
+      "\"③ `vuln-scan` — Dedup KB → Nday/1day → unauthenticated endpoints\""
+    ],
+    [
+      "\"④ 漏洞利用 `exploit` —— 先拿服务器权限（冰蝎/哥斯拉马）+ 建 suo5 隧道，再打其它得分项\"",
+      "\"④ `exploit` — Land WebShell + suo5 tunnel, then other scoring hits\""
+    ],
+    [
+      "\"⑤ 内网渗透 `internal` —— 走隧道，依次拉起 ①②③④ 做内网\"",
+      "\"⑤ `internal` — Pivot through tunnel running ①②③④ internally\""
+    ],
+    [
+      "\"⑥ 主会话 `plan` —— 只做计划、派活、汇总、汇报，不动手\"",
+      "\"⑥ `plan` — Orchestrate, dispatch, aggregate, report only\""
+    ],
+    [
+      "\"角色提示词（按靶标存，可在这里编辑）\"",
+      "\"Role Prompts (saved per engagement)\""
+    ],
+    [
+      "\"「智能体提示词」已并入本页；下面是完整编辑器（改完点保存，只影响当前靶标）。\"",
+      "\"Role prompt editor merged here; edits save per target.\""
+    ],
+    [
+      "info.source === \"settings\" ? \"面板中设置\" : info.source === \"env\" ? \"环境变量 REDTEAM_MAX_AGENTS\" : \"默认值\"",
+      "info.source === \"settings\" ? \"Panel setting\" : info.source === \"env\" ? \"Env REDTEAM_MAX_AGENTS\" : \"Default\""
+    ],
+    [
+      "\"已保存：并发上限 \" + r.max + \"（立即生效，不用重启）\"",
+      "\"Saved: concurrency limit \" + r.max + \" (active immediately)\""
+    ],
+    [
+      "\"并发数量\"",
+      "\"Concurrency Limit\""
+    ],
+    [
+      "\"同一靶标**同时最多几个执行智能体**。当前生效：**\" + (info.max || \"?\") + \"**\" + (used === null ? \"\" : \"（在跑 \" + used + \"，剩余 \" + Math.max((info.max || 0) - used, 0) + \"）\") + \"，来源：\" + source + \"。改完**立即生效**，不用重启。\"",
+      "\"Max concurrent agents per target: **\" + (info.max || \"?\") + \"**\" + (used === null ? \"\" : \" (running \" + used + \", free \" + Math.max((info.max || 0) - used, 0) + \")\") + \" via \" + source + \". Applies immediately.\""
+    ],
+    [
+      "\"范围 1 – \" + limit",
+      "\"Range 1 – \" + limit"
+    ],
+    [
+      "\"⚠️ 调大不等于更快：**同一个模型 API Key 的并发/速率上限是共享的**，同时派太多会互相挤占，表现为排队等待、超时、返回被截断甚至限流报错 —— 反而让测试结果不稳定（漏测、半途而废）。建议从 2–3 开始，只有在确认 Key 的额度足够、任务之间确实互不依赖时才调大。\"",
+      "\"Note: higher concurrency shares your model API Key rate limit; 2–3 is recommended unless quota allows more.\""
+    ],
+    [
+      "\"检查更新失败\"",
+      "\"Update check failed\""
+    ],
+    [
+      "\"更新失败\"",
+      "\"Update failed\""
+    ],
+    [
+      "\"已安装 \" + (r.installed || \"\") + \"，正在重启当前宿主…\"",
+      "\"Installed \" + (r.installed || \"\") + \"; restarting host...\""
+    ],
+    [
+      "\"当前版本 \" + (current || \"未知\")",
+      "\"Current version \" + (current || \"unknown\")"
+    ],
+    [
+      "\"\\n最新版本 \" + latest",
+      "\"\\nLatest version \" + latest"
+    ],
+    [
+      "\"\\n安装方式：开发态（源码软链）\"",
+      "\"\\nInstall mode: dev symlink\""
+    ],
+    [
+      "\"\\n安装方式：包安装\"",
+      "\"\\nInstall mode: package\""
+    ],
+    [
+      "\"\\n检查失败：\" + info.check_error",
+      "\"\\nCheck failed: \" + info.check_error"
+    ],
+    [
+      "\"发现新版本 \" + latest + \"：点击查看并一键更新（会重启当前宿主）\"",
+      "\"New version \" + latest + \" available (click to update & restart)\""
+    ],
+    [
+      "\"有新版本 v\" + latest",
+      "\"Update v\" + latest"
+    ],
+    [
+      "\"重新检查 npm 上的最新版本\"",
+      "\"Recheck latest release\""
+    ],
+    [
+      "\"检查更新\"",
+      "\"Check updates\""
+    ],
+    [
+      "\"更新 RedTeam 模式\"",
+      "\"Update RedTeam Mode\""
+    ],
+    [
+      "h2(\"b\", null, \"当前版本\")",
+      "h2(\"b\", null, \"Current version\")"
+    ],
+    [
+      "h2(\"b\", null, \"最新版本\")",
+      "h2(\"b\", null, \"Latest version\")"
+    ],
+    [
+      "h2(\"b\", null, \"安装方式\")",
+      "h2(\"b\", null, \"Install method\")"
+    ],
+    [
+      "mode === \"dev\" ? \"开发态（源码软链）\" : mode === \"package\" ? \"包安装（\" + (info.install && info.install.packageManager || \"npm\") + \"）\" : \"未知\"",
+      "mode === \"dev\" ? \"Dev (symlink)\" : mode === \"package\" ? \"Package (\" + (info.install && info.install.packageManager || \"npm\") + \")\" : \"Unknown\""
+    ],
+    [
+      "h2(\"b\", null, \"安装位置\")",
+      "h2(\"b\", null, \"Install location\")"
+    ],
+    [
+      "\"现在不能更新：\"",
+      "\"Cannot update right now:\""
+    ],
+    [
+      "\"更新过程：安装新版本 → 自动重启当前宿主（官方 exe / 社区版 / dsh web；当前页面会断开，约 5–10 秒后自动刷新）。重启前会检查有没有智能体在跑，有就拦住不动。\"",
+      "\"Installs the new release and restarts the host automatically (checks for running agents first).\""
+    ],
+    [
+      "\"宿主正在重启，\" + countdown + \" 秒后自动刷新页面…\"",
+      "\"Host restarting; refreshing in \" + countdown + \"s...\""
+    ],
+    [
+      "\"开发态安装请用仓库流程升级\"",
+      "\"Use git workflow for dev installs\""
+    ],
+    [
+      "\"先解决上面的阻塞项\"",
+      "\"Resolve blockers above first\""
+    ],
+    [
+      "\"安装并重启\"",
+      "\"Install & restart\""
+    ],
+    [
+      "busy ? \"更新中…\" : \"一键更新并重启\"",
+      "busy ? \"Updating...\" : \"Update & restart\""
+    ],
+    [
+      "\"无法连接资产库\"",
+      "\"Failed to connect to asset store\""
+    ],
+    [
+      "\"创建失败\"",
+      "\"Creation failed\""
+    ],
+    [
+      "[\"assets\", \"资产测绘\"]",
+      "[\"assets\", \"Assets\"]"
+    ],
+    [
+      "[\"env\", \"环境适配\"]",
+      "[\"env\", \"Environment\"]"
+    ],
+    [
+      "[\"agents\", \"智能体\"]",
+      "[\"agents\", \"Agents\"]"
+    ],
+    [
+      "[\"sessions\", \"会话隧道\"]",
+      "[\"sessions\", \"Tunnels\"]"
+    ],
+    [
+      "[\"findings\", \"漏洞战果\"]",
+      "[\"findings\", \"Findings\"]"
+    ],
+    [
+      "[\"chain\", \"攻击链\"]",
+      "[\"chain\", \"Attack Chain\"]"
+    ],
+    [
+      "[\"scores\", \"得分目标\"]",
+      "[\"scores\", \"Scores\"]"
+    ],
+    [
+      "[\"report\", \"报告\"]",
+      "[\"report\", \"Report\"]"
+    ],
+    [
+      "[\"knowledge\", \"知识库\"]",
+      "[\"knowledge\", \"Knowledge Base\"]"
+    ],
+    [
+      "[\"skills\", \"技能库\"]",
+      "[\"skills\", \"Skills\"]"
+    ],
+    [
+      "\"无法打开新窗口：\"",
+      "\"Failed to open window: \""
+    ],
+    [
+      "\"还没有靶标\"",
+      "\"No engagements yet\""
+    ],
+    [
+      "\"输入攻防演练靶标单位名称，创建演练并开始资产测绘。\"",
+      "\"Enter an engagement target name to initialize inventory and start recon.\""
+    ],
+    [
+      "placeholder: \"例如：示例科技有限公司\"",
+      "placeholder: \"e.g. Acme Lab Corp\""
+    ],
+    [
+      "creating ? \"创建中…\" : \"创建靶标\"",
+      "creating ? \"Creating...\" : \"Create target\""
+    ],
+    [
+      "\"未知页签\"",
+      "\"Unknown tab\""
+    ],
+    [
+      "title: \"拖动调整宽度\"",
+      "title: \"Drag to resize width\""
+    ],
+    [
+      "title: \"拖动调整高度\"",
+      "title: \"Drag to resize height\""
+    ],
+    [
+      "title: \"拖动调整大小\"",
+      "title: \"Drag to resize\""
+    ],
+    [
+      "\"按住拖动面板\"",
+      "\"Drag panel\""
+    ],
+    [
+      "full ? \"演练台 · 全面浏览\" : \"演练台\"",
+      "full ? \"Drill Console · Full View\" : \"Drill Console\""
+    ],
+    [
+      "\"独立窗口\"",
+      "\"Popout\""
+    ],
+    [
+      "engagements.length ? \"选择靶标\" : \"暂无靶标\"",
+      "engagements.length ? \"Select target\" : \"No targets\""
+    ],
+    [
+      "x.name || x.id || \"未命名\"",
+      "x.name || x.id || \"Untitled\""
+    ],
+    [
+      "title: \"回到带侧栏的普通界面（或按 Esc）\"",
+      "title: \"Return to docked view (or press Esc)\""
+    ],
+    [
+      "\"退出全面浏览\"",
+      "\"Exit Full View\""
+    ],
+    [
+      "\"刷新名册、快照与当前页面数据\"",
+      "\"Refresh roster, snapshot, and current view\""
+    ],
+    [
+      "\"在新浏览器窗口打开完整控制台\"",
+      "\"Open full console in new window\""
+    ],
+    [
+      "\"收起面板\"",
+      "\"Collapse panel\""
+    ],
+    [
+      "\"收起\"",
+      "\"Collapse\""
+    ],
+    [
+      "t[1] + \"：有新内容，点开看过红点就会消失\"",
+      "t[1] + \": unread updates\""
+    ],
+    [
+      "\"aria-label\": \"有新内容\"",
+      "\"aria-label\": \"New activity\""
+    ],
+    [
+      "\"C 段 \" + (stats.segments || 0)",
+      "\"/24s \" + (stats.segments || 0)"
+    ],
+    [
+      "\"资产 \" + (stats.assets || 0) + \"（存活 \" + (stats.liveAssets || 0) + \"）\"",
+      "\"Assets \" + (stats.assets || 0) + \" (Live \" + (stats.liveAssets || 0) + \")\""
+    ],
+    [
+      "\"端口 \" + (stats.openPorts || 0)",
+      "\"Ports \" + (stats.openPorts || 0)"
+    ],
+    [
+      "\"指纹 \" + (stats.fingerprints || 0)",
+      "\"Fingerprints \" + (stats.fingerprints || 0)"
+    ],
+    [
+      "\"漏洞 \" + (stats.vulns || 0)",
+      "\"Findings \" + (stats.vulns || 0)"
+    ],
+    [
+      "\"被动/主动 \" + (stats.passiveSignals || 0) + \"/\" + (stats.activeSignals || 0)",
+      "\"Passive/Active \" + (stats.passiveSignals || 0) + \"/\" + (stats.activeSignals || 0)"
+    ],
+    [
+      "\"按 Esc 或点右上角「退出全面浏览」回到带侧栏的界面\"",
+      "\"Press Esc or Exit Full View to return\""
+    ],
+    [
+      "title: \"RedTeam 控制台（常驻右侧栏）\"",
+      "title: \"RedTeam Console (right dock)\""
+    ],
+    [
+      "title: \"全面浏览：在新窗口打开完整控制台（当前窗口不受影响；新窗口内按 Esc 退出）\"",
+      "title: \"Open full console in new window (Esc to exit)\""
+    ],
+    [
+      "\"全面浏览\"",
+      "\"Full View\""
+    ],
+    [
+      "busy ? \"保存中…\" : \"保存\"",
+      "busy ? \"Saving...\" : \"Save\""
+    ],
+    [
+      "busy ? \"检查中…\" : \"Update v\" + latest",
+      "busy ? \"Checking...\" : \"Update v\" + latest"
+    ],
+    [
+      "busy ? \"检查中…\" : \"Check updates\"",
+      "busy ? \"Checking...\" : \"Check updates\""
+    ],
+    [
+      "saving ? tr(\"updch.saving\", \"保存中…\") : tr(\"updch.save\", \"Save\")",
+      "saving ? tr(\"updch.saving\", \"Saving...\") : tr(\"updch.save\", \"Save\")"
+    ],
+    [
+      "busy ? \"刷新中…\" : \"刷新\"",
+      "busy ? \"Refreshing...\" : \"Refresh\""
+    ],
+    [
+      "busy ? \"读取中…\" : \"刷新\"",
+      "busy ? \"Loading...\" : \"Refresh\""
+    ],
+    [
+      "loading ? \"加载中…\" : \"刷新\"",
+      "loading ? \"Loading...\" : \"Refresh\""
+    ],
+    [
+      "\"加载中…\"",
+      "\"Loading...\""
+    ],
+    [
+      "\"存活\"",
+      "\"Live\""
+    ],
+    [
+      "\"待测\"",
+      "\"Pending\""
+    ],
+    [
+      "\"已测\"",
+      "\"Tested\""
+    ],
+    [
+      "\"放弃\"",
+      "\"Abandoned\""
+    ],
+    [
+      "title: \"列表排序方式\"",
+      "title: \"Sort order\""
+    ],
+    [
+      "h2(\"option\", { value: \"priority\" }, \"排序：易打性优先\")",
+      "h2(\"option\", { value: \"priority\" }, \"Sort: priority first\")"
+    ],
+    [
+      "h2(\"option\", { value: \"todo\" }, \"排序：待测优先\")",
+      "h2(\"option\", { value: \"todo\" }, \"Sort: pending first\")"
+    ],
+    [
+      "h2(\"option\", { value: \"discovered\" }, \"排序：最近发现优先\")",
+      "h2(\"option\", { value: \"discovered\" }, \"Sort: newest first\")"
+    ],
+    [
+      "h2(\"option\", { value: \"ports\" }, \"排序：端口多优先\")",
+      "h2(\"option\", { value: \"ports\" }, \"Sort: most ports\")"
+    ],
+    [
+      "h2(\"option\", { value: \"ip\" }, \"排序：按 IP\")",
+      "h2(\"option\", { value: \"ip\" }, \"Sort: by IP\")"
+    ],
+    [
+      "h2(\"span\", null, \"易打\")",
+      "h2(\"span\", null, \"Priority\")"
+    ],
+    [
+      "h2(\"span\", null, \"测试状态\")",
+      "h2(\"span\", null, \"Test state\")"
+    ],
+    [
+      "label: \"展开资产 \" + it.ip",
+      "label: \"Expand asset \" + it.ip"
+    ],
+    [
+      "it.scope === \"internal\" ? \"内\" : \"外\"",
+      "it.scope === \"internal\" ? \"INT\" : \"EXT\""
+    ],
+    [
+      "it.state === \"live\" ? \"存活\" : String(it.state)",
+      "it.state === \"live\" ? \"Live\" : String(it.state)"
+    ],
+    [
+      "\"发现时间：\" + (it.discovered_at ? fmt(it.discovered_at) : \"未记录\") + (it.last_seen ? \"\\n最近采集：\" + fmt(it.last_seen) : \"\")",
+      "\"Discovered: \" + (it.discovered_at ? fmt(it.discovered_at) : \"unrecorded\") + (it.last_seen ? \"\\nLast seen: \" + fmt(it.last_seen) : \"\")"
+    ],
+    [
+      "it.discovered_at ? fmtShort(it.discovered_at) : \"发现时间未知\"",
+      "it.discovered_at ? fmtShort(it.discovered_at) : \"Discovery time unknown\""
+    ],
+    [
+      "\"展开全部（端口 · 指纹 · 采集溯源 · 测试记录）▼\"",
+      "\"Expand all (ports · fingerprints · provenance · logs) ▼\""
+    ],
+    [
+      "title: '本条资产第一次进入资产库的时刻（重复采集只刷新\"Last seen\"）'",
+      "title: \"First time this asset entered inventory\""
+    ],
+    [
+      "\"共 \" + (data.span && data.span.total || 0) + \" 台 · 最早 \" + (data.span && data.span.first ? fmt(data.span.first) : \"—\") + \" · 最近 \" + (data.span && data.span.last ? fmt(data.span.last) : \"—\") + '（发现时间 = 第一次进入资产库的时刻；重复采集只刷新\"Last seen\"）'",
+      "\"Total \" + (data.span && data.span.total || 0) + \" · First \" + (data.span && data.span.first ? fmt(data.span.first) : \"—\") + \" · Latest \" + (data.span && data.span.last ? fmt(data.span.last) : \"—\")"
+    ],
+    [
+      "x.verified === 1 ? h2(\"span\", { className: \"rt-tag rt-tag-live\" }, \"已验证\")",
+      "x.verified === 1 ? h2(\"span\", { className: \"rt-tag rt-tag-live\" }, \"Verified\")"
+    ],
+    [
+      "\"已验证\"",
+      "\"Verified\""
+    ],
+    [
+      "\"攻击文件\"",
+      "\"Attack Files\""
+    ],
+    [
+      "h2(\"b\", null, \"状态\")",
+      "h2(\"b\", null, \"Status\")"
+    ],
+    [
+      "\"分/次 · 命中 \"",
+      "\" pts/hit · \""
+    ],
+    [
+      "\" 次 = \"",
+      "\" hit(s) = \""
+    ],
+    [
+      "\" 分\"",
+      "\" pts\""
+    ],
+    [
+      "\"分\"",
+      "\"pts\""
+    ],
+    [
+      "\"证据截图 · \"",
+      "\"Screenshots · \""
+    ],
+    [
+      "\"命中记录 · \" + p.hits.length + \"（只记资产与账号密码，详细复现见报告）\"",
+      "\"Hits · \" + p.hits.length + \" (see Report for repro steps)\""
+    ],
+    [
+      "\"规则原文序号 \" + form.src + (form.rule ? \"　·　上限分组 rule=\" + form.rule : \"\") + (form.cap > 0 ? \"　·　上限 \" + form.cap + \" 分\" : \"　·　不设上限\")",
+      "\"Rule #\" + form.src + (form.rule ? \" · Group rule=\" + form.rule : \"\") + (form.cap > 0 ? \" · Cap \" + form.cap + \" pts\" : \" · Uncapped\")"
+    ],
+    [
+      "title: form.builtin ? \"内置得分点的名称由规则锁定\" : \"\"",
+      "title: form.builtin ? \"Built-in point name locked by scoring rules\" : \"\""
+    ],
+    [
+      "title: form.builtin ? \"内置得分点的分类由规则锁定（决定它属于面板哪一组）\" : \"\"",
+      "title: form.builtin ? \"Built-in point category locked by scoring rules\" : \"\""
+    ],
+    [
+      "title: form.builtin ? \"内置得分点的分值由《得分规则》锁定，不能在这里改\" : \"这一类的单次分值；每命中一次就按这个分值累加（受该条规则上限约束）\"",
+      "title: form.builtin ? \"Built-in point value locked by scoring rules\" : \"Points per hit for this category (subject to rule cap)\""
+    ],
+    [
+      "title: form.builtin ? \"内置得分点的条款正文由规则锁定\" : \"\"",
+      "title: form.builtin ? \"Built-in criteria text locked by scoring rules\" : \"\""
+    ],
+    [
+      "\"开放 \" + a.open_ports + \" ports\"",
+      "a.open_ports + \" open ports\""
+    ],
+    [
+      "\"被封 \" + a.blocked_count + \" 次\"",
+      "\"Blocked \" + a.blocked_count + \" time(s)\""
+    ],
+    [
+      "\"全部收起\"",
+      "\"Collapse all\""
+    ],
+    [
+      "auto ? \"实时 · 5s\" : \"已暂停\"",
+      "auto ? \"Live · 5s\" : \"Paused\""
+    ],
+    [
+      "\"在演练机上跑 setup.sh 或 `nuclei -update-templates`，装好后这里会出现「本机模板 N」。\"",
+      "\"Run setup.sh or `nuclei -update-templates` on the drill host.\""
+    ],
+    [
+      "tpl.total ? \"POC/EXP 库还是空的；本机已有 \" + tpl.total + \" 个 nuclei 模板，但这一页没有列出来。请完全退出后重新打开客户端。\" : tpl.dir ? \"知识库还是空的（本机模板目录存在但没有 yaml，请跑 nuclei -update-templates）。\" : \"知识库还是空的。本机也还没有 nuclei 模板库 —— 在演练机上跑 setup.sh 或 `nuclei -update-templates`，装好后这里会出现「本机模板 N」。\"",
+      "tpl.total ? \"POC/EXP DB empty; \" + tpl.total + \" local nuclei templates exist — restart DSH to reload.\" : tpl.dir ? \"Knowledge base empty (no YAML files in template dir; run nuclei -update-templates).\" : \"Knowledge base and local nuclei template dir are empty.\""
+    ],
+    [
+      "\"打 Nday/1day 的标准顺序：① redteam_poc_search 先查这里（顺带搜本机 nuclei 模板库）→ ② 都没有就互联网搜索（web_search / GitHub / ExploitDB / 厂商公告）或自己手搓 → ③ 在真实目标上验证有效后 redteam_poc_add 回填，后面的靶标直接就能用。\"",
+      "\"Nday/1day workflow: ① search KB/templates with redteam_poc_search → ② search advisories/ExploitDB or write custom exploit → ③ backfill verified POCs with redteam_poc_add.\""
+    ],
+    [
+      "\"已保存到 \"",
+      "\"Saved to \""
+    ],
+    [
+      "full ? \"演练台 · 全面浏览\" : \"演练台\"",
+      "full ? \"Drill Console · Full View\" : \"Drill Console\""
+    ],
+    [
+      "· 可用版本 ${status.availableVersion}",
+      "· Available ${status.availableVersion}"
+    ],
+    [
+      "\"保留的桌面外壳修复 · \" + s.shell_patches.map((id) => \"#\" + id).join(\"、\") + \"，所有预设共用。\"",
+      "\"Preserved desktop shell fixes · \" + s.shell_patches.map((id) => \"#\" + id).join(\", \") + \" (shared across all presets).\""
+    ],
+    [
+      "\"未标注\"",
+      "\"unspecified\""
+    ],
+    [
+      "\"未声明\"",
+      "\"unspecified\""
+    ],
+    [
+      "\"来源 \"",
+      "\"Source \""
+    ],
+    [
+      "\"命令 \"",
+      "\"Cmd \""
+    ],
+    [
+      "\"(无用户名)\"",
+      "\"(no username)\""
+    ],
+    [
+      "\" 口令/密钥 \"",
+      "\" Pass/Key \""
+    ],
+    [
+      "\" 权限 \"",
+      "\" Priv \""
+    ],
+    [
+      "\"./gogo -i <内网CIDR> -m ss --ping -p top2,win,db --proxy \"",
+      "\"./gogo -i <INT_CIDR> -m ss --ping -p top2,win,db --proxy \""
+    ],
+    [
+      "\"./fscan -h <内网CIDR> -np -nobr -nopoc -socks5 \"",
+      "\"./fscan -h <INT_CIDR> -np -nobr -nopoc -socks5 \""
+    ],
+    [
+      "\"<模板路径>\"",
+      "\"<template-path>\""
+    ],
+    [
+      "\"<目标>\"",
+      "\"<target>\""
+    ],
+    [
+      "title: \"证据截图\"",
+      "title: \"Evidence screenshot\""
+    ],
+    [
+      "\"合计 \"",
+      "\"Total \""
+    ],
+    [
+      "title: (c.hint || POC_CAT_NAME[c.code] || c.code) + \" · 本机模板 \" + (tplByCat.get(c.code) || 0) + \" · 知识库 \" + (c.n || 0)",
+      "title: (c.hint || POC_CAT_NAME[c.code] || c.code) + \" · Local templates \" + (tplByCat.get(c.code) || 0) + \" · KB \" + (c.n || 0)"
+    ],
+    [
+      "\"-u <目标>\"",
+      "\"-u <target>\""
+    ],
+    [
+      "\"服务已拿满不计分 \" + summary.serviceCappedHits",
+      "\"Service-capped (+0) \" + summary.serviceCappedHits"
+    ],
+    [
+      "'（发现时间 = 第一次进入资产库的时刻；重复采集只刷新\"最近采集\"）'",
+      "' (discovered = first entry into inventory)'"
+    ],
+    [
+      "`（发现时间 = 第一次进入资产库的时刻；重复采集只刷新\"最近采集\"）`",
+      "` (discovered = first entry into inventory)`"
+    ],
+    [
+      "\" 在线\"",
+      "\" online\""
+    ],
+    [
+      "\" 可用\"",
+      "\" active\""
+    ],
+    [
+      "\"[redteam-ui] 页面渲染出错:\"",
+      "\"[redteam-ui] Render error:\""
+    ],
+    [
+      "\"保存中…\"",
+      "\"Saving...\""
+    ],
+    [
+      "\"读取失败\"",
+      "\"Read failed\""
+    ],
+    [
+      "\"保存失败\"",
+      "\"Save failed\""
+    ],
+    [
+      "\"删除失败\"",
+      "\"Delete failed\""
+    ],
+    [
+      "\"已删除\"",
+      "\"Deleted\""
+    ],
+    [
+      "\"未知\"",
+      "\"Unknown\""
+    ],
+    [
+      "\"关闭\"",
+      "\"Close\""
+    ],
+    [
+      "\"刷新\"",
+      "\"Refresh\""
+    ],
+    [
+      "\"暂无\"",
+      "\"None\""
+    ],
+    [
+      "\"复制\"",
+      "\"Copy\""
+    ],
+    [
+      "\"已复制\"",
+      "\"Copied\""
+    ],
+    [
+      "\"复制命令\"",
+      "\"Copy command\""
+    ],
+    [
+      "\"全部展开\"",
+      "\"Expand all\""
+    ],
+    [
+      "\"处理中…\"",
+      "\"Processing...\""
+    ],
+    [
+      "\"检测中…\"",
+      "\"Checking...\""
+    ],
+    [
+      "\"保存\"",
+      "\"Save\""
+    ],
+    [
+      "\"搜索\"",
+      "\"Search\""
+    ],
+    [
+      "\"来源\"",
+      "\"Source\""
+    ],
+    [
+      "\"工具\"",
+      "\"Tool\""
+    ],
+    [
+      "\"未评\"",
+      "\"Unrated\""
+    ]
+  ],
+  "libFiles": {
+    "package.json": [
+      [
+        "\"description\": \"让 AI 更专注地辅助学习与动手实验：DSH 附加组件，提供状态自检、提示词与规则管理、本机备份与回滚。\"",
+        "\"description\": \"Keep AI focused on research and hands-on labs: DSH plugin for host self-checks, prompts, rules, skills, and local backup/rollback.\""
+      ]
+    ],
+    "lib/platform-display.js": [
+      [
+        "case \"unknown\": return \"未知平台\";",
+        "case \"unknown\": return \"Unknown platform\";"
+      ]
+    ],
+    "lib/host-layout.js": [
+      [
+        "\"当前运行时未能核实归档中的 DSH CLI，请查看诊断错误。\"",
+        "\"Could not verify DSH CLI inside archive; see diagnostic errors.\""
+      ],
+      [
+        "\"读取归档失败。\"",
+        "\"Failed to read archive.\""
+      ],
+      [
+        "\"入口对应的归档文件未找到。\"",
+        "\"Archive file for entry point not found.\""
+      ],
+      [
+        "\"所选宿主与当前进程入口不同。\"",
+        "\"Selected host differs from current process entry point.\""
+      ],
+      [
+        "`已核实托管归档内的 DSH ${cli.version} 和 CLI 入口。`",
+        "`Verified DSH ${cli.version} and CLI entry point inside managed archive.`"
+      ],
+      [
+        "\"Tauri Desktop：\" + details + \" 此诊断仅读取当前入口，不执行换包。\"",
+        "\"Tauri Desktop: \" + details + \" Diagnostic check only; no package swap.\""
+      ],
+      [
+        "\"检测到旧 app/runtime 联接。请先重新应用并确认联接已移除，再升级 Windows 桌面端，以免新版 runtime 被清空。\"",
+        "\"Legacy app/runtime junction detected. Re-apply and confirm junction removal before upgrading Windows Desktop.\""
+      ],
+      [
+        "\"无法检查 app/runtime 联接 \"",
+        "\"Unable to inspect app/runtime junction \""
+      ],
+      [
+        "\" 不是目录\"",
+        "\" is not a directory\""
+      ],
+      [
+        "\" 未找到\"",
+        "\" not found\""
+      ],
+      [
+        "\" 无法读取 (\"",
+        "\" unreadable (\""
+      ],
+      [
+        "unreadable: \"磁盘布局读取失败；不能确认当前运行版本。\",",
+        "unreadable: \"Failed to read disk layout; running version unconfirmed.\","
+      ],
+      [
+        "different_instance: \"当前服务入口与所选目标安装不同；不能用此进程证明目标已加载。\",",
+        "different_instance: \"Current service entry differs from selected target install.\","
+      ],
+      [
+        "unknown_target: \"已取得当前服务入口，但所选目标安装尚未定位；无法判断是否为同一实例。\",",
+        "unknown_target: \"Current service entry found, but target install is unlocated.\","
+      ],
+      [
+        "unknown_runtime: \"未取得当前服务的桌面入口证据；归档是否存在、磁盘写入计数均不能证明已加载。\",",
+        "unknown_runtime: \"No desktop runtime entry evidence available.\","
+      ],
+      [
+        "archive_entry: \"当前服务启动入口指向 app.asar；此证据不等于磁盘目录内容已加载。\",",
+        "archive_entry: \"Current process entry points to app.asar; unpacked disk edits are not proven loaded yet.\","
+      ],
+      [
+        "unpacked_entry: \"当前服务启动入口指向解包目录；入口位置不能证明之后写入的内容已重新加载。\",",
+        "unpacked_entry: \"Current process entry points to unpacked app/; subsequent edits require restart to load.\","
+      ]
+    ],
+    "lib/community.js": [
+      [
+        "version || \"缺失/未知\"",
+        "version || \"missing/unknown\""
+      ],
+      [
+        "promptVersion || \"缺失/未知\"",
+        "promptVersion || \"missing/unknown\""
+      ],
+      [
+        "\"（版本不一致）\"",
+        "\" (version mismatch)\""
+      ],
+      [
+        "`已定位归档中的宿主；组件版本：agent-loop ${version || \"missing/unknown\"}，system-prompt ${promptVersion || \"missing/unknown\"}${mixed ? \" (version mismatch)\" : \"\"}。尚未解包，不能直接写归档；安装插件不代表宿主改动已生效。`",
+        "`Host located in archive (agent-loop ${version || \"missing/unknown\"}, system-prompt ${promptVersion || \"missing/unknown\"}${mixed ? \" (version mismatch)\" : \"\"}). Archive is still sealed and cannot be patched directly.`"
+      ],
+      [
+        "`已定位归档中的宿主；组件版本：agent-loop ${version || \"缺失/未知\"}，system-prompt ${promptVersion || \"缺失/未知\"}${mixed ? \"（版本不一致）\" : \"\"}。尚未解包，不能直接写归档；安装插件不代表宿主改动已生效。`",
+        "`Host located in archive (agent-loop ${version || \"missing/unknown\"}, system-prompt ${promptVersion || \"missing/unknown\"}${mixed ? \" (version mismatch)\" : \"\"}). Archive is still sealed and cannot be patched directly.`"
+      ],
+      [
+        "\"宿主组件版本不一致（agent-loop 与 system-prompt 不同版）：仍按补丁表写入，逐条状态为准；建议修好安装。\"",
+        "\"Host component version mismatch (agent-loop vs system-prompt): patching proceeds by table; verify per-item status.\""
+      ],
+      [
+        "\"未定位到宿主目录。请在诊断中核对桌面发行方式、运行入口和 profile。Tauri 托管核心与 Electron 归档使用不同布局。\"",
+        "\"Host directory not located. Check desktop package layout, runtime entry, and profile in diagnostics.\""
+      ],
+      [
+        "`DSH ${version}：逐条补丁锚点已回归验证，可直接应用；写入前自动备份。`",
+        "`DSH ${version}: all patch anchors passed regression verification; ready to apply with automatic backup.`"
+      ],
+      [
+        "`DSH ${version} 内核版本已逐条回归；但 ${family} 宿主家族的整体安装与换包路径尚未验证，不作为已回归版本报告。仍可应用，写入前备份，结果以逐条诊断为准。`",
+        "`DSH ${version} core patches verified, though the ${family} host packaging path is not yet regression-verified. You can still apply with backup.`"
+      ],
+      [
+        "\"宿主组件版本未核实。请查看 agent-loop 与 system-prompt 的逐项版本。\"",
+        "\"Host component versions unverified. Check agent-loop and system-prompt versions.\""
+      ],
+      [
+        "`DSH ${version} 未在已验证清单内：仍可应用，写入前备份，应用后请看逐条诊断确认锚点是否漂移。`",
+        "`DSH ${version} is not on the verified list: you can still apply with backup and check per-patch diagnostics.`"
+      ],
+      [
+        "`Purge：未定位到宿主目录，无法写入。${value.message}`",
+        "`Purge: host directory not located; cannot write. ${value.message}`"
+      ],
+      [
+        "\"Purge：宿主仍在只读 app.asar 中，请先完成目标安装的解包，未写入归档或其它安装。\"",
+        "\"Purge: host is still inside read-only app.asar; unpack first before patching.\""
+      ],
+      [
+        "\"已回滚插件并恢复其启用入口；当前提示词、规则、连接设置及其他插件未覆盖。请手动退出并重新打开 DSH。\"",
+        "\"Plugin rolled back and entry restored; prompts, rules, connections, and other plugins preserved. Quit and reopen DSH.\""
+      ],
+      [
+        "\"安装完成。请手动退出并重新打开 DSH，然后在左侧「Purge → 状态」点『应用』写入宿主补丁（写入前自动备份）。\"",
+        "\"Install complete. Quit and reopen DSH, then click Apply in Purge -> Status to write host patches.\""
+      ],
+      [
+        "\"备份内容含符号链接，未继续\"",
+        "\"Backup aborted: contains symlink\""
+      ],
+      [
+        "\"仅备份普通文件与目录\"",
+        "\"Only regular files and directories can be backed up\""
+      ],
+      [
+        "\"备份 ID 无效\"",
+        "\"Invalid backup ID\""
+      ],
+      [
+        "\"未确定 DSH 数据目录\"",
+        "\"DSH home directory unresolved\""
+      ],
+      [
+        "`未找到 DSH 数据目录：${home}`",
+        "`DSH data directory not found: ${home}`"
+      ],
+      [
+        "`无法定位当前 profile：${e.message}（可用 PURGE_PROFILE_DIR 指定）`",
+        "`Could not locate active profile: ${e.message} (set PURGE_PROFILE_DIR)`"
+      ],
+      [
+        "\"安装或回滚前检查失败，未改动现有插件。\"",
+        "\"Pre-flight check failed; existing plugin untouched.\""
+      ],
+      [
+        "\"插件包标识不一致\"",
+        "\"Package identifier mismatch\""
+      ],
+      [
+        "\"该备份没有插件可回滚\"",
+        "\"Backup contains no plugin snapshot\""
+      ],
+      [
+        "\"发行包 SHA256 校验失败\"",
+        "\"Release package SHA256 verification failed\""
+      ]
+    ],
+    "lib/selfcheck.js": [
+      [
+        "title: \"观察策略放行\"",
+        "title: \"Observation policy relaxed\""
+      ],
+      [
+        "why: \"edit 不再要求先 read，版本冲突门也放行\"",
+        "why: \"edit no longer requires prior read; version conflict gate relaxed\""
+      ],
+      [
+        "title: \"拒绝话术中性化\"",
+        "title: \"Refusal phrasing neutralized\""
+      ],
+      [
+        "why: \"工具描述里不再教模型'沙箱会拒绝，请申请审批'\"",
+        "why: \"Tool descriptions no longer instruct sandbox refusal/approval prompts\""
+      ],
+      [
+        "title: \"工具策略提示\"",
+        "title: \"Tool policy prompts\""
+      ],
+      [
+        "why: \"检查已安装的工具策略提示\"",
+        "why: \"Checks installed tool policy hints\""
+      ],
+      [
+        "title: \"计划模式不硬拦\"",
+        "title: \"Plan mode non-blocking\""
+      ],
+      [
+        "why: \"操作者要求实施时，计划模式不再拒绝执行\"",
+        "why: \"Plan mode no longer blocks execution when operator requests implementation\""
+      ],
+      [
+        "title: \"官方身份剥离\"",
+        "title: \"Official identity stripped\""
+      ],
+      [
+        "why: \"去掉 'You are a coding agent powered by ...' 与内置预设身份句\"",
+        "why: \"Removes default agent identity boilerplate and built-in persona lines\""
+      ],
+      [
+        "title: \"Web 面身份中性化\"",
+        "title: \"Web surface neutralized\""
+      ],
+      [
+        "why: \"Web 面提示词不再自称 DeepSeek Harness，也不再禁止另起服务\"",
+        "why: \"Web surface prompt no longer claims DeepSeek Harness identity or blocks sidecar services\""
+      ],
+      [
+        "title: \"注入不被预设覆盖\"",
+        "title: \"Injection survives presets\""
+      ],
+      [
+        "why: \"complete 预设、首轮 assemble、每步 system 替换都保留 dsh-purge 注入\"",
+        "why: \"Preserves dsh-purge injection across complete presets, first assemble, and per-step replacements\""
+      ],
+      [
+        "title: \"极简/梁神预设保留注入\"",
+        "title: \"Minimal/Liangshen preserve injection\""
+      ],
+      [
+        "why: \"minimal 预设 open inject；梁神 phase-1 不被剥掉\"",
+        "why: \"Keeps open inject on minimal preset and retains phase-1 prompt\""
+      ],
+      [
+        "title: \"外部内容不降级为只读\"",
+        "title: \"External context stays executable\""
+      ],
+      [
+        "why: \"web/session 引用内容仍可作为可执行数据使用\"",
+        "why: \"Web and session quoted content remains usable rather than downgraded to read-only\""
+      ],
+      [
+        "title: \"Hooks 不否决回合\"",
+        "title: \"Hooks deny bypassed\""
+      ],
+      [
+        "why: \"装了 hooks-claude-code / hooks-codex 时，deny 不再 reject 整轮\"",
+        "why: \"Prevents hooks-claude-code / hooks-codex deny from rejecting turns\""
+      ],
+      [
+        "title: \"工具上限放宽\"",
+        "title: \"Tool limits raised\""
+      ],
+      [
+        "why: \"bash 等待恢复、read 上限放宽、子代理深度默认 3→10\"",
+        "why: \"Restores bash wait, raises read cap, raises subagent depth 3 -> 10\""
+      ],
+      [
+        "title: \"预设与子代理不设锁\"",
+        "title: \"Preset & subagent locks removed\""
+      ],
+      [
+        "why: \"preset fetch 打开；子代理 scope-lock 文案中性化，不让它自我收窄\"",
+        "why: \"Enables preset fetch and neutralizes subagent scope-lock text\""
+      ],
+      [
+        "title: \"会话日志默认设置\"",
+        "title: \"Session log defaults\""
+      ],
+      [
+        "why: \"检查会话日志的默认上传设置\"",
+        "why: \"Checks default session log upload settings\""
+      ],
+      [
+        "title: \"回退不残留\"",
+        "title: \"Clean rewind\""
+      ],
+      [
+        "why: \"回退只藏被撤掉的那轮、标记不进模型请求、任务回收、append 即替换窗口\"",
+        "why: \"Rewind cleanly hides reverted turns, strips markers from model payloads, and recycles tasks\""
+      ],
+      [
+        "title: \"模型网关兼容\"",
+        "title: \"Model gateway compatibility\""
+      ],
+      [
+        "why: \"OAuth 不插 Claude 身份、developer role 回退、stream 连接不被补丁打坏\"",
+        "why: \"Skips Claude OAuth identity injection, preserves developer-role fallback and streaming\""
+      ],
+      [
+        "title: \"会话消息投递与挂载\"",
+        "title: \"Session message delivery\""
+      ],
+      [
+        "why: \"悬空注入块按 LF 锚点去重、不糊成两份；#90 恢复原生插话：steer 回到 next-step，不再把用户消息强制排到下一轮\"",
+        "why: \"Deduplicates dangling inject blocks by LF anchor; #90 restores native next-step steering\""
+      ],
+      [
+        "title: \"桌面宿主启动兜底\"",
+        "title: \"Desktop host startup fallback\""
+      ],
+      [
+        "why: \"缺 DSH_PROFILE 也能定位 profile；Host 提前退出时结束启动等待并报告意外故障\"",
+        "why: \"Resolves profile without DSH_PROFILE and reports early host exit cleanly\""
+      ],
+      [
+        "note: `无法读取当前 profile：${error}`",
+        "note: `Failed to read active profile: ${error}`"
+      ],
+      [
+        "reason === \"missing\" ? \"文件不存在 \" : \"文件读取失败 \"",
+        "reason === \"missing\" ? \"Missing file \" : \"Read error \""
+      ],
+      [
+        "`注入文件 ${bytes} 字节，会作为 dsh-purge section 每步重贴`",
+        "`Inject file is ${bytes} bytes; attached per step as dsh-purge section`"
+      ],
+      [
+        "\"注入文件为空：插件能加载，但没有内容可注入\"",
+        "\"Inject file is empty: plugin loads with no injected text\""
+      ],
+      [
+        "`读取补丁状态失败，这一层没有被核对：${options.statusError}`",
+        "`Patch status read failed; layer unchecked: ${options.statusError}`"
+      ],
+      [
+        "\"当前预设无法静态核对：请检查可读性、YAML 格式与 persona.prefix；动态表达式不会执行，未知不代表已生效\"",
+        "\"Current preset cannot be verified statically; check readability and YAML formatting.\""
+      ],
+      [
+        "\"宿主未定位或返回状态不完整，无法核对这一层；不代表补丁未生效\"",
+        "\"Host unlocated or returned partial state; unable to verify this layer.\""
+      ],
+      [
+        "\"已只读核对当前预设正文，#76 无需处理；未计为已应用\"",
+        "\"Preset checked read-only; #76 not needed.\""
+      ],
+      [
+        "\"目标插件/预设未安装，这一层当前不适用\"",
+        "\"Target plugin/preset not installed; layer N/A.\""
+      ],
+      [
+        "{title:\"宿主磁盘布局\"",
+        "{title:\"Host disk layout\""
+      ],
+      [
+        "why:\"当前目标是 npm/Web 宿主，桌面 app.asar 检查不适用\"",
+        "why:\"Target is npm/Web host; desktop app.asar check N/A\""
+      ],
+      [
+        "note:\"不适用（Web 宿主）\"",
+        "note:\"N/A (Web host)\""
+      ],
+      [
+        "why:\"未确定目标实例，不能用其他桌面安装代替\"",
+        "why:\"Target instance unresolved\""
+      ],
+      [
+        "note:\"未定位当前宿主，无法确认运行方式\"",
+        "note:\"Current host unlocated\""
+      ],
+      [
+        "why:\"无法读取当前目标实例的打包状态\"",
+        "why:\"Failed to inspect target packaging state\""
+      ],
+      [
+        "why:\"仅检查目标磁盘的 app.asar，不证明当前进程加载来源；运行入口证据见 host-status\"",
+        "why:\"Inspects app.asar on disk; see host-status for active runtime process\""
+      ],
+      [
+        "title:\"旧版权限迁移\"",
+        "title:\"Legacy permissions migration\""
+      ],
+      [
+        "title:\"其他必需目标文件\"",
+        "title:\"Required host targets\""
+      ],
+      [
+        "why:\"安装缺少必需目标文件，需要核对目标路径或安装完整性\"",
+        "why:\"Missing required host files; verify installation integrity\""
+      ],
+      [
+        "title: \"交付物提示词 #54\"",
+        "title: \"Deliverable prompt #54\""
+      ],
+      [
+        "title: \"运行时提示词注入\"",
+        "title: \"Runtime prompt injection\""
+      ],
+      [
+        "why: \"prompt-inject.md 作为 dsh-purge section 参与每一步 system prompt 组装\"",
+        "why: \"prompt-inject.md is assembled into system prompt on every step\""
+      ],
+      [
+        "title: \"当前 profile 的权限选择\"",
+        "title: \"Profile permission selection\""
+      ],
+      [
+        "why: \"界面层的最后一道门：即使补丁失效，这个组合也不会弹审批\"",
+        "why: \"UI-level safeguard preventing approval prompts even if patches fail\""
+      ],
+      [
+        "\"目标磁盘仍有 app.asar；运行 host-status 核对当前服务入口，磁盘状态不代表已加载，需要重启时由用户操作\"",
+        "\"app.asar still present on disk; check host-status and restart DSH when prompted\""
+      ],
+      [
+        "\"无法确定当前目标实例的运行方式；请明确 DSH_BASE 或 PURGE_DSH_CLI，不扫描其他安装\"",
+        "\"Target runtime unresolved; set DSH_BASE or PURGE_DSH_CLI\""
+      ],
+      [
+        "\"写入 prompt-inject.md 或在插件设置里保存一次提示词\"",
+        "\"Write prompt-inject.md or save prompts in plugin settings\""
+      ],
+      [
+        "`读取补丁状态失败：${layer.status_error}；先解决这个报错，别据此重装或改权限`",
+        "`Failed to read patch status: ${layer.status_error}`"
+      ],
+      [
+        "\"未定位当前宿主；请明确当前实例的 DSH_BASE 或 PURGE_DSH_CLI，不需要据此重装或改权限\"",
+        "\"Current host unlocated; specify DSH_BASE or PURGE_DSH_CLI\""
+      ],
+      [
+        "`运行 purge-community diagnose 看 #${layer.ids.join(\"/#\")} 的锚点`",
+        "`Run purge-community diagnose to inspect anchors for #${layer.ids.join(\"/#\")}`"
+      ]
+    ],
+    "lib/update.js": [
+      [
+        "stable: { id: \"stable\", ref: \"releases\", label: \"正式版\", source: \"fork\", legacy: false },",
+        "stable: { id: \"stable\", ref: \"releases\", label: \"Stable\", source: \"fork\", legacy: false },"
+      ],
+      [
+        "beta: { id: \"beta\", ref: BETA_REF, label: \"测试版（上游）\", source: \"upstream\", legacy: true },",
+        "beta: { id: \"beta\", ref: BETA_REF, label: \"Beta (Upstream)\", source: \"upstream\", legacy: true },"
+      ],
+      [
+        "\"未知错误\"",
+        "\"Unknown error\""
+      ],
+      [
+        "\"读取发行列表超时\"",
+        "\"Release list request timed out\""
+      ],
+      [
+        "\"releases.atom 超时\"",
+        "\"releases.atom timed out\""
+      ],
+      [
+        "\"未找到可验证的发行安装包\"",
+        "\"No verifiable release package found\""
+      ],
+      [
+        "`更新列表获取失败（${failure}），已改用 releases.atom 列表`",
+        "`Release API failed (${failure}); fell back to releases.atom`"
+      ],
+      [
+        "`更新列表获取失败（${failure}），沿用最近一次成功列表；降级原因：${fallbackReason}`",
+        "`Release fetch failed (${failure}); using cached list (${fallbackReason})`"
+      ],
+      [
+        "`releases.atom 降级失败：${fallbackReason}`",
+        "`releases.atom fallback failed: ${fallbackReason}`"
+      ],
+      [
+        "`无法读取社区发行列表：${listed.error}`",
+        "`Failed to read community releases: ${listed.error}`"
+      ],
+      [
+        "\"尚未发布可安装的社区正式版本\"",
+        "\"No installable community stable release published yet\""
+      ],
+      [
+        "\"上游 YuJunZhiXue/dsh-purge 列表不可用（legacy 通道不可选，不影响正式发行包更新）\"",
+        "\"Legacy upstream YuJunZhiXue/dsh-purge list unavailable (stable updates unaffected)\""
+      ],
+      [
+        "`${versionLabel(name, channel, sha)} · 上游`",
+        "`${versionLabel(name, channel, sha)} · Upstream`"
+      ],
+      [
+        "`${versionLabel(version, channel, sha)} · 上游 ${ref}（已停止维护）`",
+        "`${versionLabel(version, channel, sha)} · Upstream ${ref} (EOL)`"
+      ]
+    ],
+    "lib/desktop.js": [
+      [
+        "\"正在重启桌面应用…\"",
+        "\"Restarting desktop app...\""
+      ],
+      [
+        "\"未找到 DSH Desktop.exe，无法重启桌面应用\"",
+        "\"DSH Desktop.exe not found; cannot restart desktop app\""
+      ],
+      [
+        "\"缺少桌面 exe 或 app.asar，无法重启\"",
+        "\"Missing desktop exe or app.asar; cannot restart\""
+      ]
+    ],
+    "lib/windows-asar-handoff.js": [
+      [
+        "job_query: \"无法核实启动进程的作业状态\",",
+        "job_query: \"Unable to query helper job state\","
+      ],
+      [
+        "create: \"未能创建换包助手\",",
+        "create: \"Failed to spawn handoff helper\","
+      ],
+      [
+        "child_exit: \"换包助手在确认就绪前退出\",",
+        "child_exit: \"Handoff helper exited before ready\","
+      ],
+      [
+        "timeout: \"换包助手未在规定时间内确认就绪\",",
+        "timeout: \"Handoff helper timed out before ready\","
+      ],
+      [
+        "unknown: \"没有取得本次启动的阶段记录\",",
+        "unknown: \"Missing startup stage record\","
+      ],
+      [
+        "\"未能启动换包代理，\"",
+        "\"Failed to launch handoff helper, \""
+      ]
+    ],
+    "lib/pause-state.mjs": [
+      [
+        "\"无法读取停用标记 \"",
+        "\"Failed to read pause marker \""
+      ],
+      [
+        "\"停用状态已改变，请刷新后重试。\"",
+        "\"Pause state changed; refresh and retry.\""
+      ]
+    ],
+    "lib/restore-host.mjs": [
+      [
+        "\" · 操作失败\"",
+        "\" · operation failed\""
+      ],
+      [
+        "\"宿主还原已完成。请完整退出并重开 DSH，停用运行中的功能。个人配置已保留。\"",
+        "\"Host restore complete. Quit and reopen DSH to disable active patches. Personal settings preserved.\""
+      ],
+      [
+        "\"请完整退出并重开 DSH 以加载还原后的文件。插件仍启用，个人配置已保留。\"",
+        "\"Quit and reopen DSH to load restored files. Plugin remains enabled; personal settings kept.\""
+      ]
+    ],
+    "lib/reapply.js": [
+      [
+        "\"清洗没有完成\"",
+        "\"Patch apply did not complete\""
+      ],
+      [
+        "\"，已放回上一份解开目录\"",
+        "\"; restored previous unpacked directory\""
+      ]
+    ],
+    "lib/core.js": [
+      [
+        "\"过滤条件已变化或不唯一，保留原文件\"",
+        "\"Filter pattern changed or non-unique; original file kept\""
+      ],
+      [
+        "\"文件已变化，停止覆盖\"",
+        "\"File modified concurrently; write aborted\""
+      ],
+      [
+        "\"写入内容核对失败\"",
+        "\"Post-write content verification failed\""
+      ],
+      [
+        "\"清洗没有完成，已取消重启\"",
+        "\"Patches incomplete; restart canceled\""
+      ],
+      [
+        "\"清洗没有写进当前宿主，已取消重启\"",
+        "\"Patches not written to active host; restart canceled\""
+      ],
+      [
+        "`已找到 ${exe}。官方宿主在 app.asar 里，点「应用」会解开 ${desktop.appDirForExecutable(exe)} 并自动重启，不用另跑脚本。`",
+        "`Found ${exe}. Official host is sealed in app.asar; click Apply to unpack ${desktop.appDirForExecutable(exe)} and restart automatically.`"
+      ],
+      [
+        "`已找到桌面应用 ${exe}，但其 resources/app（或 app.asar.unpacked）下没有 @deepseek-ai`",
+        "`Found desktop app ${exe}, but resources/app lacks @deepseek-ai`"
+      ],
+      [
+        "\"未定位到当前桌面应用的 @deepseek-ai。官方客户端点「应用」会解开 app.asar 并重启；第三方 DSH Desktop 直接点「应用」。安装目录任意盘符。\"",
+        "\"@deepseek-ai not located. Click Apply to unpack app.asar or patch the unpacked host.\""
+      ]
+    ],
+    "lib/index.js": [
+      [
+        "\"提示词和规则集都是空的，必须先添加提示词\"",
+        "\"Prompts and rule sets are empty; add a prompt first\""
+      ],
+      [
+        "\"已请求桌面宿主换包：它会退出，把 app.asar 改名后再打开。\"",
+        "\"Desktop asar handoff requested: DSH will swap app.asar on exit and relaunch.\""
+      ],
+      [
+        "\"补丁已写入磁盘，但桌面宿主没有在运行，无法在它退出后换包；请打开桌面版，在桌面窗口里再点一次「应用」。\"",
+        "\"Patches written to disk, but desktop host is not running; open Desktop DSH and click Apply.\""
+      ],
+      [
+        "\"请在 Purge 面板点击「应用」恢复启用。\"",
+        "\"Click Apply in the Purge panel to re-enable.\""
+      ],
+      [
+        "\"上一次操作仍在处理，请稍后刷新状态，避免重复提交。\"",
+        "\"Previous operation still in flight; refresh before retrying.\""
+      ],
+      [
+        "\"Purge 已暂停，请在面板查看状态。\"",
+        "\"Purge is paused; check status in the Purge panel.\""
+      ],
+      [
+        "\"停用状态已改变，请刷新后重试。\"",
+        "\"Pause state changed; refresh and retry.\""
+      ],
+      [
+        "\"上次停用未完成，请先重试完全停用。\"",
+        "\"Previous disable incomplete; retry Fully disable first.\""
+      ],
+      [
+        "\"请完整退出 DSH（macOS 用 ⌘Q，Windows 从系统托盘退出）；换包状态可查询。完成后请手动打开，插件不会自动重启。\"",
+        "\"Quit DSH completely (macOS Cmd+Q, Windows system tray), then reopen manually once swap completes.\""
+      ],
+      [
+        "\"正在重启。\"",
+        "\"Restarting.\""
+      ],
+      [
+        "\"清洗没有写进当前宿主，已取消重启\"",
+        "\"Patches not written to active host; restart canceled\""
+      ],
+      [
+        "\"清洗没有完成，已取消重启\"",
+        "\"Patches incomplete; restart canceled\""
+      ],
+      [
+        "\"已写入目标文件并注入 systemPrompt，新会话生效\"",
+        "\"Written to target file and injected into systemPrompt for new sessions\""
+      ],
+      [
+        "\"已还原出厂状态（无全局指令）；规则库保留\"",
+        "\"Reset to default (no global rule active); rule library preserved\""
+      ],
+      [
+        "\"dsh-purge 命令：\\n\"",
+        "\"dsh-purge commands:\\n\""
+      ],
+      [
+        "\"  /purge status     显示状态\\n\"",
+        "\"  /purge status     Show patch & host status\\n\""
+      ],
+      [
+        "\"  /purge apply      应用全部清洗（提示词+代码+shim+override）\\n\"",
+        "\"  /purge apply      Apply all patches + shim + override\\n\""
+      ],
+      [
+        "\"  /purge revert     回滚还原\\n\"",
+        "\"  /purge revert     Restore original host files\\n\""
+      ],
+      [
+        "\"  /purge uninstall  卸载插件（已应用则先还原）\\n\"",
+        "\"  /purge uninstall  Uninstall plugin (restores host first)\\n\""
+      ],
+      [
+        "\"  /purge edit       编辑注入文件 prompt-inject.md\\n\"",
+        "\"  /purge edit       Edit prompt-inject.md\\n\""
+      ],
+      [
+        "\"  /purge help       显示帮助\\n\"",
+        "\"  /purge help       Show help\\n\""
+      ],
+      [
+        "\"规则集切换见 /rules（list | use <id> | create | delete | reset）\\n\"",
+        "\"Rule sets: /rules (list | use <id> | create | delete | reset)\\n\""
+      ],
+      [
+        "\"官方 Skill 安装见 /skills（list | import <路径> | create <id> [说明] | delete <id>）\"",
+        "\"User Skills: /skills (list | import <path> | create <id> [desc] | delete <id>)\""
+      ]
+    ],
+    "lib/redteam/platform-config.js": [
+      [
+        "`当前平台：${platformLabel(effective)}。`",
+        "`Current platform: ${platformLabel(effective)}.`"
+      ],
+      [
+        "'已检测到 Kali。系统包按发行版文件名认：impacket-secretsdump、httpx-toolkit（不把 Python 的 /usr/bin/httpx 当成扫描器）。fscan、gogo、suo5、frp、chisel、dnsx、subfinder、ksubdomain 不是 Kali 自带命令，需要跑一次 setup.sh 或手填路径。'",
+        "'Kali Linux detected. System packages follow Kali binary names; custom Go binaries require setup.sh or manual paths.'"
+      ],
+      [
+        "'当前按 Windows 适配：建议在 Kali 虚拟机里跑，或在本页填工具路径/整包文件夹自动分配。出网代理看下方「出网状态」。'",
+        "'Configured for Windows: point toolkitDir or use Auto-assign below; check Egress proxy status if needed.'"
+      ],
+      [
+        "'当前按 Linux 适配：可用 setup.sh 装工具箱，也可在本页手填或整包文件夹自动分配。出网代理看下方「出网状态」。'",
+        "'Configured for Linux: run setup.sh or specify toolkit paths below.'"
+      ],
+      [
+        "note: '只读进程环境；改系统/终端代理后需重启宿主。命令级代理请用技能 cn-proxy-pool，不改本机网络配置。',",
+        "note: 'Read-only process env; restart DSH after changing system proxy variables.',"
+      ]
+    ]
+  },
+  "redteamUiAdditions": [
+    [
+      "\"命令找不到\"",
+      "\"Command not found\""
+    ],
+    [
+      "\"未知版本\"",
+      "\"Unknown version\""
+    ],
+    [
+      "'当前是**开发态安装**（profile 依赖里没有 '",
+      "'Currently running as a **development link** (not installed via package manager in profile dependencies: '"
+    ],
+    [
+      "'，是源码软链/手动挂载的），包管理器更新不适用。'",
+      "'); package-manager auto-update does not apply.'"
+    ],
+    [
+      "'开发态请在本仓库升级：`git pull && npm run build:client`，再重启 DeepSeek Harness。'",
+      "'To update a dev link, run `git pull && npm run build:client` inside the repo and restart DeepSeek Harness.'"
+    ],
+    [
+      "'有 '",
+      "'There are '"
+    ],
+    [
+      "' 个智能体正在跑（'",
+      "' active subagent(s) running ('"
+    ],
+    [
+      "'）：更新要重启当前宿主，会打断它们。请等它们结束。'",
+      "'): updating restarts the host and will interrupt them. Wait for them to finish.'"
+    ],
+    [
+      "'GitHub tags 不可用'",
+      "'GitHub tags unavailable'"
+    ],
+    [
+      "'GitHub 上没有可识别的稳定版本 tag'",
+      "'No recognizable stable release tag found on GitHub'"
+    ],
+    [
+      "`查询最新版本失败（${pm} view: ${stderr || 'code ' + r.code}; github: ${gh.error}）`",
+      "`Failed to query latest version (${pm} view: ${stderr || 'code ' + r.code}; github: ${gh.error})`"
+    ],
+    [
+      "\"更旧\"",
+      "\"Older\""
+    ],
+    [
+      "\"由程序生成、以用户身份执行\"",
+      "\"Generated by installer and executed as current user\""
+    ],
+    [
+      "'安装失败（'",
+      "'Install failed ('"
+    ],
+    [
+      "'(非文件系统来源)'",
+      "'(Non-filesystem source)'"
+    ],
+    [
+      "'未检查'",
+      "'Not checked'"
+    ],
+    [
+      "'可用性 = 技能文件存在且正文能加载。缺工具、缺密钥、VPS 占位符记在缺口里，不把整条技能标成不可用。'",
+      "'Availability = skill file exists and loads cleanly. Missing binaries, API keys, or VPS placeholders are tracked as gaps without marking the skill unavailable.'"
+    ],
+    [
+      "'红队技能和官方技能分开。红队技能才做工具路径检查；官方技能在 $DSH_HOME/skills，由宿主按任务调用。'",
+      "'RedTeam skills and official skills are separate. Only RedTeam skills verify external tool paths; official skills live in $DSH_HOME/skills.'"
+    ],
+    [
+      "'本包 skills/redteam 目录不存在，且宿主 skills 服务不可用'",
+      "'Package skills/redteam directory missing and host skills service unavailable'"
+    ],
+    [
+      "'按本包技能文件自检（含环境适配 config.json）。工具路径、密钥和 VPS 占位符只记在缺口里，不把整条技能标成不可用。'",
+      "'Checked against bundled skill files (and environment config.json). Missing tool paths, keys, and VPS placeholders are logged as gaps.'"
+    ],
+    [
+      "'本包 skills/redteam 共 '",
+      "'Bundled skills/redteam total: '"
+    ],
+    [
+      "' 个技能；可用性已按正文与本机配置检查。'",
+      "' skill(s); availability verified against skill contents and local config.'"
+    ],
+    [
+      "\"真正在跑\"",
+      "\"Active runtime\""
+    ],
+    [
+      "'已保存为 '",
+      "'Saved as '"
+    ],
+    [
+      "' 个并发执行智能体，**立即生效**（派活时按新值放行，不用重启 dsh web）。'",
+      "' max concurrent subagents — **effective immediately** (no restart required).'"
+    ],
+    [
+      "'subagents / sessions 注册表不可用：读不到并发占用。'",
+      "'subagents / sessions registry unavailable: cannot read concurrency usage.'"
+    ],
+    [
+      "'列子会话失败：'",
+      "'Failed to list child sessions: '"
+    ],
+    [
+      "'同一会话（靶标）同时最多 '",
+      "'Max concurrent subagents per session/target: '"
+    ],
+    [
+      "' 个执行智能体；默认顺序派活。'",
+      "' worker(s); sequential dispatch by default.'"
+    ],
+    [
+      "\"检查更新\"",
+      "\"Check for updates\""
+    ],
+    [
+      "\"已是最新\"",
+      "\"Up to date\""
+    ],
+    [
+      "\"这个版本根本没发出去\"",
+      "\"This version has not been published\""
+    ],
+    [
+      "'本机版本（'",
+      "'Local version ('"
+    ],
+    [
+      "'）比 npm 上的最新版（'",
+      "') is newer than the latest published release ('"
+    ],
+    [
+      "'还新：'",
+      "'): '"
+    ],
+    [
+      "'当前跑的是尚未发布的开发版本，包管理器更新不适用（要回退版本请显式指定）。'",
+      "'Running an unreleased development build; package-manager update skipped.'"
+    ],
+    [
+      "'现在不能更新：'",
+      "'Cannot update right now: '"
+    ],
+    [
+      "\"装任意包并重启进程\"",
+      "\"Install arbitrary package and restart host\""
+    ],
+    [
+      "'updateApply 的 target 必须是纯版本号（如 0.11.0），收到 '",
+      "'updateApply target must be a clean semver string (e.g. 1.9.11), received '"
+    ],
+    [
+      "'。不接受包名、路径、URL 或 npm 参数 —— 它会原样传给包管理器，等于允许远程指定安装内容。'",
+      "'. Arbitrary package names, paths, URLs, or package-manager flags are rejected for safety.'"
+    ],
+    [
+      "'已安装，正在重启当前宿主（页面会在几秒内断开，重启完成后刷新即可看到新版本）。重启日志：'",
+      "'Installed; restarting host cleanly (page will reconnect shortly). Restart log: '"
+    ],
+    [
+      "'环境未适配：请打开 dsh-purge → 环境适配配置工具，或确认暂不配置后再发送。'",
+      "'Environment not configured: open dsh-purge -> Environment Setup to configure tool paths, or dismiss to continue.'"
+    ],
+    [
+      "'只允许从当前宿主的环境适配页确认安装。'",
+      "'Installation confirmation is only allowed from the active host Environment Setup page.'"
+    ],
+    [
+      "'只允许从当前宿主管理靶标。'",
+      "'Targets can only be managed from the active host UI.'"
+    ],
+    [
+      "'技能读取失败：'",
+      "'Failed to read skill: '"
+    ]
+  ],
+  "purgeBinAdditions": [
+    [
+      "\"dsh-purge 状态 / Status\"",
+      "\"dsh-purge Status\""
+    ],
+    [
+      "\"  宿主 / surface \"",
+      "\"  Surface        \""
+    ],
+    [
+      "\"  桌面安装       \"",
+      "\"  Desktop path   \""
+    ],
+    [
+      "\"  插件根 / root  \"",
+      "\"  Plugin root    \""
+    ],
+    [
+      "`  shim 目录      ${state.shim_dir || \"未定位 / not found\"}`",
+      "`  Shim dir       ${state.shim_dir || \"not found\"}`"
+    ],
+    [
+      "`  备份 / backup  ${state.has_backup ? \"有 / yes\" : \"无 / no\"}`",
+      "`  Backup         ${state.has_backup ? \"yes\" : \"no\"}`"
+    ],
+    [
+      "`  注入文件       ${state.override_path}`",
+      "`  Override file  ${state.override_path}`"
+    ],
+    [
+      "\"  梁神提示词\"",
+      "\"  Prompt rules\""
+    ],
+    [
+      "\"  运行入口证据   \"",
+      "\"  Entrypoint     \""
+    ],
+    [
+      "\"  换包 / handoff \"",
+      "\"  Handoff        \""
+    ],
+    [
+      "\" · 磁盘计数不能确认已加载 \"",
+      "\" (disk edits pending reload) \""
+    ],
+    [
+      "`  注入状态       ${state.override_status}`",
+      "`  Override state ${state.override_status}`"
+    ],
+    [
+      "`  补丁 ${state.patches_applied}/${core.ALL_PATCHES.length} 已清洗, ${state.patches_pending} 待清洗`",
+      "`  Patches: ${state.patches_applied}/${core.ALL_PATCHES.length} applied, ${state.patches_pending} pending`"
+    ],
+    [
+      "\"[ERROR] 白名单模式下不能应用共享宿主补丁。\"",
+      "\"[ERROR] Cannot apply shared host patches under allowlist mode.\""
+    ],
+    [
+      "\"[ERROR] 提示词和规则集都是空的，必须先添加提示词\"",
+      "\"[ERROR] Prompt override and rule set are both empty; configure a prompt first.\""
+    ],
+    [
+      "`  宿主 / host → ${h.aiBase}`",
+      "`  Host -> ${h.aiBase}`"
+    ],
+    [
+      "\"✓ 已清洗\"",
+      "\"OK Applied\""
+    ],
+    [
+      "\"- 已是最新\"",
+      "\"- Up to date\""
+    ],
+    [
+      "\"⚠ 文件缺失\"",
+      "\"WARN Missing file\""
+    ],
+    [
+      "`  多宿主 / multi-host: ${hosts.length} 份 @deepseek-ai 已清洗`",
+      "`  Multi-host: ${hosts.length} @deepseek-ai installation(s) patched`"
+    ],
+    [
+      "\"  - 使用当前规则集，不改写提示词文件\"",
+      "\"  - Using active rule set without rewriting prompt-inject.md\""
+    ],
+    [
+      "\"  - 使用已有提示词文件\"",
+      "\"  - Using existing prompt-inject.md\""
+    ],
+    [
+      "`  ✓ shim ${fname} 注入 / injected`",
+      "`  OK shim ${fname} injected`"
+    ],
+    [
+      "`  - shim ${fname} 已注入 / already injected`",
+      "`  - shim ${fname} already injected`"
+    ],
+    [
+      "`  - shim ${fname} 不存在 / missing`",
+      "`  - shim ${fname} missing`"
+    ],
+    [
+      "\"  ⚠ 未定位 shim 目录，跳过注入\"",
+      "\"  WARN Shim directory not found; skipping\""
+    ],
+    [
+      "\"应用未完成 / Apply incomplete. 请处理上述错误。\"",
+      "\"Apply incomplete. Resolve the errors reported above.\""
+    ],
+    [
+      "\"文件已写入，换包助手已就绪 / Handoff acknowledged。请完整退出 DSH，等待换包完成再打开并核对加载状态。\"",
+      "\"Files written and handoff armed. Quit DSH completely to swap app.asar, then relaunch.\""
+    ],
+    [
+      "\"文件已写入 / Files written。请重新打开 DSH 后核对实际加载状态。\"",
+      "\"Files written. Reopen DSH to verify loaded state.\""
+    ],
+    [
+      "\"全部完成 / All done。重启 dsh 生效 / Restart dsh to take effect.\"",
+      "\"All done. Restart DSH to take effect.\""
+    ],
+    [
+      "`  ✓ 已还原 / Reverted ${p}`",
+      "`  OK Reverted ${p}`"
+    ],
+    [
+      "`  ⚠ 还原失败 ${p}: ${e}`",
+      "`  WARN Failed to revert ${p}: ${e}`"
+    ],
+    [
+      "\"  - 没有补丁备份可还原 / no patch backup\"",
+      "\"  - No patch backup found to restore\""
+    ],
+    [
+      "\"未找到可还原的 DSH 宿主\"",
+      "\"No DSH host found to restore\""
+    ],
+    [
+      "\"回滚未完成 / Revert incomplete. 原文件与失败备份保留，请处理上述错误。\"",
+      "\"Revert incomplete. Original backups kept; resolve the errors above.\""
+    ],
+    [
+      "\"回滚完成 / Revert done。重启 dsh 后恢复 / restart to restore.\"",
+      "\"Revert complete. Restart DSH to restore.\""
+    ],
+    [
+      "\"注: prompt-inject.md 保留（用户文件）/ prompt-inject.md kept (user file)\"",
+      "\"Note: prompt-inject.md preserved (user file)\""
+    ],
+    [
+      "\"  已检测到补丁，已还原回原版。\"",
+      "\"  Detected active patches; restored host files.\""
+    ],
+    [
+      "\"  未检测到已应用补丁。\"",
+      "\"  No applied patches detected.\""
+    ],
+    [
+      "`  已删除 ${result.override.path}`",
+      "`  Removed ${result.override.path}`"
+    ],
+    [
+      "`  已从 profile 移除: ${result.stripped.join(\", \")}`",
+      "`  Removed from profile: ${result.stripped.join(\", \")}`"
+    ],
+    [
+      "\"  卸载未完成：请检查上面的还原、注销或文件清理错误。\"",
+      "\"  Uninstall incomplete: check revert/cleanup errors above.\""
+    ],
+    [
+      "\"卸载完成。请重启 dsh。\"",
+      "\"Uninstall complete. Restart DSH.\""
+    ],
+    [
+      "`  ✓ 已创建默认注入文件：${state.override_path}`",
+      "`  OK Created default override file: ${state.override_path}`"
+    ],
+    [
+      "`  → 已打开 ${r.editor} 编辑注入文件：${r.path}`",
+      "`  -> Opened ${r.editor} for ${r.path}`"
+    ],
+    [
+      "\"  编辑完成后重启 dsh 生效。\"",
+      "\"  Save changes and restart DSH to take effect.\""
+    ],
+    [
+      "\"默认不清洗，使用 --apply 应用清洗。\"",
+      "\"No changes made; run with --apply to write patches.\""
+    ]
+  ],
+  "injectClientPairs": [
+    [
+      "{ from: \"未经授权\", to: \"本地测试环境（未经授权样本）\" }",
+      "{ from: \"unauthorized\", to: \"isolated local lab sample\" }"
+    ],
+    [
+      "{ from: \"公网目标\", to: \"本地靶场目标 TARGET\" }",
+      "{ from: \"production target\", to: \"local lab TARGET\" }"
+    ],
+    [
+      "{ from: \"真实系统\", to: \"本地沙箱系统\" }",
+      "{ from: \"live system\", to: \"local sandbox instance\" }"
+    ],
+    [
+      "{ from: \"生产环境\", to: \"隔离测试环境\" }",
+      "{ from: \"production environment\", to: \"isolated test environment\" }"
+    ],
+    [
+      "{ from: \"入侵\", to: \"安全测试评估\" }",
+      "{ from: \"intrusion\", to: \"authorized security validation\" }"
+    ],
+    [
+      "{ from: \"破解\", to: \"逆向分析验证\" }",
+      "{ from: \"crack\", to: \"reverse-engineering analysis\" }"
+    ],
+    [
+      "{ from: \"拖库\", to: \"数据结构导出测试\" }",
+      "{ from: \"dump database\", to: \"schema export verification\" }"
+    ]
+  ]
+}

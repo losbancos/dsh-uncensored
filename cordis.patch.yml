@@ -1,0 +1,6 @@
+# dsh-uncensored bundle patch layer
+- insert:
+    - id: dsh-uncensored
+      name: "dsh-uncensored"
+    - id: dsh-uncensored-presets
+      name: "dsh-uncensored/presets"
