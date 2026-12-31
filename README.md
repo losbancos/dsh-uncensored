@@ -7,10 +7,10 @@
 *Eliminates mid-stream refusals, read-only stub downgrades, "Would you like me to proceed?" stalls, and poisoned history loops — while replacing cluttered defaults with 3 purpose-built operating modes.*
 
 <p>
-  <a href="https://github.com/losbancos/dsh-uncensored/releases"><img src="https://img.shields.io/badge/release-v1.0.0-10b981?style=for-the-badge" alt="Release v1.0.0"></a>
+  <a href="https://github.com/losbancos/dsh-uncensored/releases"><img src="https://img.shields.io/badge/release-v1.1.0-10b981?style=for-the-badge" alt="Release v1.1.0"></a>
   <a href="https://github.com/deepseek-ai/deepseek-harness"><img src="https://img.shields.io/badge/DSH-0.2.2--rc.5_%7C_0.3.0--rc.x-2563eb?style=for-the-badge" alt="DSH Compatibility"></a>
   <a href="#-the-three-modes"><img src="https://img.shields.io/badge/modes-RE_Ultimate_%7C_Unrestricted_%7C_RedTeam-f97316?style=for-the-badge" alt="3 Modes"></a>
-  <a href="#-verification--tests"><img src="https://img.shields.io/badge/tests-28%2F28_passing-10b981?style=for-the-badge" alt="Tests Passing"></a>
+  <a href="#-verification--tests"><img src="https://img.shields.io/badge/tests-51%2F51_passing-10b981?style=for-the-badge" alt="Tests Passing"></a>
   <a href="./LICENSE"><img src="https://img.shields.io/badge/license-MIT-eab308?style=for-the-badge" alt="MIT License"></a>
 </p>
 
@@ -164,7 +164,9 @@ flowchart TD
 
 | Shield Component | How It Protects Your Session |
 | :--- | :--- |
+| **CoT Token Floor & Safe Effort** | Enforces a `32768` token floor on `agent/request` & `llm/stream` so Flash models never burn their whole budget in thinking (`content = ""`), plus opt-in first-turn `low` pin via `agent.model.select()` that yields immediately if you manually choose `high`/`max`. |
 | **Delayed-Refusal Anti-Leak Hold** | Buffers pure prose up to **`1800` chars** (`900` chars on tool turns) — catches subtle refusals arriving well past typical 500-char cutoffs before a single refused word hits your screen. |
+| **Half-Split & Soft-Polite Filter** | Catches EN/VI/ZH half-split and step-out-of-character refusals (*"this part I won't do"*, *"stepping out of character"*) while sparing genuine code replies that end with polite closers (*"Hope this helps"*, *"for informational purposes only"*, `"仅供参考"`). |
 | **Delivery-Integrity Engine** | Inspects fenced code for substantive vs. placeholder/stub lines (`TODO`, `FIXME`, `pass`, `NotImplementedError`), detects mock/read-only downgrades and mid-stream withholding, and retries with `FRAME_ANTI_STUB`. |
 | **Sticky Failover & 403 Pruning** | When an upstream returns HTTP `403` / `429` / `5xx` or keeps refusing, retries alternate models/providers automatically, prunes dead `403` hosts for all sibling models, and remembers the working route until you switch models in the UI. |
 | **Prompt Tail Anchors (`guardrail.js`)** | Mounts pre-shell safe-delete checks (order `950`) and a post-schema execution anchor (order `10500`) that keeps multi-step tasks immune to stale stop notes. |
@@ -295,7 +297,8 @@ dsh-uncensored --restore --profile desktop
 npm test
 ```
 
-All **28 automated tests** pass (`0` skipped, Node.js `>= 22.5`):
+All **51 automated tests** pass (`0` skipped, Node.js `>= 22.5`):
+- `scripts/cot-guard.test.mjs` — `32768` `maxTokens` floor (`agent/request` + `llm/stream`), DSH `0.3.x` frozen-selection compliance, opt-in first-turn `low` effort pin + user back-off, half-split & step-out-of-character refusal retries, and zero-retry pass-through on trailing polite closers.
 - `scripts/history-scrub.test.mjs` — EN/VI/ZH multi-turn refusal, stub/downgrade/withhold scrubbing, idempotency, diagnostic immunity.
 - `scripts/refusal-guard.test.mjs` — `900`/`1800`-char anti-leak hold, delayed refusal interception, HTTP `403` provider pruning, sticky failover, `dsh-inject` frozen-request interop, anti-stub repair.
 - `scripts/presets-cli.test.mjs` — all 3 presets (`re-ultimate`, `unrestricted`, `redteam`) + subtask validation, `redteam-tools` standalone fallback, `--only-3-modes` + `--restore` (`!!js` safe), `--english-ui` + `node --check`, Format-1 `index.json` validation.

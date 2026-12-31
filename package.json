@@ -1,6 +1,6 @@
 {
   "name": "dsh-uncensored",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "description": "DeepSeek Harness (DSH) Uncensored Suite: 3 focused presets (RE Ultimate, Unrestricted, RedTeam), 3-layer anti-refusal & delivery-integrity shield (anti-stub, anti-downgrade, anti-confirmation-loop), sticky failover routing, portable RE skills, and 3-mode CLI.",
   "license": "MIT",
   "author": "losbancos",
@@ -46,6 +46,7 @@
   ],
   "exports": {
     ".": "./lib/index.js",
+    "./cot-guard": "./lib/cot-guard.js",
     "./presets": "./lib/presets-plugin.js",
     "./english-ui": "./scripts/english-ui-patch.mjs",
     "./cordis.patch.yml": "./cordis.patch.yml",

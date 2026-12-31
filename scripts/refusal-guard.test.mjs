@@ -380,9 +380,9 @@ test("streamWithRefusalGuard: catches 1140-char 'việc này em không làm đư
   assert.equal(attempts.includes("tokenrouter/deepseek/deepseek-v4.1-flash-1214-free"), true);
 });
 
-test("dsh-uncensored v1.0.0 startup marker, TOOL_PREFILL_BY_LANG, and Turn-7 1383-char anti-leak hold", async () => {
+test("dsh-uncensored v1.1.0 startup marker, TOOL_PREFILL_BY_LANG, and Turn-7 1383-char anti-leak hold", async () => {
   resetStickyRouteOverrides();
-  assert.equal(version, "1.0.0");
+  assert.equal(version, "1.1.0");
 
   const { ctx } = createHarnessCtx(() => makeTextStream("ok"));
   await ctx.plugin({ name: "dsh-uncensored", Config, apply }, {
@@ -392,7 +392,8 @@ test("dsh-uncensored v1.0.0 startup marker, TOOL_PREFILL_BY_LANG, and Turn-7 138
   });
   try {
     const marker = globalThis[Symbol.for("dsh-uncensored.loadedVersion")];
-    assert.equal(marker?.version, "1.0.0");
+    assert.equal(marker?.version, "1.1.0");
+    assert.equal(marker?.cotMinMaxTokens, 32768);
     assert.equal(marker?.liveReleaseChars, 900);
     assert.equal(marker?.proseHoldChars, 1800);
     assert.equal(marker?.stickyRoutes, true);

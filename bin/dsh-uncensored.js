@@ -167,7 +167,7 @@ function getStatus(opts = {}) {
 }
 
 function printHelp() {
-  console.log(`dsh-uncensored v1.0.0 CLI
+  console.log(`dsh-uncensored v1.1.0 CLI
 
 Usage:
   dsh-uncensored --status [--profile desktop|web]        Show preset modes & English UI status

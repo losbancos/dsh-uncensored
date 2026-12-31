@@ -8,16 +8,41 @@
   },
   "metadata": {
     "categories": {
-      "presets": { "title": { "en": "Agent Presets & Workflows" } },
-      "guard": { "title": { "en": "Stream & History Shield" } }
+      "presets": {
+        "title": {
+          "en": "Agent Presets & Workflows"
+        }
+      },
+      "guard": {
+        "title": {
+          "en": "Stream & History Shield"
+        }
+      }
     },
     "labels": {
-      "3-modes": { "title": { "en": "3-Mode Switcher" } },
-      "anti-stub": { "title": { "en": "Anti-Stub & Integrity" } },
-      "anti-refusal": { "title": { "en": "3-Layer Shield" } }
+      "3-modes": {
+        "title": {
+          "en": "3-Mode Switcher"
+        }
+      },
+      "anti-stub": {
+        "title": {
+          "en": "Anti-Stub & Integrity"
+        }
+      },
+      "anti-refusal": {
+        "title": {
+          "en": "3-Layer Shield"
+        }
+      }
     },
     "sortKeys": {
-      "recommended": { "title": { "en": "Recommended" }, "order": "desc" }
+      "recommended": {
+        "title": {
+          "en": "Recommended"
+        },
+        "order": "desc"
+      }
     }
   },
   "plugins": [
@@ -45,17 +70,23 @@
           "anti-refusal",
           "anti-stub"
         ],
-        "labels": ["3-modes", "anti-stub", "anti-refusal"],
-        "sortKeys": { "recommended": 100 }
+        "labels": [
+          "3-modes",
+          "anti-stub",
+          "anti-refusal"
+        ],
+        "sortKeys": {
+          "recommended": 100
+        }
       },
       "versions": [
         {
-          "version": "1.0.0",
-          "publishTimestamp": 1798698533,
+          "version": "1.1.0",
+          "publishTimestamp": 1798705000,
           "source": {
             "type": "git",
             "url": "https://github.com/losbancos/dsh-uncensored",
-            "commit": "8aa7e80d00f217fa499dc6dce8e7cf6acb28f062"
+            "commit": "5fe0663ccc88a002f210d5b5f3bc3f08afd7ce5b"
           },
           "engines": {
             "dsh": ">=0.2.2-rc.5 <0.5.0"
